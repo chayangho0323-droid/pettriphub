@@ -91082,21 +91082,21 @@
     "addedAt": "20261119"
   },
   {
-    "id": "m9wz5ma",
+    "id": "mksh1ou",
     "name": "돝집",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "경기",
     "sigungu": "시흥시",
-    "address": "경기도 시흥시 거북섬2길 25(퍼스트에비뉴2차 130호 정왕동)",
+    "address": "경기도 시흥시 거북섬2길 25(퍼스트에비뉴2차 1층 129,130호 정왕동)",
     "official": true,
     "source": "mfds",
     "lat": null,
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "20261125",
-    "addedAt": "20261125"
+    "photoTried": "20261130",
+    "addedAt": "20261130"
   },
   {
     "id": "ms7lk2i",
@@ -226371,45 +226371,6 @@
           "name": "태장2리",
           "dist": 563,
           "walkMin": 8
-        }
-      ]
-    }
-  },
-  {
-    "id": "2706485",
-    "name": "오류헌",
-    "category": "숙박",
-    "sido": "경북",
-    "sigungu": "안동시",
-    "address": "경상북도 안동시 임하면 기르마제길 18-15",
-    "lat": 36.5195151591,
-    "lng": 128.8668396641,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/29/2706129_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "",
-      "petType": "전구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "경북 안동 임하호 인근에 자리한 오류헌은 400여 년 된 조선시대 고택으로, 국가민속문화재다. 문살과 마루 등이 조선시대 사대부 가옥의 아름다움을 잘 드러내고, 사랑채와 대문채는 웅장하면서도 섬세하고 우아하다. 숙박이 가능한 별채는 2칸짜리 방과 대청마루, 욕실 겸 화장실로 구성되어 있다. 취사는 불가하고 조식으로 한식을 무료 제공하며, 바비큐도 가능하다. 인근에 임하호 아쿠아수상레저와 만휴정, 하회마을 등이 있다.",
-    "homepage": "https://www.instagram.com/oryuheon.andong",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "기르마제",
-          "dist": 240,
-          "walkMin": 4
-        },
-        {
-          "name": "임하1리",
-          "dist": 303,
-          "walkMin": 5
         }
       ]
     }
