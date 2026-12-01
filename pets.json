@@ -1912,6 +1912,23 @@
     }
   },
   {
+    "id": "mkg9qlc",
+    "name": "강여사식당",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "동대문구",
+    "address": "서울특별시 동대문구 한천로11길 61(1층 답십리동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
+  },
+  {
     "id": "mq8y1xt",
     "name": "개인공간",
     "category": "식당",
@@ -4136,6 +4153,84 @@
           "name": "한강버스망원선착장",
           "dist": 281,
           "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "mwp7u6",
+    "name": "느오커피",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "중구",
+    "address": "서울특별시 중구 장충단로7길 24(1층 쌍림동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 37.56256581937329,
+    "lng": 127.00516958134583,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201",
+    "transit": {
+      "station": {
+        "name": "동대문역사문화공원(DDP)",
+        "lines": [
+          "5호선",
+          "4호선"
+        ],
+        "dist": 236,
+        "walkMin": 4
+      },
+      "stops": [
+        {
+          "name": "장충동써미트호텔",
+          "dist": 136,
+          "walkMin": 2
+        },
+        {
+          "name": "퇴계로6가",
+          "dist": 145,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "장충 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 106,
+          "fee": "기본 5분 200원 · 추가 5분 150원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2277-7004",
+          "dist": 447,
+          "walkMin": 7
+        },
+        {
+          "name": "묵정공원지하 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 491,
+          "fee": "기본 5분 450원 · 추가 5분 400원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2280-8370",
+          "dist": 489,
+          "walkMin": 7
+        },
+        {
+          "name": "훈련원공원",
+          "se": "공영",
+          "type": "노외",
+          "cap": 873,
+          "fee": "기본 5분 550원 · 추가 5분 550원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-3405-4597",
+          "dist": 490,
+          "walkMin": 7
         }
       ]
     }
@@ -12035,84 +12130,6 @@
           "tel": "02-2280-8360",
           "dist": 220,
           "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
-    "id": "mv4caf6",
-    "name": "사루",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "서울",
-    "sigungu": "중구",
-    "address": "서울특별시 중구 장충단로7길 24(1층 쌍림동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.56256581937329,
-    "lng": 127.00516958134583,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260929",
-    "addedAt": "20260929",
-    "transit": {
-      "station": {
-        "name": "동대문역사문화공원(DDP)",
-        "lines": [
-          "5호선",
-          "4호선"
-        ],
-        "dist": 236,
-        "walkMin": 4
-      },
-      "stops": [
-        {
-          "name": "장충동써미트호텔",
-          "dist": 136,
-          "walkMin": 2
-        },
-        {
-          "name": "퇴계로6가",
-          "dist": 145,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "장충 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 106,
-          "fee": "기본 5분 200원 · 추가 5분 150원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2277-7004",
-          "dist": 447,
-          "walkMin": 7
-        },
-        {
-          "name": "묵정공원지하 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 491,
-          "fee": "기본 5분 450원 · 추가 5분 400원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2280-8370",
-          "dist": 489,
-          "walkMin": 7
-        },
-        {
-          "name": "훈련원공원",
-          "se": "공영",
-          "type": "노외",
-          "cap": 873,
-          "fee": "기본 5분 550원 · 추가 5분 550원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-3405-4597",
-          "dist": 490,
-          "walkMin": 7
         }
       ]
     }
@@ -25405,6 +25422,23 @@
     "addedAt": "20261007"
   },
   {
+    "id": "mw92wrt",
+    "name": "푸르(puru)",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "address": "서울특별시 서대문구 가재울로6길 53-34(지층 남가좌동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
+  },
+  {
     "id": "mipf1ly",
     "name": "푸르토아(pour toi)",
     "category": "식당",
@@ -25675,8 +25709,8 @@
     }
   },
   {
-    "id": "mhjni8p",
-    "name": "프로티너(PROTEINER) 합정점",
+    "id": "mfoxdvm",
+    "name": "프로티너(PROTEINER) 합정역점",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "서울",
@@ -25688,8 +25722,8 @@
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "20261121",
-    "addedAt": "20261121"
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "mbic9kp",
@@ -27881,6 +27915,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "ml3r4ys",
+    "name": "화수",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "성동구",
+    "address": "서울특별시 성동구 왕십리로4길 26-7(더 성수 1층 성수동1가)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "mcllcp1",
@@ -59242,83 +59293,6 @@
     }
   },
   {
-    "id": "mtaw2c2",
-    "name": "리치바이누보(RICH BY NUEVO)",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "대구",
-    "sigungu": "북구",
-    "address": "대구광역시 북구 고성로 176(1층 고성동2가)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.8804715113826,
-    "lng": 128.58489018580173,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260918",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "북구청\r\n(대구iM뱅크파크)",
-        "lines": [
-          "대구 도시철도 3호선"
-        ],
-        "dist": 484,
-        "walkMin": 7
-      },
-      "stops": [
-        {
-          "name": "시민교회건너",
-          "dist": 139,
-          "walkMin": 2
-        },
-        {
-          "name": "대구IM뱅크PARK남편건너",
-          "dist": 151,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "대구시체육회앞주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 31,
-          "fee": "기본 10분 350원 · 추가 10분 350원 · 1일 8,000원",
-          "hours": "09:00~19:00",
-          "days": "평일+토요일",
-          "tel": "053-603-4064",
-          "dist": 78,
-          "walkMin": 1
-        },
-        {
-          "name": "고성로34길인근",
-          "se": "공영",
-          "type": "노상",
-          "cap": 9,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "053-665-3395",
-          "dist": 179,
-          "walkMin": 3
-        },
-        {
-          "name": "칠성남로인근(고성동)",
-          "se": "공영",
-          "type": "노상",
-          "cap": 102,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "053-803-4882",
-          "dist": 182,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "mtoo865",
     "name": "릴리이브",
     "category": "식당",
@@ -61611,6 +61585,83 @@
           "tel": "053-245-2064",
           "dist": 276,
           "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlg9l2a",
+    "name": "크？",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "대구",
+    "sigungu": "북구",
+    "address": "대구광역시 북구 고성로 176(1층 고성동2가)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.8804715113826,
+    "lng": 128.58489018580173,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201",
+    "transit": {
+      "station": {
+        "name": "북구청\r\n(대구iM뱅크파크)",
+        "lines": [
+          "대구 도시철도 3호선"
+        ],
+        "dist": 484,
+        "walkMin": 7
+      },
+      "stops": [
+        {
+          "name": "시민교회건너",
+          "dist": 139,
+          "walkMin": 2
+        },
+        {
+          "name": "대구IM뱅크PARK남편건너",
+          "dist": 151,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "대구시체육회앞주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 31,
+          "fee": "기본 10분 350원 · 추가 10분 350원 · 1일 8,000원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일",
+          "tel": "053-603-4064",
+          "dist": 78,
+          "walkMin": 1
+        },
+        {
+          "name": "고성로34길인근",
+          "se": "공영",
+          "type": "노상",
+          "cap": 9,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "053-665-3395",
+          "dist": 179,
+          "walkMin": 3
+        },
+        {
+          "name": "칠성남로인근(고성동)",
+          "se": "공영",
+          "type": "노상",
+          "cap": 102,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "053-803-4882",
+          "dist": 182,
+          "walkMin": 3
         }
       ]
     }
@@ -70778,13 +70829,13 @@
     }
   },
   {
-    "id": "mky6sl0",
+    "id": "mvwvo56",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -70855,13 +70906,13 @@
     }
   },
   {
-    "id": "mvwvo56",
+    "id": "mky6sl0",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -71823,83 +71874,6 @@
           "days": "평일+토요일+공휴일",
           "tel": "032-579-2701",
           "dist": 170,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
-    "id": "m43igqd",
-    "name": "클로버하우스",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "인천",
-    "sigungu": "연수구",
-    "address": "인천광역시 연수구 새말로 88(강현빌딩 6층 연수동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.41865653779023,
-    "lng": 126.6792279732937,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260921",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "연수역",
-        "lines": [
-          "수인선"
-        ],
-        "dist": 101,
-        "walkMin": 2
-      },
-      "stops": [
-        {
-          "name": "연수역",
-          "dist": 17,
-          "walkMin": 1
-        },
-        {
-          "name": "연수역북측입구",
-          "dist": 88,
-          "walkMin": 1
-        }
-      ],
-      "parking": [
-        {
-          "name": "연수역 주차장(환승주차장)",
-          "se": "공영",
-          "type": "노외",
-          "cap": 121,
-          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 6,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-788-5097",
-          "dist": 93,
-          "walkMin": 1
-        },
-        {
-          "name": "연수역북부공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 94,
-          "fee": "기본 30분 400원 · 추가 15분 200원 · 1일 4,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "032-830-8073",
-          "dist": 171,
-          "walkMin": 3
-        },
-        {
-          "name": "연수 벚꽃로 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 117,
-          "fee": "기본 30분 400원 · 추가 15분 200원 · 1일 4,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "032-830-8073",
-          "dist": 182,
           "walkMin": 3
         }
       ]
@@ -72970,13 +72944,13 @@
     }
   },
   {
-    "id": "m5oxplu",
+    "id": "mjpr3nd",
     "name": "그리너리 바스켓",
     "category": "카페",
     "biz": "휴게음식점",
     "sido": "인천",
     "sigungu": "영종구",
-    "address": "인천광역시 영종구 백운로 510(2동 1,2층 운북동)",
+    "address": "인천광역시 영종구 백운로 510(1동 지1층 운북동)",
     "official": true,
     "source": "mfds",
     "lat": 37.51577219718315,
@@ -73009,13 +72983,13 @@
     }
   },
   {
-    "id": "mjpr3nd",
+    "id": "m5oxplu",
     "name": "그리너리 바스켓",
     "category": "카페",
     "biz": "휴게음식점",
     "sido": "인천",
     "sigungu": "영종구",
-    "address": "인천광역시 영종구 백운로 510(1동 지1층 운북동)",
+    "address": "인천광역시 영종구 백운로 510(2동 1,2층 운북동)",
     "official": true,
     "source": "mfds",
     "lat": 37.51577219718315,
@@ -75803,6 +75777,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mu40t88",
+    "name": "커피템퍼(coffee temper)",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "인천",
+    "sigungu": "남동구",
+    "address": "인천광역시 남동구 문화로115번길 17(1층 일부호 구월동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "m727oy6",
@@ -83077,6 +83068,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mrxqxs9",
+    "name": "발자국",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "울산",
+    "sigungu": "북구",
+    "address": "울산광역시 북구 호계로 240-1(지상1층 호계동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "m6gxbtk",
@@ -100242,6 +100250,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "m1y2a38",
+    "name": "생활맥주 용인몬테신도시점",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "용인시",
+    "address": "경기도 용인시 처인구 모현읍 백옥대로2476번길 25(101,102호)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "m3ejo46",
@@ -137834,6 +137859,23 @@
     }
   },
   {
+    "id": "mdj9oq2",
+    "name": "봉갑리318카페",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "충남",
+    "sigungu": "공주시",
+    "address": "충청남도 공주시 신풍면 용수봉갑길 451-4",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
+  },
+  {
     "id": "m5529sm",
     "name": "부엔카미노(Buen Camino)",
     "category": "식당",
@@ -140711,6 +140753,23 @@
     }
   },
   {
+    "id": "mq0xxs1",
+    "name": "여녹",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "충남",
+    "sigungu": "공주시",
+    "address": "충청남도 공주시 공주대학로 93(5호 신관동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
+  },
+  {
     "id": "m9rm9wx",
     "name": "오아(O-ah)",
     "category": "카페",
@@ -141817,6 +141876,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mou618x",
+    "name": "갯벌의조개칠곡석적점",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경북",
+    "sigungu": "칠곡군",
+    "address": "경상북도 칠곡군 석적읍 유학로 5",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "m3t67mi",
@@ -144466,6 +144542,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "m4yf80l",
+    "name": "훌랄라 참숯치킨 영천시청점",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경북",
+    "sigungu": "영천시",
+    "address": "경상북도 영천시 청산길 25(1층 문외동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "mrfmgyr",
@@ -156297,32 +156390,6 @@
     }
   },
   {
-    "id": "m67e6yn",
-    "name": "어서,이곳",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "경남",
-    "sigungu": "밀양시",
-    "address": "경상남도 밀양시 산내면 산내용전1길 22-13",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.56601348382418,
-    "lng": 128.86019355420723,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260929",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "저전",
-          "dist": 285,
-          "walkMin": 4
-        }
-      ]
-    }
-  },
-  {
     "id": "me3zye8",
     "name": "에버어뮤즈(ever amuse)",
     "category": "카페",
@@ -158506,6 +158573,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mrrjjp5",
+    "name": "이티씨(ETC)",
+    "category": "베이커리",
+    "biz": "제과점영업",
+    "sido": "경남",
+    "sigungu": "창원시",
+    "address": "경상남도 창원시 성산구 마디미로64번길 13(재성빌딩 302호 상남동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201"
   },
   {
     "id": "m2kv6hz",
@@ -165819,83 +165903,6 @@
     "addedAt": "20260915"
   },
   {
-    "id": "m8l5jnl",
-    "name": "댕스(THANKS)",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "강원",
-    "sigungu": "춘천시",
-    "address": "강원특별자치도 춘천시 스무숲1길 36-8(1층 석사동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.84934271141053,
-    "lng": 127.75010057524493,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260930",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "남춘천역",
-        "lines": [
-          "경춘선"
-        ],
-        "dist": 2834,
-        "walkMin": 42
-      },
-      "stops": [
-        {
-          "name": "시립요양원입구",
-          "dist": 138,
-          "walkMin": 2
-        },
-        {
-          "name": "스무숲입구",
-          "dist": 181,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "거두리 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 52,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-250-3316",
-          "dist": 377,
-          "walkMin": 6
-        },
-        {
-          "name": "거두리 순복음교회 옆",
-          "se": "공영",
-          "type": "노외",
-          "cap": 10,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-250-3316",
-          "dist": 452,
-          "walkMin": 7
-        },
-        {
-          "name": "카풀주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 55,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-250-3316",
-          "dist": 622,
-          "walkMin": 9
-        }
-      ]
-    }
-  },
-  {
     "id": "m8wndjr",
     "name": "더치앤빈 강릉안목점",
     "category": "식당",
@@ -169393,6 +169400,83 @@
     }
   },
   {
+    "id": "mw73s85",
+    "name": "인생포차",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "강원",
+    "sigungu": "춘천시",
+    "address": "강원특별자치도 춘천시 스무숲1길 36-8(1층 석사동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 37.84934271141053,
+    "lng": 127.75010057524493,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261201",
+    "addedAt": "20261201",
+    "transit": {
+      "station": {
+        "name": "남춘천역",
+        "lines": [
+          "경춘선"
+        ],
+        "dist": 2834,
+        "walkMin": 42
+      },
+      "stops": [
+        {
+          "name": "시립요양원입구",
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "스무숲입구",
+          "dist": 181,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "거두리 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 52,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-250-3316",
+          "dist": 377,
+          "walkMin": 6
+        },
+        {
+          "name": "거두리 순복음교회 옆",
+          "se": "공영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-250-3316",
+          "dist": 452,
+          "walkMin": 7
+        },
+        {
+          "name": "카풀주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 55,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-250-3316",
+          "dist": 622,
+          "walkMin": 9
+        }
+      ]
+    }
+  },
+  {
     "id": "mbvip4h",
     "name": "일선갈비",
     "category": "식당",
@@ -172206,70 +172290,6 @@
           "name": "로컬푸드직매장",
           "dist": 293,
           "walkMin": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "m37vuw8",
-    "name": "멍브레",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "강원",
-    "sigungu": "삼척시",
-    "address": "강원특별자치도 삼척시 중앙로 261-1(당저동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.44644455307568,
-    "lng": 129.16723806766356,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260930",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "삼척종합버스터미널",
-          "dist": 707,
-          "walkMin": 11
-        }
-      ],
-      "parking": [
-        {
-          "name": "삼척고등학교 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 23,
-          "fee": "기본 30분 500원 · 추가 30분 500원 · 1일 6,000원",
-          "hours": "09:00~18:00",
-          "days": "평일",
-          "tel": "033-570-3935",
-          "dist": 288,
-          "walkMin": 4
-        },
-        {
-          "name": "가고파앞(진주로) 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 40,
-          "fee": "기본 30분 500원 · 추가 30분 500원 · 1일 6,000원",
-          "hours": "09:00~18:00",
-          "days": "평일",
-          "tel": "033-570-3935",
-          "dist": 336,
-          "walkMin": 5
-        },
-        {
-          "name": "삼척고등학교 주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 12,
-          "fee": "기본 30분 500원 · 추가 30분 500원 · 1일 6,000원",
-          "hours": "09:00~18:00",
-          "days": "평일",
-          "tel": "033-570-3935",
-          "dist": 231,
-          "walkMin": 3
         }
       ]
     }
@@ -181185,14 +181205,14 @@
   },
   {
     "id": "128171",
-    "name": "고성 통일전망타워",
+    "name": "고성통일전망타워",
     "category": "관광지",
     "sido": "강원",
     "sigungu": "고성군",
     "address": "강원특별자치도 고성군 현내면 금강산로 481",
     "lat": 38.5147109303,
     "lng": 128.4173716869,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/54/2599054_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/03/4180703_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -183933,7 +183953,7 @@
     "address": "강원특별자치도 화천군 화천읍 평화로 656",
     "lat": 38.1034245671,
     "lng": 127.7617308748,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4121651_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/36/4165736_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -207391,91 +207411,6 @@
     }
   },
   {
-    "id": "2666534",
-    "name": "용인 구갈레스피아",
-    "category": "관광지",
-    "sido": "경기",
-    "sigungu": "용인시",
-    "address": "경기도 용인시 기흥구 중부대로 640 (구갈동)",
-    "lat": 37.2668750779,
-    "lng": 127.1312600288,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/21/3058121_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "맹견 제외 반려동물 등록 완료한 전 견종 동반 가능",
-      "petType": "일부구역 동반가능",
-      "petNeed": "목줄 착용",
-      "petEtc": "- 반려견 놀이터 별도 있음\n- 놀이터외 구역 목줄착용 자유롭게 이동가능",
-      "petFacility": "",
-      "petRisk": "놀이터 내 물림사고 등에 대한 책임은 보호자에게 있음"
-    },
-    "overview": "한국민속촌 부근에 위치한 구갈레스피아는 어린이, 반려견 놀이터와 다양한 운동시설이 있는 자연생태공원이다. 멀리 떠나지 않아도 마치 숲에 온 듯 편안한 쉼터를 찾을 수 있어 가족 나들이 장소로 제격이다. 용인시의 친환경 하수종말처리시설 ‘레스피아’는 휴식을 의미하는 레스트(Rest)와 이상향을 뜻하는 유토피아(Utopia)가 합성된 뜻으로 단순한 하수처리 시설이 아닌 시민 친화 시설을 함께 조성하여 2005년 완공하였다. 하수처리시설은 모두 지하에 매설하고 지상에는 자연과 잘 어우러진 휴식 공간을 조성하여 2006년 환경부 주관 환경혁신사례 우수상을 수상하기도 하였다. 구갈레스피아는 건강마당(농구장∙배드민턴장∙게이트볼장∙미니풋살장∙놀이시설3개∙놀이광장 1개∙산책로), 자연학습장(생태연못 및 습지원∙실개천), 기타 시설(야외무대∙처인광장∙용구광장분수대∙반딧불이광장∙하늘다리)로 조성되어 있다. 2016년 개장한 반려견 놀이공원은 대형견과 중소형견 놀이터가 분리되어 안전하게 즐길 수 있고, 어린이 놀이터는 발전기가 내장된 놀이기구를 통해 직접 에너지 생성의 원리를 배울 수 있는 에너지교육형 놀이공원으로 놀이와 교육, 두 마리 토끼를 모두 잡았다. 레스피아에서 정화된 물이 흐르는 자연학습장의 실개천과 생태연못은 다양한 수생생물 관찰과 함께 힐링하기 좋은 산책로이다. 공원 내 텐트와 타프 설치는 금지이며, 공영주차장인 구갈자투리주차장을 이용해 무지개다리를 건너 공원으로 진입하면 된다. 수원신갈IC에서 차량으로 약 7분, 에버라인 지석역에서 도보 약 6분(360m) 소요된다. 인근에 에버랜드, 한국민속촌, 세계문화유산 수원화성과 융건릉, 물향기수목원 등이 있다.",
-    "homepage": "https://www.giheunggu.go.kr/_lmth/04_life/life_0105.asp",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "지석",
-        "lines": [
-          "에버라인"
-        ],
-        "dist": 550,
-        "walkMin": 8
-      },
-      "stops": [
-        {
-          "name": "어정삼거리.강남마을",
-          "dist": 140,
-          "walkMin": 2
-        },
-        {
-          "name": "강남마을7단지",
-          "dist": 337,
-          "walkMin": 5
-        }
-      ],
-      "parking": [
-        {
-          "name": "구갈레스피아",
-          "se": "공영",
-          "type": "부설",
-          "cap": 65,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 6,
-          "walkMin": 1
-        },
-        {
-          "name": "구갈동 자투리주차장(2)",
-          "se": "공영",
-          "type": "노외",
-          "cap": 29,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-6193-6299",
-          "dist": 181,
-          "walkMin": 3
-        },
-        {
-          "name": "구갈동",
-          "se": "공영",
-          "type": "부설",
-          "cap": 64,
-          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 8,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-6193-6633",
-          "dist": 697,
-          "walkMin": 10
-        }
-      ]
-    }
-  },
-  {
     "id": "126313",
     "name": "우수영관광지",
     "category": "관광지",
@@ -225076,118 +225011,6 @@
     }
   },
   {
-    "id": "1990092",
-    "name": "고성 최필간고택",
-    "category": "숙박",
-    "sido": "경남",
-    "sigungu": "고성군",
-    "address": "경상남도 고성군 하일면 학동돌담길 55",
-    "lat": 34.9505829528,
-    "lng": 128.1936699642,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/12/2574712_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "맹인 안내견",
-      "petType": "전구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "최필간 고택은 고성 학동마을 돌담길에 위치한 200여년의 역사를 품은 경남 문화재로, 다른 한옥에 비해 담장이 높고 웅장한 전통 사대부가의 한옥이다. 현재 전주 최씨 가문이 11대째 이어가며 지키고 있다. 고택은 대문간채, 안채, 안사랑채, 사랑채, 고방채 등으로 구성되어 있고, 중문을 경계로 남녀 공간을 구별해 놓았다. 세월의 흔적을 담은 돌담 사이로 이어지는 언덕길을 거닐며 직접 운치를 느껴보는 것을 추천한다.",
-    "homepage": "http://cafe.naver.com/maesaoldhouse",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "학동",
-          "dist": 725,
-          "walkMin": 11
-        },
-        {
-          "name": "금단",
-          "dist": 791,
-          "walkMin": 12
-        }
-      ]
-    }
-  },
-  {
-    "id": "2604533",
-    "name": "고집불통송가네",
-    "category": "숙박",
-    "sido": "전남",
-    "sigungu": "해남군",
-    "address": "전남광주통합특별시 해남군 북평면 동해길 108-23",
-    "lat": 34.4415633214,
-    "lng": 126.631441776,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "문의요망",
-      "petType": "전구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "산과 가까운 곳에 위치하여 아침엔 산새소리에 눈을 뜨고 상쾌한 바람에 기분 좋게 하루를 시작하는 한옥 숙소이다.",
-    "homepage": "",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "동해리",
-          "dist": 706,
-          "walkMin": 11
-        }
-      ]
-    }
-  },
-  {
-    "id": "2607706",
-    "name": "곡전재",
-    "category": "숙박",
-    "sido": "전남",
-    "sigungu": "구례군",
-    "address": "전남광주통합특별시 구례군 토지면 곡전재길 15-2",
-    "lat": 35.2035703599,
-    "lng": 127.51390358,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "전화문의",
-      "petType": "전구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "금환락지 곡전재(穀田齋)는 승주 지역에 살던 ‘7천 석의 부호’ 박승림이 10여 년간 명당을 찾다가 발견한 터에 지은 조선시대 후기 한옥이다. 건축에 함께 참여했던 곡전 이교신(穀田李敎臣)은 당시 건물의 관리를 위임 받았는데, 박승림이 별세한 후 지금의 고택을 인수했다. 이후 이 고택은 성주 이씨(星州 李氏) 문열공파(文烈公派) 가문이 터를 잡고 24대손에 이르는 현재까지 충실히 지켜가고 있다.\n단체로 15~20명 정도가 묵어도 비좁지 않은 동행랑채는 곡전재에서 경관이 가장 좋은 방으로 손꼽힌다. 뒤쪽으로 문을 열면 연못이 바로 보이고, 왼쪽 끝에 달린 들문을 올리면 각종 나무로 둘러싸인 누각, 춘해루로 연결된다. 동행랑채 맞은편에 위치한 서행랑채에는 두 개의 객실이 있다. 대나무방은 외국인도 편히 머물 수 있도록 침대 방으로꾸몄고, 국화방은 옛 벽장까지 그대로 남겨 소박하고 한국적으로 꾸몄다.",
-    "homepage": "http://www.gokjeonjae.com/",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "원내버스정류장",
-          "dist": 127,
-          "walkMin": 2
-        },
-        {
-          "name": "운조루",
-          "dist": 225,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "3511367",
     "name": "골드마운틴하우스 (유한회사진도휴식)",
     "category": "숙박",
@@ -225942,45 +225765,6 @@
           "tel": "033-670-2418",
           "dist": 310,
           "walkMin": 5
-        }
-      ]
-    }
-  },
-  {
-    "id": "2700223",
-    "name": "블루오션펜션",
-    "category": "숙박",
-    "sido": "인천",
-    "sigungu": "영종구",
-    "address": "인천광역시 영종구 영종진광장로 52",
-    "lat": 37.496246984,
-    "lng": 126.5789899894,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "8KG 미만 반려견",
-      "petType": "전구역 동반가능",
-      "petNeed": "입마개 착용,목줄 착용",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": "객실내 혼자두지 않도록 하며 지나친 짖음으로 인한 소음이 없도록 사전 케어"
-    },
-    "overview": "블루오션 펜션은 속에서도 자약도가 바로 앞에 보이는 아름다운 바다를 즐길 수 있는 펜션이다.",
-    "homepage": "http://blueoceanpension.com",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "영종선착장입구",
-          "dist": 450,
-          "walkMin": 7
-        },
-        {
-          "name": "영종진공원",
-          "dist": 505,
-          "walkMin": 8
         }
       ]
     }
