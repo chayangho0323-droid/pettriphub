@@ -32854,6 +32854,23 @@
     }
   },
   {
+    "id": "mzf0e4d",
+    "name": "오프눅(off nook)",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "서울",
+    "sigungu": "용산구",
+    "address": "서울특별시 용산구 회나무로 30-7(101호 이태원동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
+  },
+  {
     "id": "mbk8bj2",
     "name": "원더월커피로스터스",
     "category": "카페",
@@ -41012,83 +41029,6 @@
     }
   },
   {
-    "id": "mag7mv8",
-    "name": "송경솥밥",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "광주",
-    "sigungu": "동구",
-    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.150317591447546,
-    "lng": 126.92549246757514,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260917",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "문화전당(구도청)",
-        "lines": [
-          "광주도시철도 1호선"
-        ],
-        "dist": 644,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "농장다리",
-          "dist": 160,
-          "walkMin": 2
-        },
-        {
-          "name": "동구노인종합복지관",
-          "dist": 189,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "월드주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 10,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 103,
-          "walkMin": 2
-        },
-        {
-          "name": "장동주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 17,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 138,
-          "walkMin": 2
-        },
-        {
-          "name": "엑스포주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 18,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 173,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "m4jjnjw",
     "name": "송경솥밥",
     "category": "식당",
@@ -41161,6 +41101,83 @@
           "tel": "062-360-7810",
           "dist": 857,
           "walkMin": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "mag7mv8",
+    "name": "송경솥밥",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "광주",
+    "sigungu": "동구",
+    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.150317591447546,
+    "lng": 126.92549246757514,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260917",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "문화전당(구도청)",
+        "lines": [
+          "광주도시철도 1호선"
+        ],
+        "dist": 644,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "농장다리",
+          "dist": 160,
+          "walkMin": 2
+        },
+        {
+          "name": "동구노인종합복지관",
+          "dist": 189,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "월드주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 103,
+          "walkMin": 2
+        },
+        {
+          "name": "장동주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 17,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "엑스포주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 173,
+          "walkMin": 3
         }
       ]
     }
@@ -72944,13 +72961,13 @@
     }
   },
   {
-    "id": "mjpr3nd",
+    "id": "m5oxplu",
     "name": "그리너리 바스켓",
     "category": "카페",
     "biz": "휴게음식점",
     "sido": "인천",
     "sigungu": "영종구",
-    "address": "인천광역시 영종구 백운로 510(1동 지1층 운북동)",
+    "address": "인천광역시 영종구 백운로 510(2동 1,2층 운북동)",
     "official": true,
     "source": "mfds",
     "lat": 37.51577219718315,
@@ -72983,13 +73000,13 @@
     }
   },
   {
-    "id": "m5oxplu",
+    "id": "mjpr3nd",
     "name": "그리너리 바스켓",
     "category": "카페",
     "biz": "휴게음식점",
     "sido": "인천",
     "sigungu": "영종구",
-    "address": "인천광역시 영종구 백운로 510(2동 1,2층 운북동)",
+    "address": "인천광역시 영종구 백운로 510(1동 지1층 운북동)",
     "official": true,
     "source": "mfds",
     "lat": 37.51577219718315,
@@ -83546,75 +83563,6 @@
     }
   },
   {
-    "id": "mcjccid",
-    "name": "하이보리",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "울산",
-    "sigungu": "북구",
-    "address": "울산광역시 북구 연암15길 10(지상1층 연암동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.586409593929346,
-    "lng": 129.37089339792624,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260922",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "연암초등학교앞",
-          "dist": 77,
-          "walkMin": 1
-        },
-        {
-          "name": "연암동",
-          "dist": 431,
-          "walkMin": 6
-        }
-      ],
-      "parking": [
-        {
-          "name": "21세기학원 뒤 노상",
-          "se": "공영",
-          "type": "노상",
-          "cap": 38,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "052-241-7982",
-          "dist": 160,
-          "walkMin": 2
-        },
-        {
-          "name": "화봉동 462-13번지",
-          "se": "공영",
-          "type": "노외",
-          "cap": 5,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "052-241-7982",
-          "dist": 344,
-          "walkMin": 5
-        },
-        {
-          "name": "연암",
-          "se": "공영",
-          "type": "노외",
-          "cap": 8,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "052-241-7982",
-          "dist": 348,
-          "walkMin": 5
-        }
-      ]
-    }
-  },
-  {
     "id": "mywp68v",
     "name": "호개 애견카페",
     "category": "카페",
@@ -90945,6 +90893,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mzbpanp",
+    "name": "도우집",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "화성시",
+    "address": "경기도 화성시 동탄구 동탄대로5길 15(더샵 동탄센텀폴리스 1단지 1층 1008호 송동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
   },
   {
     "id": "mru0c14",
@@ -101892,6 +101857,23 @@
     "addedAt": "20261105"
   },
   {
+    "id": "mnxn1ce",
+    "name": "슈필라움",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "화성시",
+    "address": "경기도 화성시 만세구 서신면 해안길 468-9(1동 1층 전체, 건물 전면 공간 일부)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "http://tong.visitkorea.or.kr/cms/resource/22/3095822_image2_1.jpg",
+    "tourId": "3101697",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
+  },
+  {
     "id": "mjzchu6",
     "name": "스미카츠 안산고잔본점",
     "category": "식당",
@@ -107372,83 +107354,6 @@
     }
   },
   {
-    "id": "m3dpldi",
-    "name": "위자네",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "경기",
-    "sigungu": "안양시",
-    "address": "경기도 안양시 만안구 석천로 181(1층 석수동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.41273638877145,
-    "lng": 126.90887308265548,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260925",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "관악역",
-        "lines": [
-          "경부선"
-        ],
-        "dist": 762,
-        "walkMin": 11
-      },
-      "stops": [
-        {
-          "name": "석수시장.북부새마을금고",
-          "dist": 30,
-          "walkMin": 1
-        },
-        {
-          "name": "새마을금고",
-          "dist": 46,
-          "walkMin": 1
-        }
-      ],
-      "parking": [
-        {
-          "name": "대림아파트 뒤 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 77,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-8045-5255",
-          "dist": 447,
-          "walkMin": 7
-        },
-        {
-          "name": "화창초교 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 109,
-          "fee": "기본 30분 200원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-8045-5255",
-          "dist": 478,
-          "walkMin": 7
-        },
-        {
-          "name": "관악역2환승 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 46,
-          "fee": "기본 30분 200원",
-          "hours": "09:00~17:00",
-          "days": "평일",
-          "tel": "031-8045-5255",
-          "dist": 657,
-          "walkMin": 10
-        }
-      ]
-    }
-  },
-  {
     "id": "mn33g84",
     "name": "위자네",
     "category": "식당",
@@ -107521,6 +107426,83 @@
           "tel": "031-357-6548",
           "dist": 566,
           "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "m3dpldi",
+    "name": "위자네",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "안양시",
+    "address": "경기도 안양시 만안구 석천로 181(1층 석수동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 37.41273638877145,
+    "lng": 126.90887308265548,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260925",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "관악역",
+        "lines": [
+          "경부선"
+        ],
+        "dist": 762,
+        "walkMin": 11
+      },
+      "stops": [
+        {
+          "name": "석수시장.북부새마을금고",
+          "dist": 30,
+          "walkMin": 1
+        },
+        {
+          "name": "새마을금고",
+          "dist": 46,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "대림아파트 뒤 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 77,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 447,
+          "walkMin": 7
+        },
+        {
+          "name": "화창초교 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 109,
+          "fee": "기본 30분 200원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 478,
+          "walkMin": 7
+        },
+        {
+          "name": "관악역2환승 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 46,
+          "fee": "기본 30분 200원",
+          "hours": "09:00~17:00",
+          "days": "평일",
+          "tel": "031-8045-5255",
+          "dist": 657,
+          "walkMin": 10
         }
       ]
     }
@@ -129936,23 +129918,6 @@
     }
   },
   {
-    "id": "mcp1m46",
-    "name": "카페일리터 의정부민락점",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "경기",
-    "sigungu": "의정부시",
-    "address": "경기도 의정부시 오목로 196(민락2지구 제일풍경채 센텀-애비뉴모나코 지상1층 1-090호 민락동)",
-    "official": true,
-    "source": "mfds",
-    "lat": null,
-    "lng": null,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261107",
-    "addedAt": "20261107"
-  },
-  {
     "id": "mm3evsg",
     "name": "카페작동(Cafe Jakdong)",
     "category": "카페",
@@ -143853,6 +143818,23 @@
     }
   },
   {
+    "id": "merkcgr",
+    "name": "진일미",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경북",
+    "sigungu": "문경시",
+    "address": "경상북도 문경시 매봉2길 23-6(모전동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
+  },
+  {
     "id": "mfklii7",
     "name": "착한대게",
     "category": "식당",
@@ -145554,51 +145536,6 @@
           "tel": "",
           "dist": 59,
           "walkMin": 1
-        }
-      ]
-    }
-  },
-  {
-    "id": "mf7xqs8",
-    "name": "서울개공원",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "경북",
-    "sigungu": "영천시",
-    "address": "경상북도 영천시 임고면 운주로 421-25",
-    "official": true,
-    "source": "mfds",
-    "lat": 36.03781995044743,
-    "lng": 129.01298617947668,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260928",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "효2리(임고방면)",
-          "dist": 321,
-          "walkMin": 5
-        },
-        {
-          "name": "효2리(수성방면)",
-          "dist": 341,
-          "walkMin": 5
-        }
-      ],
-      "parking": [
-        {
-          "name": "운주산휴양림 부설주차장",
-          "se": "공영",
-          "type": "부설",
-          "cap": 60,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 1448,
-          "walkMin": 22
         }
       ]
     }
@@ -167334,6 +167271,23 @@
     }
   },
   {
+    "id": "mkj7vlp",
+    "name": "베제티",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "강원",
+    "sigungu": "강릉시",
+    "address": "강원특별자치도 강릉시 경포로463번안길 15(1층 101,102호 저동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
+  },
+  {
     "id": "mtgxeyj",
     "name": "보디",
     "category": "식당",
@@ -172726,6 +172680,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "m3mbwyy",
+    "name": "승명실업(주) 그리고 봄",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "강원",
+    "sigungu": "춘천시",
+    "address": "강원특별자치도 춘천시 남산면 강촌구곡길 171(1층)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261203",
+    "addedAt": "20261203"
   },
   {
     "id": "mexy84o",
@@ -186692,7 +186663,7 @@
     "address": "대구광역시 중구 국채보상로102길 66",
     "lat": 35.8677366623,
     "lng": 128.5867319526,
-    "image": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4177296_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -196875,7 +196846,7 @@
     "address": "충청남도 서산시 운산면 이문안길 72-10",
     "lat": 36.8247270972,
     "lng": 126.5732647618,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/37/2648837_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4121310_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -221969,31 +221940,6 @@
     }
   },
   {
-    "id": "1223212",
-    "name": "동해 논골담길",
-    "category": "레포츠",
-    "sido": "강원",
-    "sigungu": "동해시",
-    "address": "강원특별자치도 동해시 일출로 97",
-    "lat": 37.5521670082,
-    "lng": 129.1183091116,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4127875_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "전 견종 동반 가능",
-      "petType": "일부구역 동반가능",
-      "petNeed": "입마개 착용,목줄 착용,기타",
-      "petEtc": "- 맹견의 경우, 입마개 착용 필수\n- 배변봉투 지참 및 배변처리 필수",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "논골담길은 1941년 개항된 묵호항의 역사와 마을 사람들 삶의 이야기를 고스란히 간직한 감성 스토리 마을로 동해문화원이 주관한 2010 어르신생활문화전승사업 묵호등대담화마을 ‘논골담길’ 프로젝트를 시작으로 지역 어르신과 예술가들이 참여하여 현재의 모습을 갖추게 되었다. 논골담길은 예쁘고 독특한 카페들이 많아 잠시 쉬었다 산책 중 잠시 쉬어가기에도 좋다.",
-    "homepage": "http://www.dh.go.kr/tour/",
-    "addedAt": "20260915"
-  },
-  {
     "id": "767780",
     "name": "리버시티수상스키장",
     "category": "레포츠",
@@ -225432,160 +225378,6 @@
     }
   },
   {
-    "id": "3532632",
-    "name": "등불의 집",
-    "category": "숙박",
-    "sido": "전북",
-    "sigungu": "군산시",
-    "address": "전북특별자치도 군산시 구영신창길 64 (신창동)",
-    "lat": 35.9870953455,
-    "lng": 126.7075243665,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "",
-      "petType": "일부구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "영화동 중심부에 위치한 등불의집은 도심의 활기와는 다른 고요함을 제공합니다. 탁 트인 야경을 즐기며, 편안한 분위기에서 휴식을 취할 수 있는 최적의 장소입니다. 밤이 깊어질수록 빛나는 도시의 풍경이 마음을 사로잡고, 하루의 피로를 잊게 만드는 특별한 경험을 선사합니다.\n등불의 집은 우드앤화이트 감성 인테리어와 넷플릭스, 보드게임 등 다양한 즐길거리가 마련되어 있습니다.",
-    "homepage": "https://www.airbnb.co.kr/rooms/1232259768400727594",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "영광중학교",
-          "dist": 204,
-          "walkMin": 3
-        },
-        {
-          "name": "군산여고",
-          "dist": 228,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "해신동 2",
-          "se": "공영",
-          "type": "노상",
-          "cap": 76,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-454-3812",
-          "dist": 47,
-          "walkMin": 1
-        },
-        {
-          "name": "해신동 3",
-          "se": "공영",
-          "type": "노외",
-          "cap": 18,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-454-3812",
-          "dist": 241,
-          "walkMin": 4
-        },
-        {
-          "name": "해신동 1",
-          "se": "공영",
-          "type": "노외",
-          "cap": 61,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-454-3812",
-          "dist": 254,
-          "walkMin": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "3533156",
-    "name": "라라몽몽",
-    "category": "숙박",
-    "sido": "전북",
-    "sigungu": "전주시",
-    "address": "전북특별자치도 전주시 완산구 태진로 4-37 (태평동)",
-    "lat": 35.8216660685,
-    "lng": 127.1386540909,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "반려견",
-      "petType": "전구역 동반가능",
-      "petNeed": "자유이용",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "라라몽몽은 애견펜션이 아닌 애견동반 가능한 숙소입니다.\n전주시내근처 주택가에 위치해 있으며 오직 하루에 한팀만 이용할수 있는 독채입니다. \n고요하고 잔잔하게 휴식할수 있는 공간을 만들었습니다. \n앞마당에서 4인까지 바베큐를 즐길수 있고 야외욕조공간은 조경으로 운치있는 물놀이를 즐길수 있습니다.",
-    "homepage": "",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "태진로.전주청소년센터",
-          "dist": 134,
-          "walkMin": 2
-        },
-        {
-          "name": "전주초교.객리단길",
-          "dist": 135,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "다가서당",
-          "se": "공영",
-          "type": "노외",
-          "cap": 13,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-239-2767",
-          "dist": 113,
-          "walkMin": 2
-        },
-        {
-          "name": "태평동",
-          "se": "공영",
-          "type": "노외",
-          "cap": 7,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-239-2767",
-          "dist": 115,
-          "walkMin": 2
-        },
-        {
-          "name": "객리단길(거주자우선)",
-          "se": "공영",
-          "type": "노상",
-          "cap": 48,
-          "fee": "기본 30분 700원 · 추가 15분 350원 · 1일 7,000원",
-          "hours": "09:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-239-2767",
-          "dist": 202,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "3532731",
     "name": "루이하우스",
     "category": "숙박",
@@ -226199,31 +225991,6 @@
     }
   },
   {
-    "id": "2699326",
-    "name": "월출산 청풍명월",
-    "category": "숙박",
-    "sido": "전남",
-    "sigungu": "영암군",
-    "address": "전남광주통합특별시 영암군 군서면 월암길 116-29",
-    "lat": 34.7698768483,
-    "lng": 126.6545568287,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "전화문의",
-      "petType": "전구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "월출산 청풍명월 한옥 독채 펜션은 한국의 전통과 문화가 깃들어 있는 영암에서, 많은 사람들에게 한옥의 멋과 전통문화를 알리려는 목적에서 계획하게 되었다.",
-    "homepage": "https://wolchulmoon.modoo.at/",
-    "addedAt": "20260915"
-  },
-  {
     "id": "3438041",
     "name": "유선재",
     "category": "숙박",
@@ -226832,83 +226599,6 @@
           "name": "의랑초등학교",
           "dist": 470,
           "walkMin": 7
-        }
-      ]
-    }
-  },
-  {
-    "id": "2607675",
-    "name": "학은재",
-    "category": "숙박",
-    "sido": "전남",
-    "sigungu": "목포시",
-    "address": "전남광주통합특별시 목포시 유동로 51",
-    "lat": 34.7864010293,
-    "lng": 126.3802361926,
-    "image": "",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "10kg미만 소형견",
-      "petType": "전구역 동반가능",
-      "petNeed": "목줄 착용,매너벨트 착용",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "국내와 해외에서 근무하며 다양한 사람들을 만나고 많은 곳을 여행했던 사장님이 퇴직 후 목포가 좋아 별장으로 사용하던 한옥을 개방하였다. 50년이라는 흔적을 간직한 한옥 속의 작은 정원에는 동백과 오죽, 팔손이, 장미 등이 자라고 있으며 주변에는 유달산, 성옥 기념관, 목포역, 여객선 터미널 등이 걸어서 10분 이내에 있다.",
-    "homepage": "https://hanokguest.ceos.kr/",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "유달초등학교입구",
-          "dist": 105,
-          "walkMin": 2
-        },
-        {
-          "name": "유달산입구",
-          "dist": 155,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "목포일번가",
-          "se": "공영",
-          "type": "노외",
-          "cap": 18,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 451,
-          "walkMin": 7
-        },
-        {
-          "name": "1897개항장 공영",
-          "se": "공영",
-          "type": "노외",
-          "cap": 33,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 494,
-          "walkMin": 7
-        },
-        {
-          "name": "해안공영",
-          "se": "공영",
-          "type": "노외",
-          "cap": 46,
-          "fee": "추가 30분 500원 · 1일 5,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 512,
-          "walkMin": 8
         }
       ]
     }
@@ -230341,78 +230031,6 @@
           "tel": "02-2081-2600",
           "dist": 537,
           "walkMin": 8
-        }
-      ]
-    }
-  },
-  {
-    "id": "2836602",
-    "name": "카페 앙 그랑",
-    "category": "식당",
-    "sido": "경기",
-    "sigungu": "용인시",
-    "address": "경기도 용인시 처인구 원삼면 원양로124번길 82",
-    "lat": 37.1760763387,
-    "lng": 127.3136901575,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4130508_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "가능 (실외좌석만 가능)",
-      "petType": "일부구역 동반가능",
-      "petNeed": "",
-      "petEtc": "",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "카페 앙 그랑은 한적한 시골에 있는 프랑스 시골풍의 카페이다. 경기도 용인시 처인구 용담저수지 근처에 있다. 널찍한 공간에 다양한 예쁜 가구와 인테리어 소품들이 진열되어 있다. 야외 공간도 넓은 편이고 조경을 잘해서 사계절 피고 지는 꽃들과 나무를 감상하며 커피와 브런치 등을 즐길 수 있다.",
-    "homepage": "https://engr.co.kr/",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "고당리",
-          "dist": 463,
-          "walkMin": 7
-        }
-      ],
-      "parking": [
-        {
-          "name": "원삼면",
-          "se": "공영",
-          "type": "부설",
-          "cap": 75,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-6193-5741",
-          "dist": 1056,
-          "walkMin": 16
-        },
-        {
-          "name": "용인시농업기술센터",
-          "se": "공영",
-          "type": "부설",
-          "cap": 103,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 1344,
-          "walkMin": 20
-        },
-        {
-          "name": "고당로 주변",
-          "se": "공영",
-          "type": "노상",
-          "cap": 85,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-6193-5392",
-          "dist": 1429,
-          "walkMin": 21
         }
       ]
     }
