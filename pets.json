@@ -17126,6 +17126,23 @@
     }
   },
   {
+    "id": "mky9kbz",
+    "name": "여울",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "관악구",
+    "address": "서울특별시 관악구 신원로 40-19(1층 신림동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "",
+    "addedAt": "20261208"
+  },
+  {
     "id": "mikvxpq",
     "name": "여의도커피",
     "category": "식당",
@@ -20007,6 +20024,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mn29lcy",
+    "name": "일단 여기",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "서울",
+    "sigungu": "관악구",
+    "address": "서울특별시 관악구 은천로33길 18(1층 봉천동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "",
+    "addedAt": "20261208"
   },
   {
     "id": "mx4ojy7",
@@ -31760,6 +31794,23 @@
     }
   },
   {
+    "id": "mqmv9mq",
+    "name": "뽐므pomme (pomme de terre chaud)",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "서울",
+    "sigungu": "서초구",
+    "address": "서울특별시 서초구 방배천로18길 36-5(1층 방배동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "",
+    "addedAt": "20261208"
+  },
+  {
     "id": "m9s0bpy",
     "name": "산예",
     "category": "카페",
@@ -38658,37 +38709,6 @@
     }
   },
   {
-    "id": "mxajolb",
-    "name": "HUONG MY(흐엉미)",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "전남",
-    "sigungu": "영암군",
-    "address": "전남광주통합특별시 영암군 삼호읍 대불주거7로7길 27(1층)",
-    "official": true,
-    "source": "mfds",
-    "lat": 34.756524964069826,
-    "lng": 126.45267890427012,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261125",
-    "addedAt": "20261125",
-    "transit": {
-      "stops": [
-        {
-          "name": "구례마을",
-          "dist": 143,
-          "walkMin": 2
-        },
-        {
-          "name": "삼호버스종합터미널",
-          "dist": 254,
-          "walkMin": 4
-        }
-      ]
-    }
-  },
-  {
     "id": "mqai5po",
     "name": "米(미)",
     "category": "식당",
@@ -41029,83 +41049,6 @@
     }
   },
   {
-    "id": "m4jjnjw",
-    "name": "송경솥밥",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "광주",
-    "sigungu": "서구",
-    "address": "전남광주통합특별시 서구 상무시민로 136(수성빌딩 1층 치평동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.15499938373094,
-    "lng": 126.85388385172718,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260917",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "운천",
-        "lines": [
-          "광주도시철도 1호선"
-        ],
-        "dist": 666,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "5.18기념공원",
-          "dist": 148,
-          "walkMin": 2
-        },
-        {
-          "name": "상무병원",
-          "dist": 291,
-          "walkMin": 4
-        }
-      ],
-      "parking": [
-        {
-          "name": "계수마을 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 16,
-          "fee": "무료",
-          "hours": "09:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-360-7810",
-          "dist": 809,
-          "walkMin": 12
-        },
-        {
-          "name": "느티나무어린이공원 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 33,
-          "fee": "기본 30분 700원 · 추가 15분 350원 · 1일 8,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-360-7810",
-          "dist": 857,
-          "walkMin": 13
-        },
-        {
-          "name": "동천동 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 44,
-          "fee": "기본 30분 700원 · 추가 15분 350원 · 1일 8,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-360-7810",
-          "dist": 857,
-          "walkMin": 13
-        }
-      ]
-    }
-  },
-  {
     "id": "mag7mv8",
     "name": "송경솥밥",
     "category": "식당",
@@ -41178,6 +41121,83 @@
           "tel": "062-608-2914",
           "dist": 173,
           "walkMin": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "m4jjnjw",
+    "name": "송경솥밥",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "광주",
+    "sigungu": "서구",
+    "address": "전남광주통합특별시 서구 상무시민로 136(수성빌딩 1층 치평동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.15499938373094,
+    "lng": 126.85388385172718,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260917",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "운천",
+        "lines": [
+          "광주도시철도 1호선"
+        ],
+        "dist": 666,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "5.18기념공원",
+          "dist": 148,
+          "walkMin": 2
+        },
+        {
+          "name": "상무병원",
+          "dist": 291,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "계수마을 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 16,
+          "fee": "무료",
+          "hours": "09:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-360-7810",
+          "dist": 809,
+          "walkMin": 12
+        },
+        {
+          "name": "느티나무어린이공원 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 33,
+          "fee": "기본 30분 700원 · 추가 15분 350원 · 1일 8,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-360-7810",
+          "dist": 857,
+          "walkMin": 13
+        },
+        {
+          "name": "동천동 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 30분 700원 · 추가 15분 350원 · 1일 8,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-360-7810",
+          "dist": 857,
+          "walkMin": 13
         }
       ]
     }
@@ -68519,6 +68539,23 @@
     }
   },
   {
+    "id": "mui2iaq",
+    "name": "뻘다방",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "인천",
+    "sigungu": "옹진군",
+    "address": "인천광역시 옹진군 영흥면 선재로 55",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "",
+    "addedAt": "20261208"
+  },
+  {
     "id": "mnyqi74",
     "name": "뽁식당 구월점",
     "category": "식당",
@@ -70880,13 +70917,13 @@
     }
   },
   {
-    "id": "mky6sl0",
+    "id": "mvwvo56",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -70957,13 +70994,13 @@
     }
   },
   {
-    "id": "mvwvo56",
+    "id": "mky6sl0",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -81000,75 +81037,6 @@
     }
   },
   {
-    "id": "mrlmnn6",
-    "name": "탑 브릭스 배재대점",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "대전",
-    "sigungu": "서구",
-    "address": "대전광역시 서구 도솔6길 48(1층 도마동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 36.3153074134825,
-    "lng": 127.3714227816742,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260922",
-    "addedAt": "20260915",
-    "transit": {
-      "stops": [
-        {
-          "name": "복음양지아파트",
-          "dist": 128,
-          "walkMin": 2
-        },
-        {
-          "name": "제일고등학교",
-          "dist": 177,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "도마제3공한지무료주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 4,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "042-288-4120",
-          "dist": 103,
-          "walkMin": 2
-        },
-        {
-          "name": "도마2동제2공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 32,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "042-288-4120",
-          "dist": 296,
-          "walkMin": 4
-        },
-        {
-          "name": "도마제2공한지무료주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 8,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "042-288-4120",
-          "dist": 367,
-          "walkMin": 5
-        }
-      ]
-    }
-  },
-  {
     "id": "m5j9mso",
     "name": "티티엠(ttm)",
     "category": "카페",
@@ -89107,83 +89075,6 @@
     }
   },
   {
-    "id": "mcp26mm",
-    "name": "노상치킨",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "경기",
-    "sigungu": "광명시",
-    "address": "경기도 광명시 소하로 81(8층 전부호 소하동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.44763869731676,
-    "lng": 126.88401902838808,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261005",
-    "addedAt": "20261005",
-    "transit": {
-      "station": {
-        "name": "금천구청역",
-        "lines": [
-          "경부선"
-        ],
-        "dist": 1283,
-        "walkMin": 19
-      },
-      "stops": [
-        {
-          "name": "소하동이마트",
-          "dist": 61,
-          "walkMin": 1
-        },
-        {
-          "name": "가리대사거리.소하상업지구",
-          "dist": 156,
-          "walkMin": 2
-        }
-      ],
-      "parking": [
-        {
-          "name": "소하동 제4",
-          "se": "공영",
-          "type": "노외",
-          "cap": 52,
-          "fee": "기본 30분 800원 · 1일 13,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2680-6499",
-          "dist": 44,
-          "walkMin": 1
-        },
-        {
-          "name": "소하동 제1",
-          "se": "공영",
-          "type": "노외",
-          "cap": 27,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2680-2266",
-          "dist": 100,
-          "walkMin": 1
-        },
-        {
-          "name": "소하동 제3",
-          "se": "공영",
-          "type": "노외",
-          "cap": 85,
-          "fee": "기본 30분 800원 · 1일 13,000원",
-          "hours": "08:00~23:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2680-6499",
-          "dist": 122,
-          "walkMin": 2
-        }
-      ]
-    }
-  },
-  {
     "id": "mxu9roz",
     "name": "노어스(NOUS)",
     "category": "식당",
@@ -92316,6 +92207,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mlca1d9",
+    "name": "라파스타",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "수원시",
+    "address": "경기도 수원시 장안구 덕영대로417번길 77(라동 102호 율전동, 장미아파트)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "",
+    "addedAt": "20261208"
   },
   {
     "id": "mtn7ujs",
@@ -107456,83 +107364,6 @@
     }
   },
   {
-    "id": "m3dpldi",
-    "name": "위자네",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "경기",
-    "sigungu": "안양시",
-    "address": "경기도 안양시 만안구 석천로 181(1층 석수동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.41273638877145,
-    "lng": 126.90887308265548,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260925",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "관악역",
-        "lines": [
-          "경부선"
-        ],
-        "dist": 762,
-        "walkMin": 11
-      },
-      "stops": [
-        {
-          "name": "석수시장.북부새마을금고",
-          "dist": 30,
-          "walkMin": 1
-        },
-        {
-          "name": "새마을금고",
-          "dist": 46,
-          "walkMin": 1
-        }
-      ],
-      "parking": [
-        {
-          "name": "대림아파트 뒤 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 77,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-8045-5255",
-          "dist": 447,
-          "walkMin": 7
-        },
-        {
-          "name": "화창초교 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 109,
-          "fee": "기본 30분 200원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-8045-5255",
-          "dist": 478,
-          "walkMin": 7
-        },
-        {
-          "name": "관악역2환승 주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 46,
-          "fee": "기본 30분 200원",
-          "hours": "09:00~17:00",
-          "days": "평일",
-          "tel": "031-8045-5255",
-          "dist": 657,
-          "walkMin": 10
-        }
-      ]
-    }
-  },
-  {
     "id": "mn33g84",
     "name": "위자네",
     "category": "식당",
@@ -107605,6 +107436,83 @@
           "tel": "031-357-6548",
           "dist": 566,
           "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "m3dpldi",
+    "name": "위자네",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "경기",
+    "sigungu": "안양시",
+    "address": "경기도 안양시 만안구 석천로 181(1층 석수동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 37.41273638877145,
+    "lng": 126.90887308265548,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260925",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "관악역",
+        "lines": [
+          "경부선"
+        ],
+        "dist": 762,
+        "walkMin": 11
+      },
+      "stops": [
+        {
+          "name": "석수시장.북부새마을금고",
+          "dist": 30,
+          "walkMin": 1
+        },
+        {
+          "name": "새마을금고",
+          "dist": 46,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "대림아파트 뒤 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 77,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 447,
+          "walkMin": 7
+        },
+        {
+          "name": "화창초교 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 109,
+          "fee": "기본 30분 200원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 478,
+          "walkMin": 7
+        },
+        {
+          "name": "관악역2환승 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 46,
+          "fee": "기본 30분 200원",
+          "hours": "09:00~17:00",
+          "days": "평일",
+          "tel": "031-8045-5255",
+          "dist": 657,
+          "walkMin": 10
         }
       ]
     }
@@ -215114,7 +215022,7 @@
     "address": "경상남도 밀양시 교동",
     "lat": 35.5038,
     "lng": 128.7698,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/03/3499803_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/05/3499805_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -227332,53 +227240,6 @@
           "tel": "",
           "dist": 1325,
           "walkMin": 20
-        }
-      ]
-    }
-  },
-  {
-    "id": "2603720",
-    "name": "누닝 펫푸드카페",
-    "category": "식당",
-    "sido": "인천",
-    "sigungu": "서해구",
-    "address": "인천광역시 서해구 청라커낼로 270 (청라동)",
-    "lat": 37.5325339155,
-    "lng": 126.6449644734,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/58/2603758_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "모든 반려견 출입가능",
-      "petType": "일부구역 동반가능",
-      "petNeed": "목줄 착용,매너벨트 착용",
-      "petEtc": "- 안거나 리드줄 칙용- 매너벨트 착용시 풀어놓아도 됨",
-      "petFacility": "",
-      "petRisk": "모든 반려견 출입가능"
-    },
-    "overview": "누닝 펫푸드카페는 반려견과 함께 커피 및 간단한 음료를 이용할 수 있는 애견동반카페로 운영하고 있다. 청라 커널웨이에 위치하고 있으며 청라수변공원 및 청라호수공원과 인접하여 반려견과 산책 중 쉬었다 갈 수 있는 휴식의 공간을 제공하고 있다. 소중한 반려견과 즐거운 시간을 보낼 수 있는 작지만 편안한 공간을 지향하고 있는 누닝 펫푸드카페는 단미사료제조업 정식 허가업체이며 천연의 재료로 깨끗하고 신선하게 애견수제간식을 만들고 있다. 보호자들을 위한 커피 등 간단한 음료와 함께 반려동물이 즐길 수 있는 다양한 펫푸드를 판매하고 있으며 시그니처 강아지 음료는 우유거품이 풍성하게 올라간 누닝퍼푸치노이다. 강아지 케이크와 베이커리 간식들도 이용할 수 있으며 강아지 음료를 제외한 간식들은 인터넷을 통해서 구매도 가능하다.",
-    "homepage": "",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "가정(루원시티)",
-        "lines": [
-          "인천지하철 2호선"
-        ],
-        "dist": 2817,
-        "walkMin": 42
-      },
-      "stops": [
-        {
-          "name": "청라2동행정복지센터",
-          "dist": 27,
-          "walkMin": 1
-        },
-        {
-          "name": "롯데캐슬",
-          "dist": 280,
-          "walkMin": 4
         }
       ]
     }

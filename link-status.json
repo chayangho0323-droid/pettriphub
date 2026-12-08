@@ -13,7 +13,7 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&page=1&searchDvsn1=A&picPrsId=&searchType3=&searchType1=&searchTxt=&unqId=2": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.ulju.ulsan.kr/tour/": {
   "state": "ok",
@@ -23,7 +23,7 @@
  "https://tour.paju.go.kr/user/tour/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.ulju.ulsan.kr/bulgogi/contents.do?mId=0401000000": {
   "state": "ok",
@@ -33,7 +33,7 @@
  "https://www.wonju.go.kr/tour원주시": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.miryang.go.kr/tur/EgovTourDetail.do?nmtIdx=38&mnNo=10301010000": {
   "state": "ok",
@@ -43,7 +43,7 @@
  "https://www.gyeongju.go.kr/tour/page.do?cmd=2&mnu_uid=2294&area_uid=160": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://visitgangneung.net/pub": {
   "state": "ok",
@@ -63,13 +63,13 @@
  "https://www.geochang.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://gangmunbeach.co.kr/비짓강릉": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gn.go.kr/tour/": {
   "state": "ok",
@@ -129,7 +129,7 @@
  "https://www.geochang.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.gaehwapark.co.kr/default/": {
@@ -146,7 +146,7 @@
  "http://www.geochang.go.kr/ssd/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.gyeongju.go.kr/tour": {
@@ -168,7 +168,7 @@
  "https://www.gyeongju.go.kr/tour/page.do?cmd=2&mnu_uid=2517&chaNo=3270": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.gyeongju.go.kr/tour": {
   "state": "ok",
@@ -179,12 +179,12 @@
  "http://www.gyeongju.go.kr/tour상상": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gyeongju.go.kr/tour/page.do?cmd=2&mnu_uid=2517&chaNo=3269": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gunsan.go.kr/tour/m2099/view/433883?": {
   "state": "ok",
@@ -213,7 +213,7 @@
  "https://www.sejong.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.bulguksa.or.kr": {
   "state": "ok",
@@ -235,7 +235,7 @@
  "https://www.geochang.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018443": {
@@ -258,7 +258,7 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&unqId=7": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.hantangeopark.kr/bbs/content.php?co_id=sight_01_04": {
   "state": "ok",
@@ -275,13 +275,13 @@
  "https://www.haman.go.kr/tour.web국가유산청": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.tongiltour.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://tour.daegu.go.kr/index.do?menu_id=00002942&menu_link=/front/tour/tourMapsView.do?tourId=KOATTR_128": {
@@ -351,20 +351,20 @@
  "https://www.gangjin.go.kr/culture": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.gurye.go.kr/tour/main.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.suyeong.go.kr": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "final": "https://www.suyeong.go.kr/index.suyeong"
  },
  "https://www.foresttrip.go.kr": {
   "state": "ok",
@@ -386,7 +386,7 @@
  "https://tour.pc.go.kr/Home": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/korea.5378": {
   "state": "unknown",
@@ -411,10 +411,10 @@
   "final": "https://kumkangsa.or.kr/"
  },
  "http://www.visitjeju.net/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "final": "https://www.visitjeju.net/en"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0103": {
   "state": "ok",
@@ -507,12 +507,12 @@
  "http://tour.gb.go.kr/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://tour.yangyang.go.kr/http://naksan-beach.co.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=377&lang_cd=ko": {
   "state": "ok",
@@ -528,7 +528,7 @@
  "https://www.sancheong.go.kr/tour/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609141897650": {
@@ -588,7 +588,7 @@
  "https://koreadmz.kr/geopark/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://hanokmaeul.co.kr": {
@@ -635,7 +635,7 @@
  "http://tour.damyang.go.kr문화재청": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/dal_bid/": {
@@ -703,7 +703,7 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&page=1&searchDvsn1=A&picPrsId=&searchType3=&searchType1=&searchTxt=&unqId=8": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://blog.naver.com/gulbw": {
   "state": "ok",
@@ -745,7 +745,7 @@
  "https://www.sokcho.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://tour.yd.go.kr/kor/sight/sightView.aspx?idx=248": {
@@ -804,7 +804,7 @@
  "https://www.namhae.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.instagram.com/camelia.forest": {
@@ -822,7 +822,7 @@
  "https://www.utour.go.kr/01198/01215/01886.web?amode=view&idx=1702&": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://hspark.hscity.go.kr/": {
   "state": "ok",
@@ -894,14 +894,14 @@
  "https://www.gangwon.to/gwtour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.maninforest.or.kr/kor/index.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.samcheok.go.kr/tour/01456/01466/02201.web": {
   "state": "ok",
@@ -922,13 +922,13 @@
  "https://tour.geoje.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.pocheon.go.kr/ktour/viewTnTursmResrceWeb.do?key=7366&resrceNo=223&sa2=CT011001": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.mazeland.co.kr": {
   "state": "unknown",
@@ -944,13 +944,13 @@
  "http://www.junggu.seoul.kr/tour/content.do?cmsid=14818&sf_category1=CWS1325&mode=view&page=&cid=98087638": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://tour.muan.go.krhttps://www.heritage.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.jejumarado.com/": {
@@ -988,13 +988,13 @@
  "https://tour.geoje.go.kr/user/smarttour/view.geoje?basicSid=19&tourFoodStyle=A01&menuCd=DOM_000008503001000000&pageIndex=1&searchType=BASIC_TITLE&basicSection2=&searchKeyword=": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.ydp.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://tour.muju.go.kr/bandiland/index.do": {
@@ -1006,7 +1006,7 @@
  "https://www.namhae.go.kr/tour/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.moochangpo.com/": {
@@ -1022,7 +1022,7 @@
  "https://www.iksan.go.kr/tour/index.iksan": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.miryang.go.kr": {
   "state": "ok",
@@ -1038,7 +1038,7 @@
  "https://banryeomaru.kr공식": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/millac_the_market_official": {
@@ -1066,8 +1066,9 @@
  },
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&unqId=18": {
   "state": "dead",
-  "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "status": 0,
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "20"
  },
  "https://www.korail.com/tour/touristIntor/tourBeltIntor/baegdu": {
   "state": "ok",
@@ -1110,7 +1111,7 @@
  "https://tour.gb.go.kr/travel/natureView.do?idx=6026": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gwgs.go.kr/prog/tursmCn/tour/sub02_12/view.do?cntno=128": {
   "state": "ok",
@@ -1131,7 +1132,7 @@
  "https://www.gyeongju.go.kr/tour/page.do?cmd=2&mnu_uid=2291&area_uid=27": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://tour.yeonggwang.go.kr": {
   "state": "dead",
@@ -1141,9 +1142,8 @@
  },
  "https://cms.seantour.com": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/boromwat_/": {
   "state": "ok",
@@ -1192,14 +1192,13 @@
  "https://bschildpark.bisco.or.kr/bschildpark/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "http://parks.seoul.go.kr/template/sub/dreamforest.do": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.tourandong.com": {
   "state": "ok",
@@ -1257,7 +1256,7 @@
  "https://www.jungnang.go.kr/portal/main/contents.do?menuNo=200596": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://tour.ihc.go.kr/hb/portal": {
@@ -1274,13 +1273,13 @@
  "https://visitgangneung.net사천해수욕장": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.gurye.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.djjunggu.go.kr/hyo/sub03_01_01.do": {
@@ -1290,9 +1289,8 @@
  },
  "https://www.sunchang.go.kr/tour/board/view.sunchang?menuCd=DOM_000000402003002000&boardId=BBS_0000006&dataSid=72": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.miryang.go.kr/tur/EgovTourDetail.do?nmtIdx=49&mnNo=10302090000": {
   "state": "ok",
@@ -1302,8 +1300,8 @@
  "https://www.bisco.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.gwangju.go.kr/envi/contentsView.do?pageId=envi35": {
   "state": "ok",
@@ -1361,13 +1359,13 @@
  "http://mirogarden.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.namhae.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_1_1&sngl=Y&ccbaCpno=1123820930000": {
@@ -1407,20 +1405,19 @@
  },
  "https://www.iksan.go.kr/tour/board/view.iksan?boardId=BBS_TOUR_TOUR&menuCd=DOM_000005901001000000&dataSid=263685": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://culture.bsseogu.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "20"
  },
  "https://www.busan.go.kr/nakdong": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.songpa.go.kr": {
@@ -1436,9 +1433,8 @@
  },
  "https://www.buyeo.go.kr/html/tour/국가유산청": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.songpa.go.kr/culture/contents.do?key=3851&": {
   "state": "ok",
@@ -1448,7 +1444,7 @@
  "https://parks.seoul.go.kr/template/sub/seoullo7017.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://parks.seoul.go.kr/": {
@@ -1476,9 +1472,8 @@
  },
  "http://www.seocheon.go.kr/tour": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.korail.com": {
   "state": "ok",
@@ -1506,14 +1501,14 @@
  "https://www.icjg.go.kr/tour/cttu0107a03#section2": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.icjg.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "http://www.spiritedgarden.com": {
   "state": "ok",
@@ -1540,7 +1535,7 @@
  "https://www.cwg.go.kr/tour/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://park.miryang.go.kr": {
@@ -1552,8 +1547,8 @@
  "https://www.cwg.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "20"
  },
  "http://www.paleozoicgp.com/": {
   "state": "ok",
@@ -1597,9 +1592,8 @@
  },
  "https://www.seongnam.go.kr/tour/tourVenue/tourVenueView.do?idx=42&menuIdx=1002457&division=G": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://tour.ihc.go.kr/hb/portal/sub01_03": {
   "state": "ok",
@@ -1638,20 +1632,19 @@
  },
  "https://www.insiseol.or.kr/park/": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.sokcho.go.kr/ct/tour/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.insiseol.or.kr/park": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.chuncheon.go.kr/tour/": {
@@ -1684,9 +1677,8 @@
  },
  "https://www.slc.or.kr/인천투어": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://soomyland.com/main/main.php": {
   "state": "ok",
@@ -1695,9 +1687,8 @@
  },
  "https://www.suseong.kr/tour/": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.bukgu.ulsan.kr/": {
   "state": "ok",
@@ -1712,15 +1703,13 @@
  },
  "https://www.hanriver.or.kr/ecology/33110_info1.php": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.suwon.go.kr/web/visitsuwon/tour05/pages.do?seqNo=147": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.bucheon.go.kr/": {
   "state": "ok",
@@ -1736,7 +1725,7 @@
  "https://koreadmz.kr/geopark": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.suanbo.or.kr": {
@@ -1747,9 +1736,8 @@
  },
  "http://www.sunchang.go.kr/tour/index.sunchang?menuCd=DOM_000000401001003000": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.soonsusheepfarm.com/": {
   "state": "ok",
@@ -1759,7 +1747,7 @@
  "https://www.suncheon.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.dolmenpark.kr": {
@@ -1777,7 +1765,7 @@
  "https://www.suncheon.go.kr/scanimal/0002/0002": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.somesevit.co.kr": {
@@ -1789,19 +1777,19 @@
  "http://www.suncheon.go.kr/nagan/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.suncheon.go.kr/tour/tourist/0008/0004/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://tour.ulsan.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.visitjeju.net/u/El5": {
@@ -1812,12 +1800,12 @@
  "https://www.gyeongju.go.kr/tour/page.do?cmd=2&mnu_uid=2292&area_uid=71": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&unqId=3": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://scbay.suncheon.go.kr/wetland": {
   "state": "ok",
@@ -1828,13 +1816,13 @@
  "https://www.suncheon.go.kr/tour/tourist/0009/0003/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.seocheon.go.kr/prog/tursmCn/v2/tour/sub01_01_02/view.do?cnt_no=24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.heritage.go.kr/": {
   "state": "ok",
@@ -1849,7 +1837,7 @@
  "https://www.spo1.or.kr/park/index.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://scbay.suncheon.go.kr/garden": {
@@ -1861,7 +1849,7 @@
  "http://www.hadong.go.kr/02640/02649/02758.web?amode=view&idx=1877": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.shsi.or.kr/": {
@@ -1883,13 +1871,13 @@
  "http://www.abai.co.kr속초": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.yeongdo.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.jeongseon.go.kr/tour": {
   "state": "ok",
@@ -1901,19 +1889,19 @@
  "https://www.gyeyang.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.abai.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.haman.go.kr/01834/01858/01872.web?amode=view&idx=635": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.gwgs.go.kr/": {
@@ -2023,7 +2011,7 @@
  "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=920": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "http://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=920"
  },
  "https://www.gwangjin.go.kr": {
@@ -2075,8 +2063,8 @@
  "http://botanicpark.seoul.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "20"
  },
  "https://yujinfang.kr/": {
   "state": "ok",
@@ -2102,7 +2090,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=91": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://yeonggeumjeong.co.kr/": {
   "state": "ok",
@@ -2118,7 +2106,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=94&tabTarget=1/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.ulju.ulsan.kr/onggi/": {
   "state": "ok",
@@ -2140,7 +2128,7 @@
  "https://www.osan.go.kr/petpark/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.yeosu.go.kr": {
   "state": "ok",
@@ -2151,7 +2139,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=29": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gangwon.to/gwtour/only/attraction?articleSeq=60612": {
   "state": "dead",
@@ -2250,7 +2238,7 @@
  "https://www.icjg.go.kr/tour/cttu0104a05": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://parks.seoul.go.kr": {
@@ -2272,8 +2260,10 @@
  "http://www.miryang.go.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
-  "final": "https://www.miryang.go.kr/"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "final": "https://www.miryang.go.kr/",
+  "suspect": true,
+  "lastError": "fetch failed"
  },
  "https://www.gongju.go.kr/tour": {
   "state": "unknown",
@@ -2397,7 +2387,7 @@
  "https://www.gptour.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/hwangpo_sailing_boat/": {
   "state": "unknown",
@@ -2405,10 +2395,9 @@
   "checkedAt": "2026-12-04T10:50:07.664Z"
  },
  "https://www.cheesepark.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "state": "unknown",
+  "status": 403,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.oktokki.com": {
   "state": "ok",
@@ -2547,7 +2536,7 @@
  "https://main.suncheon.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://tour.gwangju.go.kr/": {
@@ -2564,7 +2553,7 @@
  "http://www.jkbeach.com/2007/main/index.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://tour.asan.go.kr/tour/develop/m_tour/?m_mode=view&pds_no=2019111514554932522&PageNo=1": {
@@ -2597,7 +2586,7 @@
  "https://www.jindo.go.kr/tour/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.hantangeopark.kr/bbs/content.php?co_id=sight_01_03": {
   "state": "ok",
@@ -2620,7 +2609,7 @@
  "https://www.gn.go.kr/tour/index.dohttp://jumunjin-beach.co.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://chamsamherb.com/": {
   "state": "ok",
@@ -2655,7 +2644,7 @@
  "https://www.gbmg.go.kr/tour/contents.do?mId=0201050000": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.jeongeup.go.kr/": {
@@ -2667,23 +2656,23 @@
  "http://www.cdws.or.kr/open.content/hwarang/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.greenpark.co.kr/gnu/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.sokcho.go.kr/ct/tour/attraction/nature": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://csgeop.cs.go.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.cheongpungcablecar.com/": {
   "state": "ok",
@@ -2698,7 +2687,7 @@
  "https://www.hadong.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "https://www.dh.go.kr/tour/contents.do?key=1122": {
@@ -2719,7 +2708,7 @@
  "http://chnam.chungbuk.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://chunjangdae.or.kr/": {
@@ -2762,7 +2751,7 @@
  "https://tour.gb.go.kr/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.guc.or.kr/facility/park_taesan.php": {
   "state": "ok",
@@ -2782,7 +2771,7 @@
  "https://www.bisco.or.kr/taejongdae/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.palgongcablecar.com/": {
@@ -2801,10 +2790,10 @@
   "checkedAt": "2026-12-04T10:50:07.664Z"
  },
  "https://tour.shinan.go.kr/home/tour/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "final": "https://www.shinan.go.kr/home/tour//home/tour/"
  },
  "http://kamille.co.kr/": {
   "state": "ok",
@@ -2821,17 +2810,17 @@
  "https://tour.pc.go.kr/Home/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.pocheon.go.kr/ktour/viewTnTursmResrceWeb.do?resrceNo=7&sc1=ktour&sa2=CT011001&key=7033": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://tour.paju.go.kr/user/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://botanicpark.seoul.go.kr/front/arboretum/arboretum.do": {
   "state": "ok",
@@ -2853,12 +2842,12 @@
  "http://www.uljin.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://parks.seoul.go.k": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://artvalley.pcfac.or.kr/": {
@@ -2869,7 +2858,7 @@
  "http://innerharbor.pohang.go.kr": {
   "state": "dead",
   "status": 503,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/picnicdangdang": {
   "state": "unknown",
@@ -2899,7 +2888,7 @@
  "https://www2.junggu.ulsan.kr/tour/index.do": {
   "state": "dead",
   "status": 503,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://hcmoviethemepark.com/": {
   "state": "ok",
@@ -2925,7 +2914,7 @@
  "https://blog.naver.com/ariers공식": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.bluelinepark.com/": {
   "state": "ok",
@@ -2940,13 +2929,13 @@
  "http://www.yongkungsa.or.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.sunchang.go.kr/tour/index.sunchang?menuCd=DOM_000000401001004000": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.goyang.go.kr/haengju/haengju04/haengju04_4.jsp": {
   "state": "ok",
@@ -2984,7 +2973,7 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&page=4&searchDvsn1=A&picPrsId=&searchType3=&searchType1=&searchTxt=&unqId=24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gyeongju.go.kr/": {
   "state": "ok",
@@ -3049,13 +3038,13 @@
  "http://www.sciport.or.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://parks.seoul.go.kr/template/sub/culturetank.do": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.gyeongnam.go.kr/susan/": {
   "state": "ok",
@@ -3091,7 +3080,7 @@
  "https://www.jewelmuseum.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://5factory.kr/": {
@@ -3103,7 +3092,7 @@
  "http://www.bauzium.co.kr/공식": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.osulloc.com/": {
   "state": "ok",
@@ -3163,12 +3152,12 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.do?mId=001002005000000000&unqId=115": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.daldongnae.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://ohmygallery.co.kr/": {
@@ -3207,7 +3196,7 @@
  "https://www.gyeyang.go.kr/open_content/tour/mount/trail/dule.jsp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://clublespiacaravan.com/": {
@@ -3223,7 +3212,7 @@
  "http://www.campdream.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/kumbanga/": {
@@ -3255,7 +3244,7 @@
  "http://www.ywtour.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0116": {
@@ -3366,9 +3355,10 @@
   "checkedAt": "2026-12-04T10:50:07.664Z"
  },
  "http://www.영종씨사이드레일바이크.com": {
-  "state": "dead",
-  "status": 404,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "final": "http://www.xn--hy1b53d2uel3f8tggmbj0eda4e89lby8a.com/"
  },
  "http://www.oasisglamping.com": {
   "state": "ok",
@@ -3427,7 +3417,7 @@
  "http://www.railbike.co.kr": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-04T10:50:07.664Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.sunbike.kr/": {
   "state": "ok",
@@ -3552,7 +3542,7 @@
  "http://playathomegh.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.phoenixpark.co.kr": {
@@ -3618,19 +3608,19 @@
  "http://tour.haman.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://bokgoloc.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.airbnb.co.kr/rooms/1256582248927052245": {
   "state": "dead",
   "status": 410,
-  "checkedAt": "2026-12-05T03:02:24.458Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.delight107.kr": {
   "state": "ok",
@@ -3681,7 +3671,7 @@
  "https://goandong.modoo.at": {
   "state": "dead",
   "status": 200,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "modoo 서비스 종료"
  },
  "https://www.airbnb.co.kr/rooms/24879148?s=51&source_impression_id=p3_1587369842_gYsiv4THaN2j8F2F&guests=1&adults=1": {
@@ -3718,7 +3708,7 @@
  "http://tour.chuncheon.go.kr/contents.do?cid=11c74a6d47754a2cbb8a31329aca644f&categoryId=603&sdbSeq=272&obn=MAIN_TITLE&obt=asc&searchKeyword=&id=9d56ecc7f85647009e42e840f4a70208": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.kongis.kr/": {
@@ -3734,13 +3724,13 @@
  "https://www.cwg.go.kr/tour/selectTourCntntsWebView.do?tourNo=445&pageUnit=9&pageIndex=1&searchCnd=all&key=592&ctgry=21&sortTy=NM/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
-  "error": "fetch failed"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "20"
  },
  "http://haklimjae.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/feria902_pet?igsh=aW": {
@@ -3853,7 +3843,7 @@
  "http://www.hajodae.org/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/suwonhwaseongfortress_official/": {
@@ -3870,7 +3860,7 @@
  "http://hantan.cwg.go.kr/site/hantan/sub.do?key=1832": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.borinara.co.kr/": {
@@ -3882,7 +3872,7 @@
  "http://www.malifornia.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/jincheongun": {
@@ -3898,7 +3888,7 @@
  "http://tour.seocheon.go.kr/tour/sub01_01_01.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/parohostory": {
@@ -3914,7 +3904,7 @@
  "http://www.campingkorea.or.kr/main/main.htm": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-05T03:02:24.458Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.saha.go.kr/tour/contents.do?mId=0101030000": {
   "state": "ok",
@@ -3923,14 +3913,13 @@
  },
  "http://www.suyeong.go.kr/gwangalli/main.asp": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.7-eleven.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://sunnfun.haeundae.go.kr/": {
@@ -3941,7 +3930,7 @@
  "http://bisco.or.kr/bschildpark": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.yeomiji.or.kr": {
@@ -3953,7 +3942,7 @@
  "http://tour.gunsan.go.kr/index.gunsan": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.bulguksa.or.kr/": {
@@ -3982,13 +3971,13 @@
  "http://www.olympicpark.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://bisco.or.kr/taejongdae": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.haeundae.go.kr/tour/index.do": {
@@ -3998,9 +3987,8 @@
  },
  "http://tour.haeundae.go.kr/content/01_01_04.php": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
-  "error": "fetch failed"
+  "status": 404,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.chunjangdae.or.kr": {
   "state": "ok",
@@ -4011,13 +3999,13 @@
  "https://culture.jongno.go.kr/media/ko/conts/111/web.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.yongkungsa.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.maesil.co.kr/": {
@@ -4060,7 +4048,7 @@
  "http://www.dongmakbeach.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.suyeong.go.kr/tour/index.suyeong?menuCd=DOM_000001102004001000": {
@@ -4071,7 +4059,7 @@
  "http://www.galumlee.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.jungmunresort.com/ab-home": {
@@ -4147,7 +4135,7 @@
  "http://ganjeolgot.ulju.ulsan.kr/gan2014/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/liafgarden": {
@@ -4178,8 +4166,8 @@
  "https://www.chungbuk.go.kr/chnam": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
-  "error": "20"
+  "checkedAt": "2026-12-08T07:10:58.371Z",
+  "error": "fetch failed"
  },
  "https://www.heyri.net/": {
   "state": "ok",
@@ -4189,7 +4177,7 @@
  "http://guide.gyeongju.go.kr/deploy/thema/02/02_14/content/1191922_1309.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://instagram.com/dolharbangmuseum_official?igshid=12az2w9ix9ije": {
@@ -4200,7 +4188,7 @@
  "http://www.spo1.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://sagunjin.co.kr": {
@@ -4229,7 +4217,7 @@
  "http://nagan.suncheon.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.gaehwapark.co.kr": {
@@ -4246,7 +4234,7 @@
  "http://남해독일마을.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/shc2288": {
@@ -4295,7 +4283,7 @@
  "http://juknokwon.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://pensionbono.kr": {
@@ -4307,7 +4295,7 @@
  "http://www.anmyeonam.org/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://korean.visitkorea.or.kr/kor/bz15/where/where_tour.jsp?cid=130510": {
@@ -4347,7 +4335,7 @@
  "https://www.youtube.com/@user-zh7zg4pv6q": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-05T03:02:24.458Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://masianbeach.com/": {
   "state": "unknown",
@@ -4459,12 +4447,12 @@
  "http://www.ariihills.co.kr/webmain.asp": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-05T03:02:24.458Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.fairtalevillag.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://hangang.seoul.go.kr/archives/46695": {
@@ -4497,7 +4485,7 @@
  "https://scbay.travelbutler.co.kr/onboarding": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.railpark.co.kr": {
@@ -4532,7 +4520,7 @@
  "http://sstea.org": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "http://www.oceanrailbike.com/": {
@@ -6059,9 +6047,9 @@
   "checkedAt": "2026-12-07T02:26:27.627Z"
  },
  "https://www.instagram.com/seoajin_rooftop": {
-  "state": "unknown",
-  "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/loveisgre.en": {
   "state": "unknown",
@@ -6077,13 +6065,13 @@
  "https://www.seochocoffeestudio.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/dagwabang": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://daangn.com/kr/link/pickup/menu/19730551": {
   "state": "ok",
@@ -6093,32 +6081,32 @@
  "https://blog.naver.com/seoulansim_official": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/sunu.slow": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://instagram.com/saturdays__seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/from.soseo": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/sovat_coffee/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/songkyung_sotbab/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.barbambar.co.kr/": {
   "state": "ok",
@@ -6128,62 +6116,62 @@
  "https://www.instagram.com/supsup_279": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/soop_darak": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/skip.p.p": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/sul_in_421": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/sta_2_": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/shall_we_coffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/stillhaus.seoul/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/spacenodeulk/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/siempre.comodomingo/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://instagram.com/stone.and.water.kr": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/sogno_haus?igsh=NmU0dTdtZmNhM3Zu": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/winenotmw": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://app.catchtable.co.kr/ct/shop/villadebleu_sungsu": {
   "state": "ok",
@@ -6193,7 +6181,7 @@
  "https://m.site.naver.com/0HhFi": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://naver.me/xfeh2D7g": {
   "state": "ok",
@@ -6204,32 +6192,32 @@
  "https://smartstore.naver.com/seacave": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/our_rucola/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/ourbestseason": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://blog.naver.com/ari_gato_0314": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/aji_brunch": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/withpuppy_mungcafe": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://bomarket.co.kr/": {
   "state": "ok",
@@ -6240,99 +6228,99 @@
  "https://smartstore.naver.com/archivistcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.instagram.com/and.a_jujeom": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/yummystuffy": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://app.catchtable.co.kr/ct/shop/Songridanyangjo": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://app.catchtable.co.kr/ct/shop/Songridanyangjo"
  },
  "http://www.instagram.com/addictive.seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/aroadsidecafe": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://pf.kakao.com/_xmBHaxj": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/aroundhere_coffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/undervanilla_": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/hbc__coffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/untold_388/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cafe_yeoreumjip": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://blog.naver.com/n_bicorn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://litt.ly/thekindscene": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/after9_sinsa": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/youngwon.seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://youtube.com/channel/UC6K0JB4dIpTiGOErLW8OZ2w?feature=shared": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://www.youtube.com/channel/UC6K0JB4dIpTiGOErLW8OZ2w?feature=shared"
  },
  "https://blog.naver.com/yd_pochana": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/abovlcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://mukgolssambab.lovable.app/": {
   "state": "ok",
@@ -6342,22 +6330,22 @@
  "https://alohaturtle.creatorlink.net/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://blog.naver.com/lmadre": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/yego.xx_nonhyeon?igsh=MXZjM3l0dW4wOWZwbQ==&igsi=MXZjM3l0dW4wOWZwbQ==": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/hampersand/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.lespia.co.kr": {
   "state": "ok",
@@ -6374,325 +6362,325 @@
  "https://www.instagram.com/horno_seoul/?hl=ko": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/ohnuldak_master/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/horno_seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/ohvenu_hannam?igsh=MWY1cDNteGlteTVxNA%3D%3D&utm_source=qr": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/horno_seoul/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/odee_coffee_house": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/okgogip_nakseongdae": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/w.a.f_seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/jyj_brunch_cafe/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/omjam/best?cp=1": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/yulmok_coffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/eeo_coffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://app.catchtable.co.kr/ct/shop/osteriaoro?from=share&type=DINING": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://app.catchtable.co.kr/ct/shop/hornomokdong": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://www.yricafe.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/coco2343": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://pf.kakao.com/_JSxbwn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://youtube.com/@rockspoon21?si=cBZDcRATvj1aXHlk": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://www.youtube.com/@rockspoon21?si=cBZDcRATvj1aXHlk"
  },
  "https://www.instagram.com/eiin.room": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/eeffoc.cafe/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/easywhitebread_official": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/ilgwa_?igsh=MWF4eXdxbHgwazZiZQ==": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/enthuse_coffeehouse": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/jandi_sok": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/jogakzip.cafe?igsh=MWpuYzMyem51MnBqaw%3D%3D&utm_source=qr": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/johyo_official": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/chagoburger": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/jins_barba": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cha.boee/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cherrycoffee_seoul/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cheatkey_room?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/KANAE__yaksu": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/chips.town": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cafe_denu": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cafe_noburden": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://blog.naver.com/cafe_eats": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/bonjak_tteok": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/coffee.pyeonghwa": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cafeporch_official": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://onethird.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://onethird.kr/"
  },
  "https://www.instagram.com/coffee_store_anam/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/coffee_at_market": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/conis.yeonnam": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cakebarseoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/come_for_coffee/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/core_yeonhui": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/komorebi_the_moments": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/cosiacoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cafe_kyo": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cucumbird_": {
-  "state": "ok",
-  "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "state": "unknown",
+  "status": 429,
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/cookheeandcuphee/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/crestowncoffee_official": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/creambagel_jamsil/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/kino_yeonhui": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/kingbro_mangwon": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/tabi_playground": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/tapenade_": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/tal_anju": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/today.todak": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://instagram.com/cafe_everydaycoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/_twolittlebakers": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/tuccicci_": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/trakii.official?igsh=b3oybXlzNWY0NW55&utm_source=qr": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/trem_seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/tippingpoint_hannam": {
   "state": "unknown",
@@ -6717,23 +6705,23 @@
  "http://instagram.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://www.instagram.com/"
  },
  "https://smartstore.naver.com/qqqqcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://daangn.com/kr/link/pickup/menu/18160196": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://smartstore.naver.com/creambagel": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "http://instagram.com/palmsprings_group": {
   "state": "unknown",
@@ -6798,7 +6786,7 @@
  "http://www.instagram.com/two_bbul205": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/fillycoffee.seoul": {
   "state": "unknown",
@@ -6829,7 +6817,7 @@
  "https://smartstore.naver.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://sell.smartstore.naver.com/"
  },
  "http://www.instagram.com/heritage_clubb": {
@@ -6890,7 +6878,7 @@
  "http://0226028169.tshome.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-30T02:49:30.195Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "final": "https://0226028169.tshome.co.kr/"
  },
  "https://www.instagram.com/huhulounge": {
@@ -7909,7 +7897,7 @@
  "https://buly.kr/7QNM2YA": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-05T03:02:24.458Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "20"
  },
  "http://www.wandoro.co.kr": {
@@ -10058,7 +10046,7 @@
  "http://tour.chuncheon.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-04T10:50:07.664Z",
+  "checkedAt": "2026-12-08T07:10:58.371Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/abbeyroad_wirye": {
@@ -11233,17 +11221,17 @@
  "https://www.instagram.com/soonseo_kr/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/stereocoffee_seoul/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://www.instagram.com/isle.seoul": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-11-30T02:49:30.195Z"
+  "checkedAt": "2026-12-08T07:10:58.371Z"
  },
  "https://talk.naver.com/profile/wk3ftvb": {
   "state": "ok",
