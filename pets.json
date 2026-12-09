@@ -17139,7 +17139,7 @@
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "",
+    "photoTried": "20261209",
     "addedAt": "20261208"
   },
   {
@@ -20039,7 +20039,7 @@
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "",
+    "photoTried": "20261209",
     "addedAt": "20261208"
   },
   {
@@ -31807,7 +31807,7 @@
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "",
+    "photoTried": "20261209",
     "addedAt": "20261208"
   },
   {
@@ -41049,83 +41049,6 @@
     }
   },
   {
-    "id": "mag7mv8",
-    "name": "송경솥밥",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "광주",
-    "sigungu": "동구",
-    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.150317591447546,
-    "lng": 126.92549246757514,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260917",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "문화전당(구도청)",
-        "lines": [
-          "광주도시철도 1호선"
-        ],
-        "dist": 644,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "농장다리",
-          "dist": 160,
-          "walkMin": 2
-        },
-        {
-          "name": "동구노인종합복지관",
-          "dist": 189,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "월드주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 10,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 103,
-          "walkMin": 2
-        },
-        {
-          "name": "장동주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 17,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 138,
-          "walkMin": 2
-        },
-        {
-          "name": "엑스포주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 18,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 173,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "m4jjnjw",
     "name": "송경솥밥",
     "category": "식당",
@@ -41198,6 +41121,83 @@
           "tel": "062-360-7810",
           "dist": 857,
           "walkMin": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "mag7mv8",
+    "name": "송경솥밥",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "광주",
+    "sigungu": "동구",
+    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.150317591447546,
+    "lng": 126.92549246757514,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260917",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "문화전당(구도청)",
+        "lines": [
+          "광주도시철도 1호선"
+        ],
+        "dist": 644,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "농장다리",
+          "dist": 160,
+          "walkMin": 2
+        },
+        {
+          "name": "동구노인종합복지관",
+          "dist": 189,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "월드주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 103,
+          "walkMin": 2
+        },
+        {
+          "name": "장동주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 17,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "엑스포주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 173,
+          "walkMin": 3
         }
       ]
     }
@@ -50478,83 +50478,6 @@
     }
   },
   {
-    "id": "m4h7d5j",
-    "name": "스트럿",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "부산",
-    "sigungu": "해운대구",
-    "address": "부산광역시 해운대구 달맞이길62번길 6-8(1층 중동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.160939598620025,
-    "lng": 129.17098601038973,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260917",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "중동",
-        "lines": [
-          "부산 도시철도 2호선"
-        ],
-        "dist": 668,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "미포.문탠로드입구",
-          "dist": 154,
-          "walkMin": 2
-        },
-        {
-          "name": "해운대로데오거리",
-          "dist": 246,
-          "walkMin": 4
-        }
-      ],
-      "parking": [
-        {
-          "name": "문탠로드관광 공영",
-          "se": "공영",
-          "type": "노외",
-          "cap": 98,
-          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
-          "hours": "00:01~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4885",
-          "dist": 50,
-          "walkMin": 1
-        },
-        {
-          "name": "달맞이주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 11,
-          "fee": "유료 (요금 현장 확인)",
-          "hours": "10:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4887",
-          "dist": 24,
-          "walkMin": 1
-        },
-        {
-          "name": "미포주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 15,
-          "fee": "유료 (요금 현장 확인)",
-          "hours": "10:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4887",
-          "dist": 82,
-          "walkMin": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "mn5ebtr",
     "name": "스트럿",
     "category": "식당",
@@ -50627,6 +50550,83 @@
           "tel": "051-607-6922",
           "dist": 1038,
           "walkMin": 15
+        }
+      ]
+    }
+  },
+  {
+    "id": "m4h7d5j",
+    "name": "스트럿",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "부산",
+    "sigungu": "해운대구",
+    "address": "부산광역시 해운대구 달맞이길62번길 6-8(1층 중동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.160939598620025,
+    "lng": 129.17098601038973,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20260917",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "중동",
+        "lines": [
+          "부산 도시철도 2호선"
+        ],
+        "dist": 668,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "미포.문탠로드입구",
+          "dist": 154,
+          "walkMin": 2
+        },
+        {
+          "name": "해운대로데오거리",
+          "dist": 246,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "문탠로드관광 공영",
+          "se": "공영",
+          "type": "노외",
+          "cap": 98,
+          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
+          "hours": "00:01~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4885",
+          "dist": 50,
+          "walkMin": 1
+        },
+        {
+          "name": "달맞이주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 11,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 24,
+          "walkMin": 1
+        },
+        {
+          "name": "미포주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 15,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 82,
+          "walkMin": 1
         }
       ]
     }
@@ -55043,6 +55043,83 @@
           "tel": "",
           "dist": 1164,
           "walkMin": 17
+        }
+      ]
+    }
+  },
+  {
+    "id": "mu99mdo",
+    "name": "롯데동부산 수운당",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "부산",
+    "sigungu": "기장군",
+    "address": "부산광역시 기장군 기장읍 기장해안로 147(롯데몰 동부산점 3층)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.19228471983105,
+    "lng": 129.2125692289126,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261209",
+    "addedAt": "20261209",
+    "transit": {
+      "station": {
+        "name": "오시리아역",
+        "lines": [
+          "동해선"
+        ],
+        "dist": 588,
+        "walkMin": 9
+      },
+      "stops": [
+        {
+          "name": "이케아앞",
+          "dist": 177,
+          "walkMin": 3
+        },
+        {
+          "name": "동부산아울렛",
+          "dist": 197,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "롯데주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 617,
+          "walkMin": 9
+        },
+        {
+          "name": "송정",
+          "se": "민영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 982,
+          "walkMin": 15
+        },
+        {
+          "name": "죽도공원",
+          "se": "공영",
+          "type": "노외",
+          "cap": 46,
+          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4882",
+          "dist": 1409,
+          "walkMin": 21
         }
       ]
     }
@@ -60116,6 +60193,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mrf7lw8",
+    "name": "빵주까 동성로점",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "대구",
+    "sigungu": "중구",
+    "address": "대구광역시 중구 달구벌대로 2135(1층 봉산동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261209",
+    "addedAt": "20261209"
   },
   {
     "id": "mpokmig",
@@ -68550,9 +68644,9 @@
     "source": "mfds",
     "lat": null,
     "lng": null,
-    "image": "",
-    "tourId": "",
-    "photoTried": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/74/3537474_image2_1.jpg",
+    "tourId": "2834224",
+    "photoTried": "20261209",
     "addedAt": "20261208"
   },
   {
@@ -70917,13 +71011,13 @@
     }
   },
   {
-    "id": "mvwvo56",
+    "id": "mky6sl0",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -70994,13 +71088,13 @@
     }
   },
   {
-    "id": "mky6sl0",
+    "id": "mvwvo56",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -92222,7 +92316,7 @@
     "lng": null,
     "image": "",
     "tourId": "",
-    "photoTried": "",
+    "photoTried": "20261209",
     "addedAt": "20261208"
   },
   {
@@ -178396,10 +178490,10 @@
     "category": "관광지",
     "sido": "제주",
     "sigungu": "서귀포시",
-    "address": "제주특별자치도 서귀포시 표선면 가시리",
-    "lat": 33.3608276172,
-    "lng": 126.7818122232,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/45/3523545_image2_1.jpg",
+    "address": "제주특별자치도 서귀포시 표선면 가시리 산2",
+    "lat": 33.3608,
+    "lng": 126.7818,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/45/3523545_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -188500,7 +188594,7 @@
     "address": "경상북도 구미시 3공단1로 191",
     "lat": 36.0970697843,
     "lng": 128.401926298,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/37/3029537_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/36/3029536_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -210188,91 +210282,6 @@
     }
   },
   {
-    "id": "2946228",
-    "name": "익선동 한옥거리",
-    "category": "관광지",
-    "sido": "기타",
-    "sigungu": "",
-    "address": "",
-    "lat": 37.5737675037,
-    "lng": 126.9901419773,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/22/2947522_image2_1.jpg",
-    "tel": "",
-    "official": false,
-    "source": "tour",
-    "petInfo": {
-      "petSize": "전 견종 동반 가능",
-      "petType": "일부구역 동반가능",
-      "petNeed": "목줄 착용",
-      "petEtc": "- 각 가게 개별 정책 문의 필요\n- 맹견의 경우, 입마개 착용 필수\n- 배변봉투 지참 및 배변처리 필수",
-      "petFacility": "",
-      "petRisk": ""
-    },
-    "overview": "'플레이 서울' NCT 편\n'플레이 서울'에서 NCT의 제노와 천러가 익선동 한옥거리에서 SNS 감성 핫 플레이스 투어를 선보였다. 골목과 한옥이 어우러진 익선동에서 감성 식당 포토존, 운세 알아보기, 독특한 체험으로 익선동 여행의 재미를 전달했다. 오래된 숙박업소를 개조한 카페로 층마다 분위기가 달라 재미있는 공간인 '호텔 세느장'과 플라워 디퓨저를 만들어 선물하면 좋은 향수 공방 '아씨방앗간'에 들려보자.",
-    "homepage": "",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "종로3가(탑골공원)",
-        "lines": [
-          "5호선"
-        ],
-        "dist": 138,
-        "walkMin": 2
-      },
-      "stops": [
-        {
-          "name": "종로1.2.3.4가동주민센터",
-          "dist": 111,
-          "walkMin": 2
-        },
-        {
-          "name": "종로사우나",
-          "dist": 211,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "종묘",
-          "se": "공영",
-          "type": "노외",
-          "cap": 1317,
-          "fee": "기본 5분 400원 · 추가 5분 400원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2290-6166",
-          "dist": 422,
-          "walkMin": 6
-        },
-        {
-          "name": "탑골공원",
-          "se": "공영",
-          "type": "노상",
-          "cap": 2,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 396,
-          "walkMin": 6
-        },
-        {
-          "name": "청계1(북)",
-          "se": "공영",
-          "type": "노상",
-          "cap": 12,
-          "fee": "기본 5분 750원 · 추가 5분 750원",
-          "hours": "09:00~19:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 579,
-          "walkMin": 9
-        }
-      ]
-    }
-  },
-  {
     "id": "264353",
     "name": "인사동",
     "category": "관광지",
@@ -226971,9 +226980,9 @@
     "sido": "강원",
     "sigungu": "고성군",
     "address": "강원특별자치도 고성군 토성면 천진해변길 43",
-    "lat": 38.2606724874,
-    "lng": 128.5598869325,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/71/2793071_image2_1.jpg",
+    "lat": 38.2606142752,
+    "lng": 128.5598602901,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/71/2793071_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -226991,18 +227000,6 @@
     "transit": {
       "parking": [
         {
-          "name": "고성군복합국민체육센터",
-          "se": "공영",
-          "type": "부설",
-          "cap": 20,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "033-680-3021",
-          "dist": 139,
-          "walkMin": 2
-        },
-        {
           "name": "천진5길",
           "se": "공영",
           "type": "노외",
@@ -227011,7 +227008,19 @@
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
           "tel": "033-680-3021",
-          "dist": 144,
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "고성군복합국민체육센터",
+          "se": "공영",
+          "type": "부설",
+          "cap": 20,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "033-680-3021",
+          "dist": 140,
           "walkMin": 2
         },
         {
@@ -227023,7 +227032,7 @@
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
           "tel": "033-680-3021",
-          "dist": 95,
+          "dist": 88,
           "walkMin": 1
         }
       ]
@@ -228254,9 +228263,9 @@
     "sido": "강원",
     "sigungu": "원주시",
     "address": "강원특별자치도 원주시 호저면 칠봉로 109-127",
-    "lat": 37.4066870985,
-    "lng": 127.9145018054,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/15/2665615_image2_1.jpg",
+    "lat": 37.4066348789,
+    "lng": 127.914481369,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/15/2665615_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -228885,8 +228894,8 @@
     "sido": "경기",
     "sigungu": "고양시",
     "address": "경기도 고양시 일산동구 무궁화로 43-50 (장항동)",
-    "lat": 37.6651331847469,
-    "lng": 126.766567670006,
+    "lat": 37.6651331847,
+    "lng": 126.76656767,
     "image": "",
     "tel": "",
     "official": false,
