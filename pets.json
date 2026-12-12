@@ -134806,6 +134806,23 @@
     }
   },
   {
+    "id": "mwyn2rv",
+    "name": "안림로286",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "충북",
+    "sigungu": "충주시",
+    "address": "충청북도 충주시 안림로 286(2층 안림동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261212",
+    "addedAt": "20261212"
+  },
+  {
     "id": "mg4idqu",
     "name": "앤쏘온(Cafe&so,on)",
     "category": "식당",
@@ -135748,6 +135765,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "m195b0s",
+    "name": "히어로",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "충북",
+    "sigungu": "충주시",
+    "address": "충청북도 충주시 대소원면 첨단산업8로 4-14(1층)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261212",
+    "addedAt": "20261212"
   },
   {
     "id": "mib0q90",
@@ -189643,9 +189677,9 @@
     "sido": "전남",
     "sigungu": "여수시",
     "address": "전남광주통합특별시 여수시 만성리길 15-1",
-    "lat": 34.7771528453,
-    "lng": 127.7447914615,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/64/3306364_image2_1.jpg",
+    "lat": 34.7771144287,
+    "lng": 127.7447710302,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/64/3306364_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -189664,12 +189698,12 @@
       "stops": [
         {
           "name": "만성리해수욕장관리사무소",
-          "dist": 29,
+          "dist": 33,
           "walkMin": 1
         },
         {
           "name": "만성리해수욕장 입구",
-          "dist": 190,
+          "dist": 186,
           "walkMin": 3
         }
       ]
@@ -207264,9 +207298,9 @@
     "category": "관광지",
     "sido": "서울",
     "sigungu": "용산구",
-    "address": "서울특별시 용산구 서빙고로 185 (용산동6가)",
-    "lat": 37.5199922919,
-    "lng": 126.983250722,
+    "address": "서울특별시 용산구 서빙고로 137 (용산동6가)",
+    "lat": 37.5247022358,
+    "lng": 126.9777402465,
     "image": "https://tong.visitkorea.or.kr/cms/resource/49/3507949_image2_1.jpg",
     "tel": "",
     "official": false,
@@ -207284,37 +207318,37 @@
     "addedAt": "20260915",
     "transit": {
       "station": {
-        "name": "서빙고역",
+        "name": "이촌역",
         "lines": [
           "경원선"
         ],
-        "dist": 452,
-        "walkMin": 7
+        "dist": 425,
+        "walkMin": 6
       },
       "stops": [
         {
-          "name": "서빙고신동아아파트",
-          "dist": 281,
-          "walkMin": 4
+          "name": "이촌역",
+          "dist": 405,
+          "walkMin": 6
         },
         {
-          "name": "신동아APT",
-          "dist": 293,
-          "walkMin": 4
+          "name": "국립중앙박물관용산가족공원",
+          "dist": 419,
+          "walkMin": 6
         }
       ],
       "parking": [
         {
-          "name": "동작대교",
+          "name": "이촌1동",
           "se": "공영",
-          "type": "노외",
-          "cap": 88,
-          "fee": "기본 5분 120원 · 추가 5분 120원",
-          "hours": "08:00~22:00",
+          "type": "노상",
+          "cap": 12,
+          "fee": "기본 5분 250원 · 추가 2분 51,000원",
+          "hours": "09:00~21:00",
           "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 241,
-          "walkMin": 4
+          "tel": "02-749-5314",
+          "dist": 541,
+          "walkMin": 8
         },
         {
           "name": "한강쇼핑",
@@ -207325,20 +207359,20 @@
           "hours": "10:00~20:00",
           "days": "평일+토요일",
           "tel": "02-749-5314",
-          "dist": 407,
-          "walkMin": 6
+          "dist": 715,
+          "walkMin": 11
         },
         {
-          "name": "이촌1동",
+          "name": "동작대교",
           "se": "공영",
-          "type": "노상",
-          "cap": 12,
-          "fee": "기본 5분 250원 · 추가 2분 51,000원",
-          "hours": "09:00~21:00",
+          "type": "노외",
+          "cap": 88,
+          "fee": "기본 5분 120원 · 추가 5분 120원",
+          "hours": "08:00~22:00",
           "days": "평일+토요일+공휴일",
-          "tel": "02-749-5314",
-          "dist": 793,
-          "walkMin": 12
+          "tel": "",
+          "dist": 946,
+          "walkMin": 14
         }
       ]
     }
@@ -213994,10 +214028,10 @@
     "category": "관광지",
     "sido": "경북",
     "sigungu": "문경시",
-    "address": "경상북도 문경시 마성면 신현리",
-    "lat": 36.6620739267,
-    "lng": 128.1264681092,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/80/3584880_image2_1.jpg",
+    "address": "경상북도 문경시 마성면 신현리 산41",
+    "lat": 36.6620247537,
+    "lng": 128.1264447735,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3584880_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -214016,12 +214050,12 @@
       "stops": [
         {
           "name": "진남",
-          "dist": 211,
+          "dist": 206,
           "walkMin": 3
         },
         {
           "name": "봉생교",
-          "dist": 363,
+          "dist": 364,
           "walkMin": 5
         }
       ]
@@ -224418,9 +224452,9 @@
     "sido": "강원",
     "sigungu": "화천군",
     "address": "강원특별자치도 화천군 화천읍 비수구미길 145-145",
-    "lat": 38.2065846349,
-    "lng": 127.8501282864,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/48/2745348_image2_1.JPG",
+    "lat": 38.2065265843,
+    "lng": 127.8501062599,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/48/2745348_image2_1.JPG",
     "tel": "",
     "official": false,
     "source": "tour",
