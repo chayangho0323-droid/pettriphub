@@ -5,7 +5,7 @@
     <link>https://pettriphub.kr/</link>
     <description>강아지·고양이와 함께 갈 수 있는 전국 카페, 식당, 관광지, 숙소. 식약처 등록 업소 + 한국관광공사 동반여행지, 매일 자동 갱신</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:47:12 GMT</lastBuildDate>
     <item>
       <title>코딩하루라운지 양우연베이커리카페 — 경남 진주시 애견동반 카페</title>
       <link>https://pettriphub.kr/place/mewb4y1.html</link>
@@ -29,6 +29,15 @@
       <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
       <description>경기 화성시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 화성시 효행구 봉담읍 와우로34번길 65(신명아파트 상가동 지층층 B01,B02호)</description>
+    </item>
+    <item>
+      <title>하이원 하늘길 트레킹 — 강원 정선군 반려견 동반 레포츠</title>
+      <link>https://pettriphub.kr/place/2674762.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/2674762.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <category>레포츠</category>
+      <description>강원 정선군에 있는 반려동물 동반 레포츠. 강원특별자치도 정선군 고한읍 하이원길 265-1</description>
+      <enclosure url="https://tong.visitkorea.or.kr/cms/resource/24/2674824_image2_1.JPG" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>파파스테이크 — 충남 태안군 애견동반 식당</title>
@@ -400,14 +409,6 @@
       <pubDate>Thu, 03 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
       <description>부산 연제구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 연제구 월드컵대로145번길 84(1층 일부호 연산동)</description>
-    </item>
-    <item>
-      <title>파즈(Paz) — 인천 남동구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/m2mjuex.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m2mjuex.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>인천 남동구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 남동구 인주대로850번길 23(1층 만수동)</description>
     </item>
   </channel>
 </rss>
