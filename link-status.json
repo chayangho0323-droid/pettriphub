@@ -367,12 +367,10 @@
   "error": "20"
  },
  "http://www.suyeong.go.kr": {
-  "state": "ok",
-  "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
-  "final": "https://www.suyeong.go.kr/index.suyeong",
-  "suspect": true,
-  "lastError": "fetch failed"
+  "state": "dead",
+  "status": 0,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr": {
   "state": "ok",
@@ -422,7 +420,7 @@
  "http://www.visitjeju.net/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.visitjeju.net/en"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0103": {
@@ -469,7 +467,7 @@
  "http://www.taean.go.kr/tour.do": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.taean.go.kr/tour.do"
  },
  "http://gyeongju.go.kr/tour": {
@@ -967,7 +965,7 @@
  "http://www.junggu.seoul.kr/tour/content.do?cmsid=14818&sf_category1=CWS1325&mode=view&page=&cid=98087638": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.junggu.seoul.kr/tour/content.do?cmsid=14818&sf_category1=CWS1325&mode=view&page=&cid=98087638"
  },
  "http://tour.muan.go.krhttps://www.heritage.go.kr": {
@@ -1467,7 +1465,7 @@
  "https://www.buyeo.go.kr/html/tour/국가유산청": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.buyeo.go.kr/tour/index.do"
  },
  "https://www.songpa.go.kr/culture/contents.do?key=3851&": {
@@ -1863,7 +1861,7 @@
  "https://www.seocheon.go.kr/prog/tursmCn/v2/tour/sub01_01_02/view.do?cnt_no=24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.heritage.go.kr/": {
   "state": "ok",
@@ -1892,7 +1890,7 @@
  "http://www.hadong.go.kr/02640/02649/02758.web?amode=view&idx=1877": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.shsi.or.kr/": {
@@ -1914,13 +1912,13 @@
  "http://www.abai.co.kr속초": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.yeongdo.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.jeongseon.go.kr/tour": {
   "state": "ok",
@@ -1930,19 +1928,19 @@
  "https://www.gyeyang.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "http://www.abai.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.haman.go.kr/01834/01858/01872.web?amode=view&idx=635": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "https://www.gwgs.go.kr/": {
@@ -2053,7 +2051,7 @@
  "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=920": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "http://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=920"
  },
  "https://www.gwangjin.go.kr": {
@@ -2132,7 +2130,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=91": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://yeonggeumjeong.co.kr/": {
   "state": "ok",
@@ -2148,7 +2146,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=94&tabTarget=1/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.ulju.ulsan.kr/onggi/": {
   "state": "ok",
@@ -2170,7 +2168,7 @@
  "https://www.osan.go.kr/petpark/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.yeosu.go.kr": {
   "state": "ok",
@@ -2181,7 +2179,7 @@
  "https://parks.seoul.go.kr/parks/detailView.do?pIdx=29": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.gangwon.to/gwtour/only/attraction?articleSeq=60612": {
   "state": "dead",
@@ -2279,14 +2277,14 @@
  "https://www.icjg.go.kr/tour/cttu0104a05": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "http://parks.seoul.go.kr": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://parks.seoul.go.kr/"
  },
  "https://www.wonju.go.kr/tour/": {
   "state": "ok",
@@ -2352,7 +2350,7 @@
  "http://www.elandcruise.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.yongin.go.kr": {
@@ -2422,7 +2420,7 @@
  "https://www.gptour.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/hwangpo_sailing_boat/": {
   "state": "ok",
@@ -2433,7 +2431,7 @@
  "https://www.cheesepark.kr/": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.oktokki.com": {
   "state": "ok",
@@ -2466,10 +2464,10 @@
   "final": "https://hangang.seoul.go.kr/"
  },
  "http://tour.pc.go.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://tour.pc.go.kr/Home/index"
  },
  "https://www.pohang.go.kr/phtour/wmap/tourInformation/view.do?menu_idx=19&tour_info_idx=221&type=&cate_id=72&representative_views=&recommended_travel=&recommended_travel_yn=&region=&hygiene_grade=0&vaucher_yn=N&search_type=tour_info_name&search_text=&viewPage=2": {
   "state": "ok",
@@ -2578,7 +2576,7 @@
  "https://main.suncheon.go.kr/tour": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "https://tour.gwangju.go.kr/": {
@@ -2595,7 +2593,7 @@
  "http://www.jkbeach.com/2007/main/index.html": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://tour.asan.go.kr/tour/develop/m_tour/?m_mode=view&pds_no=2019111514554932522&PageNo=1": {
@@ -2629,7 +2627,7 @@
  "https://www.jindo.go.kr/tour/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.hantangeopark.kr/bbs/content.php?co_id=sight_01_03": {
   "state": "ok",
@@ -2651,9 +2649,8 @@
  },
  "https://www.gn.go.kr/tour/index.dohttp://jumunjin-beach.co.kr": {
   "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "20"
+  "status": 404,
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://chamsamherb.com/": {
   "state": "ok",
@@ -2689,35 +2686,35 @@
  "https://www.gbmg.go.kr/tour/contents.do?mId=0201050000": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.jeongeup.go.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.jeongeup.go.kr/index.jeongeup"
  },
  "http://www.cdws.or.kr/open.content/hwarang/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.greenpark.co.kr/gnu/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.sokcho.go.kr/ct/tour/attraction/nature": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "20"
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "error": "fetch failed"
  },
  "https://csgeop.cs.go.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.cheongpungcablecar.com/": {
   "state": "ok",
@@ -2732,7 +2729,7 @@
  "https://www.hadong.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "https://www.dh.go.kr/tour/contents.do?key=1122": {
@@ -2753,7 +2750,7 @@
  "http://chnam.chungbuk.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "http://chunjangdae.or.kr/": {
@@ -2798,7 +2795,7 @@
  "https://tour.gb.go.kr/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.guc.or.kr/facility/park_taesan.php": {
   "state": "ok",
@@ -2818,7 +2815,7 @@
  "https://www.bisco.or.kr/taejongdae/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "http://www.palgongcablecar.com/": {
@@ -2840,10 +2837,8 @@
  "https://tour.shinan.go.kr/home/tour/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
-  "final": "https://www.shinan.go.kr/home/tour//home/tour/",
-  "suspect": true,
-  "lastError": "20"
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.shinan.go.kr/home/tour//home/tour/"
  },
  "http://kamille.co.kr/": {
   "state": "ok",
@@ -2860,17 +2855,17 @@
  "https://tour.pc.go.kr/Home/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.pocheon.go.kr/ktour/viewTnTursmResrceWeb.do?resrceNo=7&sc1=ktour&sa2=CT011001&key=7033": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://tour.paju.go.kr/user/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://botanicpark.seoul.go.kr/front/arboretum/arboretum.do": {
   "state": "ok",
@@ -2892,12 +2887,12 @@
  "http://www.uljin.go.kr/tour": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://parks.seoul.go.k": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://artvalley.pcfac.or.kr/": {
@@ -2908,7 +2903,7 @@
  "http://innerharbor.pohang.go.kr": {
   "state": "dead",
   "status": 503,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/picnicdangdang": {
   "state": "ok",
@@ -2941,7 +2936,7 @@
  "https://www2.junggu.ulsan.kr/tour/index.do": {
   "state": "dead",
   "status": 503,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://hcmoviethemepark.com/": {
   "state": "ok",
@@ -2967,7 +2962,7 @@
  "https://blog.naver.com/ariers공식": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.bluelinepark.com/": {
   "state": "ok",
@@ -2982,13 +2977,13 @@
  "http://www.yongkungsa.or.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.sunchang.go.kr/tour/index.sunchang?menuCd=DOM_000000401001004000": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.goyang.go.kr/haengju/haengju04/haengju04_4.jsp": {
   "state": "ok",
@@ -3030,7 +3025,7 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.ulsan?mId=001002001000000000&page=4&searchDvsn1=A&picPrsId=&searchType3=&searchType1=&searchTxt=&unqId=24": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.gyeongju.go.kr/": {
   "state": "ok",
@@ -3105,10 +3100,10 @@
   "checkedAt": "2026-12-22T03:39:17.212Z"
  },
  "https://www.gyeongnam.go.kr/susan/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.gyeongnam.go.kr/susan/index.gyeong"
  },
  "http://www.dmzmuseum.com/": {
   "state": "ok",
@@ -3137,7 +3132,7 @@
  "https://www.jewelmuseum.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://5factory.kr/": {
@@ -3149,7 +3144,7 @@
  "http://www.bauzium.co.kr/공식": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.osulloc.com/": {
   "state": "ok",
@@ -3209,13 +3204,12 @@
  "https://tour.ulsan.go.kr/kor/unit/attrctn/view.do?mId=001002005000000000&unqId=115": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.daldongnae.co.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://ohmygallery.co.kr/": {
   "state": "ok",
@@ -3253,7 +3247,7 @@
  "https://www.gyeyang.go.kr/open_content/tour/mount/trail/dule.jsp": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "http://clublespiacaravan.com/": {
@@ -3269,7 +3263,7 @@
  "http://www.campdream.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://cafe.naver.com/kumbanga/": {
@@ -3301,7 +3295,7 @@
  "http://www.ywtour.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0116": {
@@ -3385,11 +3379,6 @@
   "status": 200,
   "checkedAt": "2026-12-20T00:02:09.338Z"
  },
- "https://cafe.naver.com/yangjugreencampbbq": {
-  "state": "ok",
-  "status": 200,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
- },
  "http://www.surfyy.com": {
   "state": "ok",
   "status": 200,
@@ -3417,8 +3406,10 @@
  "http://www.영종씨사이드레일바이크.com": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
-  "final": "https://www.xn--hy1b53d2uel3f8tggmbj0eda4e89lby8a.com/"
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.xn--hy1b53d2uel3f8tggmbj0eda4e89lby8a.com/",
+  "suspect": true,
+  "lastError": 404
  },
  "http://www.oasisglamping.com": {
   "state": "ok",
@@ -3477,7 +3468,7 @@
  "http://www.railbike.co.kr": {
   "state": "dead",
   "status": 500,
-  "checkedAt": "2026-12-20T00:02:09.338Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.sunbike.kr/": {
   "state": "ok",
@@ -3601,13 +3592,13 @@
  "http://playathomegh.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "http://www.phoenixpark.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://tour.pc.go.kr/Home/H40000/H40200/placeDetail?place_no=964&viewType=gallery&page=1&pageSize=12&search_column=2&search_keyword=%EB%A0%88%ED%8F%AC%EC%B8%A0&order_column=1": {
@@ -3660,7 +3651,7 @@
  "http://tour.haman.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "http://bokgoloc.co.kr": {
@@ -3705,7 +3696,7 @@
  "http://www.cubezone.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "http://www.cubezone.kr/"
  },
  "https://blog.naver.com/slowpool": {
@@ -3768,7 +3759,7 @@
  "https://www.cwg.go.kr/tour/selectTourCntntsWebView.do?tourNo=445&pageUnit=9&pageIndex=1&searchCnd=all&key=592&ctgry=21&sortTy=NM/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "http://haklimjae.com": {
@@ -6078,7 +6069,7 @@
  "https://www.instagram.com/seoajin_rooftop": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fseoajin_rooftop&is_from_rle"
  },
  "https://www.instagram.com/loveisgre.en": {
@@ -6095,7 +6086,7 @@
  "https://www.instagram.com/dagwabang": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdagwabang&is_from_rle"
  },
  "https://daangn.com/kr/link/pickup/menu/19730551": {
@@ -6106,36 +6097,36 @@
  "https://blog.naver.com/seoulansim_official": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/sunu.slow": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsunu.slow&is_from_rle"
  },
  "http://instagram.com/saturdays__seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsaturdays__seoul&is_from_rle"
  },
  "https://www.instagram.com/from.soseo": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ffrom.soseo&is_from_rle"
  },
  "https://www.instagram.com/sovat_coffee/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsovat_coffee%2F&is_from_rle"
  },
  "https://www.instagram.com/songkyung_sotbab/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsongkyung_sotbab%2F&is_from_rle"
  },
  "https://www.barbambar.co.kr/": {
@@ -6146,73 +6137,73 @@
  "https://www.instagram.com/supsup_279": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsupsup_279&is_from_rle"
  },
  "https://www.instagram.com/soop_darak": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsoop_darak&is_from_rle"
  },
  "https://www.instagram.com/skip.p.p": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fskip.p.p&is_from_rle"
  },
  "https://www.instagram.com/sul_in_421": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsul_in_421&is_from_rle"
  },
  "https://www.instagram.com/sta_2_": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsta_2_&is_from_rle"
  },
  "https://www.instagram.com/shall_we_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fshall_we_coffee&is_from_rle"
  },
  "https://www.instagram.com/stillhaus.seoul/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstillhaus.seoul%2F&is_from_rle"
  },
  "https://www.instagram.com/spacenodeulk/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fspacenodeulk%2F&is_from_rle"
  },
  "https://www.instagram.com/siempre.comodomingo/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsiempre.comodomingo%2F&is_from_rle"
  },
  "http://instagram.com/stone.and.water.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstone.and.water.kr&is_from_rle"
  },
  "https://www.instagram.com/sogno_haus?igsh=NmU0dTdtZmNhM3Zu": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsogno_haus%3Figsh%3DNmU0dTdtZmNhM3Zu&is_from_rle"
  },
  "https://smartstore.naver.com/winenotmw": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://app.catchtable.co.kr/ct/shop/villadebleu_sungsu": {
   "state": "ok",
@@ -6222,7 +6213,7 @@
  "https://m.site.naver.com/0HhFi": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://naver.me/xfeh2D7g": {
   "state": "ok",
@@ -6233,35 +6224,35 @@
  "https://smartstore.naver.com/seacave": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/our_rucola/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Four_rucola%2F&is_from_rle"
  },
  "https://www.instagram.com/ourbestseason": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fourbestseason&is_from_rle"
  },
  "https://blog.naver.com/ari_gato_0314": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/aji_brunch": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faji_brunch&is_from_rle"
  },
  "https://www.instagram.com/withpuppy_mungcafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fwithpuppy_mungcafe&is_from_rle"
  },
  "http://bomarket.co.kr/": {
@@ -6273,105 +6264,105 @@
  "https://smartstore.naver.com/archivistcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.instagram.com/and.a_jujeom": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fand.a_jujeom&is_from_rle"
  },
  "https://www.instagram.com/yummystuffy": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyummystuffy&is_from_rle"
  },
  "http://app.catchtable.co.kr/ct/shop/Songridanyangjo": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://app.catchtable.co.kr/ct/shop/Songridanyangjo"
  },
  "http://www.instagram.com/addictive.seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faddictive.seoul&is_from_rle"
  },
  "https://www.instagram.com/aroadsidecafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faroadsidecafe&is_from_rle"
  },
  "https://pf.kakao.com/_xmBHaxj": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/aroundhere_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faroundhere_coffee&is_from_rle"
  },
  "https://www.instagram.com/undervanilla_": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fundervanilla_&is_from_rle"
  },
  "https://www.instagram.com/hbc__coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhbc__coffee&is_from_rle"
  },
  "https://www.instagram.com/untold_388/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Funtold_388%2F&is_from_rle"
  },
  "https://www.instagram.com/cafe_yeoreumjip": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_yeoreumjip&is_from_rle"
  },
  "https://blog.naver.com/n_bicorn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/after9_sinsa": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fafter9_sinsa&is_from_rle"
  },
  "https://www.instagram.com/youngwon.seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyoungwon.seoul&is_from_rle"
  },
  "https://youtube.com/channel/UC6K0JB4dIpTiGOErLW8OZ2w?feature=shared": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.youtube.com/channel/UC6K0JB4dIpTiGOErLW8OZ2w?feature=shared"
  },
  "https://blog.naver.com/yd_pochana": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://smartstore.naver.com/abovlcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://mukgolssambab.lovable.app/": {
   "state": "ok",
@@ -6381,23 +6372,23 @@
  "https://alohaturtle.creatorlink.net/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://blog.naver.com/lmadre": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/yego.xx_nonhyeon?igsh=MXZjM3l0dW4wOWZwbQ==&igsi=MXZjM3l0dW4wOWZwbQ==": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyego.xx_nonhyeon%3Figsh%3DMXZjM3l0dW4wOWZwbQ%253D%253D%26igsi%3DMXZjM3l0dW4wOWZwbQ%253D%253D&is_from_rle"
  },
  "https://smartstore.naver.com/hampersand/": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.lespia.co.kr": {
   "state": "ok",
@@ -6414,360 +6405,360 @@
  "https://www.instagram.com/horno_seoul/?hl=ko": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhorno_seoul%2F%3Fhl%3Dko&is_from_rle"
  },
  "https://www.instagram.com/ohnuldak_master/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fohnuldak_master%2F&is_from_rle"
  },
  "https://www.instagram.com/horno_seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhorno_seoul&is_from_rle"
  },
  "https://www.instagram.com/ohvenu_hannam?igsh=MWY1cDNteGlteTVxNA%3D%3D&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fohvenu_hannam%3Figsh%3DMWY1cDNteGlteTVxNA%253D%253D%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/horno_seoul/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhorno_seoul%2F&is_from_rle"
  },
  "https://www.instagram.com/odee_coffee_house": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fodee_coffee_house&is_from_rle"
  },
  "https://www.instagram.com/okgogip_nakseongdae": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fokgogip_nakseongdae&is_from_rle"
  },
  "https://www.instagram.com/w.a.f_seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fw.a.f_seoul&is_from_rle"
  },
  "https://www.instagram.com/jyj_brunch_cafe/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fjyj_brunch_cafe%2F&is_from_rle"
  },
  "https://smartstore.naver.com/omjam/best?cp=1": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/yulmok_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyulmok_coffee&is_from_rle"
  },
  "https://www.instagram.com/eeo_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feeo_coffee&is_from_rle"
  },
  "https://app.catchtable.co.kr/ct/shop/osteriaoro?from=share&type=DINING": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://app.catchtable.co.kr/ct/shop/hornomokdong": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://blog.naver.com/coco2343": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://pf.kakao.com/_JSxbwn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://youtube.com/@rockspoon21?si=cBZDcRATvj1aXHlk": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.youtube.com/@rockspoon21?si=cBZDcRATvj1aXHlk"
  },
  "https://www.instagram.com/eiin.room": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feiin.room&is_from_rle"
  },
  "https://www.instagram.com/eeffoc.cafe/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feeffoc.cafe%2F&is_from_rle"
  },
  "https://www.instagram.com/ilgwa_?igsh=MWF4eXdxbHgwazZiZQ==": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Filgwa_%3Figsh%3DMWF4eXdxbHgwazZiZQ%253D%253D&is_from_rle"
  },
  "https://www.instagram.com/enthuse_coffeehouse": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fenthuse_coffeehouse&is_from_rle"
  },
  "https://www.instagram.com/jandi_sok": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fjandi_sok&is_from_rle"
  },
  "https://www.instagram.com/jogakzip.cafe?igsh=MWpuYzMyem51MnBqaw%3D%3D&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fjogakzip.cafe%3Figsh%3DMWpuYzMyem51MnBqaw%253D%253D%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/chagoburger": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fchagoburger&is_from_rle"
  },
  "https://www.instagram.com/jins_barba": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fjins_barba&is_from_rle"
  },
  "https://www.instagram.com/cha.boee/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcha.boee%2F&is_from_rle"
  },
  "https://www.instagram.com/cherrycoffee_seoul/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcherrycoffee_seoul%2F&is_from_rle"
  },
  "https://www.instagram.com/cheatkey_room?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcheatkey_room%3Futm_source%3Dig_web_button_share_sheet%26igsh%3DZDNlZDc0MzIxNw%253D%253D&is_from_rle"
  },
  "https://www.instagram.com/KANAE__yaksu": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2FKANAE__yaksu&is_from_rle"
  },
  "https://www.instagram.com/chips.town": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fchips.town&is_from_rle"
  },
  "https://www.instagram.com/cafe_denu": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_denu&is_from_rle"
  },
  "https://www.instagram.com/cafe_noburden": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_noburden&is_from_rle"
  },
  "https://blog.naver.com/cafe_eats": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/bonjak_tteok": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbonjak_tteok&is_from_rle"
  },
  "https://www.instagram.com/coffee.pyeonghwa": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcoffee.pyeonghwa&is_from_rle"
  },
  "https://www.instagram.com/cafeporch_official": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafeporch_official&is_from_rle"
  },
  "https://onethird.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://onethird.kr/"
  },
  "https://www.instagram.com/coffee_store_anam/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcoffee_store_anam%2F&is_from_rle"
  },
  "https://www.instagram.com/coffee_at_market": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcoffee_at_market&is_from_rle"
  },
  "https://www.instagram.com/conis.yeonnam": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fconis.yeonnam&is_from_rle"
  },
  "https://www.instagram.com/cakebarseoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcakebarseoul&is_from_rle"
  },
  "https://www.instagram.com/come_for_coffee/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcome_for_coffee%2F&is_from_rle"
  },
  "https://www.instagram.com/core_yeonhui": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcore_yeonhui&is_from_rle"
  },
  "https://www.instagram.com/komorebi_the_moments": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fkomorebi_the_moments&is_from_rle"
  },
  "https://smartstore.naver.com/cosiacoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/cafe_kyo": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_kyo&is_from_rle"
  },
  "https://www.instagram.com/cucumbird_": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcucumbird_&is_from_rle"
  },
  "https://www.instagram.com/cookheeandcuphee/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcookheeandcuphee%2F&is_from_rle"
  },
  "https://www.instagram.com/crestowncoffee_official": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcrestowncoffee_official&is_from_rle"
  },
  "https://www.instagram.com/creambagel_jamsil/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcreambagel_jamsil%2F&is_from_rle"
  },
  "https://www.instagram.com/kino_yeonhui": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fkino_yeonhui&is_from_rle"
  },
  "https://www.instagram.com/kingbro_mangwon": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fkingbro_mangwon&is_from_rle"
  },
  "https://www.instagram.com/tabi_playground": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftabi_playground&is_from_rle"
  },
  "https://www.instagram.com/tapenade_": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftapenade_&is_from_rle"
  },
  "https://www.instagram.com/tal_anju": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftal_anju&is_from_rle"
  },
  "https://www.instagram.com/today.todak": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftoday.todak&is_from_rle"
  },
  "http://instagram.com/cafe_everydaycoffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_everydaycoffee&is_from_rle"
  },
  "https://www.instagram.com/_twolittlebakers": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2F_twolittlebakers&is_from_rle"
  },
  "https://www.instagram.com/tuccicci_": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftuccicci_&is_from_rle"
  },
  "https://www.instagram.com/trakii.official?igsh=b3oybXlzNWY0NW55&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftrakii.official%3Figsh%3Db3oybXlzNWY0NW55%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/trem_seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftrem_seoul&is_from_rle"
  },
  "https://www.instagram.com/tippingpoint_hannam": {
@@ -6797,23 +6788,23 @@
  "http://instagram.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/"
  },
  "https://smartstore.naver.com/qqqqcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://daangn.com/kr/link/pickup/menu/18160196": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://smartstore.naver.com/creambagel": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://instagram.com/palmsprings_group": {
   "state": "ok",
@@ -6889,7 +6880,7 @@
  "http://www.instagram.com/two_bbul205": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftwo_bbul205&is_from_rle"
  },
  "https://www.instagram.com/fillycoffee.seoul": {
@@ -6919,7 +6910,7 @@
  "https://smartstore.naver.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://sell.smartstore.naver.com/"
  },
  "http://www.instagram.com/heritage_clubb": {
@@ -6988,7 +6979,7 @@
  "http://0226028169.tshome.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://0226028169.tshome.co.kr/"
  },
  "https://www.instagram.com/huhulounge": {
@@ -8563,31 +8554,31 @@
  "https://www.instagram.com/the_keun_na_mu": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fthe_keun_na_mu&is_from_rle"
  },
  "https://www.instagram.com/delice_butter.cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdelice_butter.cafe&is_from_rle"
  },
  "https://www.instagram.com/camellia_lounge_?igsh=Z2lidjUxOGh3Y2k5": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcamellia_lounge_%3Figsh%3DZ2lidjUxOGh3Y2k5&is_from_rle"
  },
  "https://www.instagram.com/rustic.fluffy": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frustic.fluffy&is_from_rle"
  },
  "https://www.instagram.com/retreat_ridercafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fretreat_ridercafe&is_from_rle"
  },
  "https://blog.naver.com/dreammarketing_/223906182816": {
@@ -8717,7 +8708,7 @@
  "https://youtube.com/@_dolmenbakery": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.youtube.com/@_dolmenbakery"
  },
  "https://www.instagram.com/azitro_cafe?igsh=a2ZiN3oyaXQ2YWM=": {
@@ -8784,7 +8775,7 @@
  "http://coconutz.kr/16887": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://diner.kr": {
   "state": "ok",
@@ -8795,7 +8786,7 @@
  "https://sirucake.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-18T00:37:19.646Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "20"
  },
  "http://www.reorderbox.co.kr": {
@@ -9265,7 +9256,7 @@
  "https://youtube.com/8corgihouse": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-18T00:37:19.646Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.instagram.com/moons_bistro": {
   "state": "unknown",
@@ -9669,72 +9660,72 @@
  "https://www.instagram.com/masslowcoffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmasslowcoffee&is_from_rle"
  },
  "https://www.instagram.com/everyday_with_drink": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feveryday_with_drink&is_from_rle"
  },
  "https://www.instagram.com/p/CEa6gnBl7oc/?igshid=3pzebf6ez22a": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/manseokgung": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmanseokgung&is_from_rle"
  },
  "https://www.instagram.com/stayjeong_seiromushi": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstayjeong_seiromushi&is_from_rle"
  },
  "https://www.instagram.com/murmur_brunch.cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmurmur_brunch.cafe&is_from_rle"
  },
  "https://www.instagram.com/mungsoop_dogcafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmungsoop_dogcafe&is_from_rle"
  },
  "https://www.instagram.com/mungstyle/?utm_medium=copy_link": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmungstyle%2F%3Futm_medium%3Dcopy_link&is_from_rle"
  },
  "https://www.instagram.com/cafe_merci13": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_merci13&is_from_rle"
  },
  "https://www.instagram.com/maisonpepper_season2": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmaisonpepper_season2&is_from_rle"
  },
  "https://www.instagram.com/melting._.slow": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmelting._.slow&is_from_rle"
  },
  "https://www.instagram.com/monatsu_2026": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmonatsu_2026&is_from_rle"
  },
  "http://instagram.com/madame_suwon": {
@@ -9745,113 +9736,113 @@
  "https://www.instagram.com/mon.chiot.foret": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmon.chiot.foret&is_from_rle"
  },
  "https://www.instagram.com/moochon_official/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmoochon_official%2F&is_from_rle"
  },
  "https://blog.naver.com/monghwawon-": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/maeari_sanjang?igsh=eXUyZnhwaDBuYW5l": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmaeari_sanjang%3Figsh%3DeXUyZnhwaDBuYW5l&is_from_rle"
  },
  "http://instagram.com/munsterdam": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmunsterdam&is_from_rle"
  },
  "https://www.instagram.com/midbasscoffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmidbasscoffee&is_from_rle"
  },
  "https://www.instagram.com/_mistandmug": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2F_mistandmug&is_from_rle"
  },
  "https://www.instagram.com/miss.u.so.coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmiss.u.so.coffee&is_from_rle"
  },
  "https://www.instagram.com/milbakcal": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmilbakcal&is_from_rle"
  },
  "https://www.instagram.com/barfac_jinjeop": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbarfac_jinjeop&is_from_rle"
  },
  "https://www.instagram.com/p/COrlROYJRO9/?igshid=ggc0k568jsml": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/boundcoffee_bar?igsh=cDdidWliZmwxb2Fm&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fboundcoffee_bar%3Figsh%3DcDdidWliZmwxb2Fm%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/manbae_yeokgok?igsh=NnJ4OXV1em1sMzk3&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmanbae_yeokgok%3Figsh%3DNnJ4OXV1em1sMzk3%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/butter_precieux": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbutter_precieux&is_from_rle"
  },
  "https://www.instagram.com/baesisihome": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbaesisihome&is_from_rle"
  },
  "https://www.instagram.com/brunchveranda?igsh=bWkwbnVwdXpxYWF5&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbrunchveranda%3Figsh%3DbWkwbnVwdXpxYWF5%26utm_source%3Dqr&is_from_rle"
  },
  "https://m.facebook.com/%EC%97%AC%EC%A3%BC-%EB%AA%A8%EB%93%9C%EB%8B%88%EC%97%90-931865713619582/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://m.facebook.com/login.php?next=https%3A%2F%2Fm.facebook.com%2F%25EC%2597%25AC%25EC%25A3%25BC-%25EB%25AA%25A8%25EB%2593%259C%25EB%258B%2588%25EC%2597%2590-931865713619582%2F&refsrc=deprecated&_rdr"
  },
  "http://instagram.com/baegotahtty": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbaegotahtty&is_from_rle"
  },
  "https://www.instagram.com/ggogihouse1/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fggogihouse1%2F&is_from_rle"
  },
  "https://www.instagram.com/brunchcafe_egg": {
@@ -9862,7 +9853,7 @@
  "http://instagram.com/cafe_bellas": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_bellas&is_from_rle"
  },
  "https://smartstore.naver.com/bluesmoke": {
@@ -9888,17 +9879,17 @@
  "https://open.kakao.com/o/sMCpM66f": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.sonohotelsresorts.com/hue_yp/bakery/detail/DIN00000444": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-18T00:37:19.646Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://mondegreen.kr/mondegreen": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/sarang_hagae": {
   "state": "unknown",
@@ -9923,12 +9914,12 @@
  "https://booking.naver.com/booking/6/bizes/730472": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/sambi.burger": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsambi.burger&is_from_rle"
  },
  "https://map.naver.com/p/entry/place/1619528472?c=15.00,0,0,0,dh&placePath=/booking": {
@@ -9939,42 +9930,42 @@
  "http://www.madforgarlic.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.madforgarlic.com/"
  },
  "https://www.instagram.com/seolha.official?stkn=YmZyb3NwaXRxemN0": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fseolha.official%3Fstkn%3DYmZyb3NwaXRxemN0&is_from_rle"
  },
  "http://instagram.com/bird_jin_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbird_jin_coffee&is_from_rle"
  },
  "https://blog.naver.com/insidethevillage": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://instagram.com/sunmis_small_sikdang": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsunmis_small_sikdang&is_from_rle"
  },
  "https://www.instagram.com/cafe.serov": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe.serov&is_from_rle"
  },
  "http://www.instagram.com/7even_yad": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2F7even_yad&is_from_rle"
  },
  "https://app.catchtable.co.kr/ct/shop/bbok_haenggungdong": {
@@ -10007,7 +9998,7 @@
  "http://www.galby.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-18T00:37:19.646Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.dh.go.kr/tour": {
@@ -10021,219 +10012,219 @@
  "https://www.instagram.com/sage_cafe0202": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsage_cafe0202&is_from_rle"
  },
  "https://www.instagram.com/safeandsound.dongtan": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsafeandsound.dongtan&is_from_rle"
  },
  "https://www.instagram.com/sone.cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsone.cafe&is_from_rle"
  },
  "https://www.instagram.com/soyosoyo_cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsoyosoyo_cafe&is_from_rle"
  },
  "https://www.instagram.com/su__pi._?igsh=NmpwenJmd2FwNXN0&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsu__pi._%3Figsh%3DNmpwenJmd2FwNXN0%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/sulpul_/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsulpul_%2F&is_from_rle"
  },
  "https://smartstore.naver.com/shutter_roasters": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://store.tossplace.com/order/59837?referrer=alimtalk&messageId=3655969f8593481aa0be": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/solotu_namyangju?igsh=MWxieWh1YmNlcnVyag%3D%3D&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsolotu_namyangju%3Figsh%3DMWxieWh1YmNlcnVyag%253D%253D%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/cafe.su_ing/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe.su_ing%2F&is_from_rle"
  },
  "https://www.instagram.com/soi_yeonnam/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsoi_yeonnam%2F&is_from_rle"
  },
  "https://www.instagram.com/seumikatsu?igsh=N2UwejQ2YmFxOG44": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fseumikatsu%3Figsh%3DN2UwejQ2YmFxOG44&is_from_rle"
  },
  "https://www.instagram.com/cios_cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcios_cafe&is_from_rle"
  },
  "https://www.instagram.com/sin_oh_bar?igsh=MThwNzJscDNuaDBt": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsin_oh_bar%3Figsh%3DMThwNzJscDNuaDBt&is_from_rle"
  },
  "https://www.instagram.com/summon_house": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsummon_house&is_from_rle"
  },
  "https://www.instagram.com/starmeat_korea/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstarmeat_korea%2F&is_from_rle"
  },
  "https://www.instagram.com/cafe_slowside": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe_slowside&is_from_rle"
  },
  "https://www.instagram.com/agisaja51": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fagisaja51&is_from_rle"
  },
  "https://www.instagram.com/analog_garden": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fanalog_garden&is_from_rle"
  },
  "https://instagram.com/ara_kalguksu?r=nametag": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fara_kalguksu%3Fr%3Dnametag&is_from_rle"
  },
  "https://www.instagram.com/marigold.tails": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmarigold.tails&is_from_rle"
  },
  "http://tour.chuncheon.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-20T00:02:09.338Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/abbeyroad_wirye": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fabbeyroad_wirye&is_from_rle"
  },
  "https://www.instagram.com/amilbakery": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Familbakery&is_from_rle"
  },
  "https://www.instagram.com/afternoontap": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fafternoontap&is_from_rle"
  },
  "https://www.youtube.com/watch?v=4OXBPUsdo3Q&list=PLfxwZc8zqolRbNOJu9u5NBLUPloIhxTY7&index=103": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://pf.kakao.com/_wDHxcG": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/andsensecoffee_sd": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fandsensecoffee_sd&is_from_rle"
  },
  "https://www.instagram.com/superblack9999": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsuperblack9999&is_from_rle"
  },
  "http://instagram.com/a.waycoffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fa.waycoffee&is_from_rle"
  },
  "https://www.instagram.com/herbetable": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fherbetable&is_from_rle"
  },
  "https://www.instagram.com/espresso_in_the_hole_1?igsh=eHhramRudmtqOXM3": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fespresso_in_the_hole_1%3Figsh%3DeHhramRudmtqOXM3&is_from_rle"
  },
  "https://www.instagram.com/aonecanteen/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faonecanteen%2F&is_from_rle"
  },
  "https://www.instagram.com/cafe.yeodo?stkn=NWxvbDY4d21pNHox&utm_source=qr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fcafe.yeodo%3Fstkn%3DNWxvbDY4d21pNHox%26utm_source%3Dqr&is_from_rle"
  },
  "https://www.instagram.com/yssoo_ma": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyssoo_ma&is_from_rle"
  },
  "https://www.instagram.com/sky.land78/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsky.land78%2F&is_from_rle"
  },
  "https://www.instagram.com/nohanyeohan": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fnohanyeohan&is_from_rle"
  },
  "https://www.instagram.com/cafe_oneul_haru": {
@@ -10274,7 +10265,7 @@
  "https://app.catchtable.co.kr/ct/shop/egg_and_peanut": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/openit_orai": {
   "state": "unknown",
@@ -10339,7 +10330,7 @@
  "http://www.everestfood.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "http://www.instagram.com/kieunyoung1981": {
   "state": "unknown",
@@ -10364,7 +10355,7 @@
  "https://edelbaum.co.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://edelbaum.co.kr/"
  },
  "https://www.instagram.com/inthesoop_coffee?igsh=Nmphc2dwNGUxeHph": {
@@ -10385,7 +10376,7 @@
  "http://pf.kakao.com/_NDgJxj": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://pf.kakao.com/_NDgJxj"
  },
  "https://www.instagram.com/jaemini_in_paris": {
@@ -11242,19 +11233,19 @@
  "https://www.instagram.com/soonseo_kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsoonseo_kr%2F&is_from_rle"
  },
  "https://www.instagram.com/stereocoffee_seoul/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstereocoffee_seoul%2F&is_from_rle"
  },
  "https://www.instagram.com/isle.seoul": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fisle.seoul&is_from_rle"
  },
  "https://www.instagram.com/cafe._.mmt?srtk=MXY1Y21uOWc5dHNhOQ%3D%3D&utm_source=qr": {
@@ -11309,24 +11300,24 @@
  "https://www.instagram.com/dodomimi_cafe": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdodomimi_cafe&is_from_rle"
  },
  "https://daangn.com/kr/link/pickup/menu/18345343": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://kimsungmin.co.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://kimsungmin.co.kr/"
  },
  "https://www.instagram.com/mealcafe_beomchi": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmealcafe_beomchi&is_from_rle"
  },
  "https://blog.naver.com/apec_memorial_park": {
@@ -11393,12 +11384,12 @@
  "https://booking.naver.com/booking/6/bizes/951945": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-14T09:43:25.609Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/yangpayangpayangpa": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fyangpayangpayangpa&is_from_rle"
  },
  "https://www.instagram.com/yuno_prive": {
@@ -11709,50 +11700,50 @@
  "https://mkt.shopping.naver.com/link/6b08f43179262a3b6db7e55a": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/flot_nokbeon": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fflot_nokbeon&is_from_rle"
  },
  "http://instagram.com/reflect_coffee": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Freflect_coffee&is_from_rle"
  },
  "https://blog.naver.com/skyair74/224488161387": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://smartstore.naver.com/brobellcoffee": {
   "state": "unknown",
   "status": 429,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://app.catchtable.co.kr/ct/shop/raah": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://app.catchtable.co.kr/ct/shop/sui_?from=share&type=NONE": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z"
+  "checkedAt": "2026-12-23T01:21:10.159Z"
  },
  "https://www.instagram.com/easywhitebread_official/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Feasywhitebread_official%2F&is_from_rle"
  },
  "https://johyo.co.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-15T15:42:43.852Z",
+  "checkedAt": "2026-12-23T01:21:10.159Z",
   "final": "https://www.johyo.co.kr/"
  },
  "https://www.high1.com": {
@@ -11892,5 +11883,39 @@
   "state": "unknown",
   "status": 429,
   "checkedAt": "2026-12-18T00:37:19.646Z"
+ },
+ "https://blog.naver.com/tdtpasta": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z"
+ },
+ "https://www.instagram.com/mashita_anyang": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmashita_anyang&is_from_rle"
+ },
+ "https://blog.naver.com/pig_let176": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z"
+ },
+ "https://youtube.com/channel/UCxC9lRqPd3B1INpClrL_zAQ?si=jcn2sZXQBFCpS4qg": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://www.youtube.com/channel/UCxC9lRqPd3B1INpClrL_zAQ?si=jcn2sZXQBFCpS4qg"
+ },
+ "https://뽁식당.com/": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://xn--ok1bx6uhxc.com/"
+ },
+ "https://woodysbbq.netlify.app": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-23T01:21:10.159Z",
+  "final": "https://woodysbbq.netlify.app/"
  }
 }
