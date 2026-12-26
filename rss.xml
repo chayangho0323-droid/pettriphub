@@ -5,7 +5,15 @@
     <link>https://pettriphub.kr/</link>
     <description>강아지·고양이와 함께 갈 수 있는 전국 카페, 식당, 관광지, 숙소. 식약처 등록 업소 + 한국관광공사 동반여행지, 매일 자동 갱신</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:34:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:22:47 GMT</lastBuildDate>
+    <item>
+      <title>틈 — 서울 송파구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/ms47v65.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/ms47v65.html</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 송파구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 송파구 백제고분로40길 19-23(1층 102호 석촌동)</description>
+    </item>
     <item>
       <title>브리요 — 서울 도봉구 애견동반 카페</title>
       <link>https://pettriphub.kr/place/mpa9f2s.html</link>
@@ -13,14 +21,6 @@
       <pubDate>Thu, 24 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
       <description>서울 도봉구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 도봉구 덕릉로57길 19(지상1층 창동)</description>
-    </item>
-    <item>
-      <title>헬레파베 — 서울 마포구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/miswljt.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/miswljt.html</guid>
-      <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>서울 마포구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 마포구 동교로38길 33-11(2층 연남동)</description>
     </item>
     <item>
       <title>초당본점(고성점) — 강원 고성군 애견동반 식당</title>
@@ -47,44 +47,12 @@
       <description>인천 부평구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 부평구 부평문화로80번길 16(스타빠루뚜 지하1층 B04호 일부호 부평동)</description>
     </item>
     <item>
-      <title>온담만두 — 충북 청주시 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mjm4t1q.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mjm4t1q.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>충북 청주시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청북도 청주시 상당구 남일면 가좌신송로 178(1층)</description>
-    </item>
-    <item>
-      <title>일리있는 — 대구 동구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/molsh8a.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/molsh8a.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <title>헬레파베 — 서울 마포구 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/miswljt.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/miswljt.html</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>대구 동구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 동구 파계로22길 30(나동 1층 115호,116호 지묘동)</description>
-    </item>
-    <item>
-      <title>심장이네 — 인천 서해구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mc1f1r9.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mc1f1r9.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>인천 서해구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 서해구 가정로 146(부용빌딩 1층 일부호 가좌동)</description>
-    </item>
-    <item>
-      <title>대구소막창 — 경기 동두천시 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mc4kokt.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mc4kokt.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>경기 동두천시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 동두천시 평화로2349번길 18-7(1층 생연동)</description>
-    </item>
-    <item>
-      <title>전주꽃집프롬케이크앤플라워 — 전북 전주시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mbbrkka.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mbbrkka.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>전북 전주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 전북특별자치도 전주시 덕진구 기린대로 483-3(1층 일부호 덕진동1가)</description>
+      <description>서울 마포구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 마포구 동교로38길 33-11(2층 연남동)</description>
     </item>
     <item>
       <title>지여니네동태찌개 — 제주 제주시 애견동반 식당</title>
@@ -95,14 +63,6 @@
       <description>제주 제주시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 제주특별자치도 제주시 서사로 62-2(1층 삼도일동)</description>
     </item>
     <item>
-      <title>일루 — 충남 서천군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mfdux7u.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mfdux7u.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>충남 서천군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 서천군 마서면 장천로706번길 53</description>
-    </item>
-    <item>
       <title>소사베이커리 — 부산 금정구 애견동반 베이커리</title>
       <link>https://pettriphub.kr/place/mffemrp.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/mffemrp.html</guid>
@@ -111,12 +71,12 @@
       <description>부산 금정구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 금정구 금정로119번길 14(1층 장전동)</description>
     </item>
     <item>
-      <title>카페월넛 — 대구 동구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mxs52ls.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mxs52ls.html</guid>
+      <title>일루 — 충남 서천군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mfdux7u.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mfdux7u.html</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>대구 동구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 동구 반야월북로55길 3(1층 신서동)</description>
+      <description>충남 서천군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 서천군 마서면 장천로706번길 53</description>
     </item>
     <item>
       <title>디앤디 압구정 로데오 바 두낫디스터브 라운지 — 서울 강남구 애견동반 식당</title>
@@ -167,28 +127,52 @@
       <description>경기 수원시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 금당로10번길 35(1층 일부호 조원동)</description>
     </item>
     <item>
-      <title>87타운(87town) — 서울 서대문구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mimnxeu.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mimnxeu.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <title>온담만두 — 충북 청주시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mjm4t1q.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mjm4t1q.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>서울 서대문구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 서대문구 증가로 83(1층 연희동)</description>
+      <description>충북 청주시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청북도 청주시 상당구 남일면 가좌신송로 178(1층)</description>
     </item>
     <item>
-      <title>번드시수성못 — 대구 수성구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mn39ne3.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mn39ne3.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>대구 수성구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 수성구 동대구로 10(301동 1층 101,102호 지산동, 더파크 수성못)</description>
+      <title>일리있는 — 대구 동구 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/molsh8a.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/molsh8a.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>대구 동구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 동구 파계로22길 30(나동 1층 115호,116호 지묘동)</description>
     </item>
     <item>
-      <title>리위크 — 경기 수원시 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mnjeetz.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mnjeetz.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <title>대구소막창 — 경기 동두천시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mc4kokt.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mc4kokt.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>경기 수원시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 수성로290번길 63-23(2층 영화동)</description>
+      <description>경기 동두천시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 동두천시 평화로2349번길 18-7(1층 생연동)</description>
+    </item>
+    <item>
+      <title>심장이네 — 인천 서해구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mc1f1r9.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mc1f1r9.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>인천 서해구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 서해구 가정로 146(부용빌딩 1층 일부호 가좌동)</description>
+    </item>
+    <item>
+      <title>전주꽃집프롬케이크앤플라워 — 전북 전주시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mbbrkka.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mbbrkka.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>전북 전주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 전북특별자치도 전주시 덕진구 기린대로 483-3(1층 일부호 덕진동1가)</description>
+    </item>
+    <item>
+      <title>카페월넛 — 대구 동구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mxs52ls.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mxs52ls.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>대구 동구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 동구 반야월북로55길 3(1층 신서동)</description>
     </item>
     <item>
       <title>베리공주 — 충남 공주시 애견동반 식당</title>
@@ -223,36 +207,28 @@
       <description>부산 강서구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 강서구 명지국제1로 60-1(SR 빌딩 121호 일부호 명지동)</description>
     </item>
     <item>
-      <title>코히정원 — 경기 부천시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mk0tyi3.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mk0tyi3.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>경기 부천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 부천시 원미구 부천로66번길 67(심곡동, 1층, 2층)</description>
-    </item>
-    <item>
-      <title>이디야커피 대전궁동점 — 대전 유성구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mi6b8rv.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mi6b8rv.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
+      <title>87타운(87town) — 서울 서대문구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mimnxeu.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mimnxeu.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>대전 유성구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 대전광역시 유성구 농대로15번길 3(지상1층 궁동)</description>
+      <description>서울 서대문구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 서대문구 증가로 83(1층 연희동)</description>
     </item>
     <item>
-      <title>남해라운지 32 — 경남 남해군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mls0pkl.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mls0pkl.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
+      <title>번드시수성못 — 대구 수성구 애견동반 베이커리</title>
+      <link>https://pettriphub.kr/place/mn39ne3.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mn39ne3.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <category>베이커리</category>
+      <description>대구 수성구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 수성구 동대구로 10(301동 1층 101,102호 지산동, 더파크 수성못)</description>
+    </item>
+    <item>
+      <title>리위크 — 경기 수원시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mnjeetz.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mnjeetz.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>경남 남해군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 남해군 남면 남서대로 539(4동2층)</description>
-    </item>
-    <item>
-      <title>봄날은간다 — 강원 동해시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/met1fch.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/met1fch.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>강원 동해시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 동해시 일출로 101(2층 묵호진동)</description>
+      <description>경기 수원시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 수성로290번길 63-23(2층 영화동)</description>
     </item>
     <item>
       <title>히든 에이스 — 울산 울주군 애견동반 카페</title>
@@ -263,20 +239,20 @@
       <description>울산 울주군에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 울산광역시 울주군 서생면 나사해안길 33(2층)</description>
     </item>
     <item>
-      <title>커피갤러리 — 충북 제천시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mqg9u05.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mqg9u05.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>충북 제천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 충청북도 제천시 청풍호로9길 6(1층 영천동)</description>
-    </item>
-    <item>
       <title>멜리오르 — 서울 강북구 애견동반 카페</title>
       <link>https://pettriphub.kr/place/mpcbog8.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/mpcbog8.html</guid>
       <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
       <description>서울 강북구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 강북구 덕릉로 69(수유아름채 101호 수유동)</description>
+    </item>
+    <item>
+      <title>커피갤러리 — 충북 제천시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mqg9u05.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mqg9u05.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>충북 제천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 충청북도 제천시 청풍호로9길 6(1층 영천동)</description>
     </item>
     <item>
       <title>고향집 보쌈칼국수 — 인천 검단구 애견동반 식당</title>
@@ -328,44 +304,36 @@
       <enclosure url="https://tong.visitkorea.or.kr/cms/resource/86/3563186_image2_1.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>더마리나(The Marina) — 충남 태안군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mhqah8n.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mhqah8n.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <title>이디야커피 대전궁동점 — 대전 유성구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mi6b8rv.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mi6b8rv.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>충남 태안군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 태안군 남면 한바위길 54-10</description>
+      <description>대전 유성구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 대전광역시 유성구 농대로15번길 3(지상1층 궁동)</description>
     </item>
     <item>
-      <title>갈릭하우스 — 경북 의성군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mmjf8cg.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mmjf8cg.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <title>남해라운지 32 — 경남 남해군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mls0pkl.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mls0pkl.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
-      <description>경북 의성군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경상북도 의성군 단촌면 경북대로 6256</description>
+      <description>경남 남해군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 남해군 남면 남서대로 539(4동2층)</description>
     </item>
     <item>
-      <title>자유(JAYU) — 전남 순천시 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/moryo9h.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/moryo9h.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>전남 순천시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 순천시 시민로 24(1층 장천동)</description>
-    </item>
-    <item>
-      <title>코딩하루라운지 양우연베이커리카페 — 경남 진주시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mewb4y1.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mewb4y1.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <title>코히정원 — 경기 부천시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mk0tyi3.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mk0tyi3.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>경남 진주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 진주시 진성면 진의로257번길 25(1층 일부)</description>
+      <description>경기 부천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 부천시 원미구 부천로66번길 67(심곡동, 1층, 2층)</description>
     </item>
     <item>
-      <title>수궁한정식 — 전남 영암군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mwqy3g5.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mwqy3g5.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>전남 영암군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 영암군 삼호읍 용당로 80-1</description>
+      <title>봄날은간다 — 강원 동해시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/met1fch.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/met1fch.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>강원 동해시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 동해시 일출로 101(2층 묵호진동)</description>
     </item>
     <item>
       <title>수원대 골방 — 경기 화성시 애견동반 식당</title>
@@ -376,13 +344,12 @@
       <description>경기 화성시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 화성시 효행구 봉담읍 와우로34번길 65(신명아파트 상가동 지층층 B01,B02호)</description>
     </item>
     <item>
-      <title>하이원 하늘길 트레킹 — 강원 정선군 반려견 동반 레포츠</title>
-      <link>https://pettriphub.kr/place/2674762.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/2674762.html</guid>
+      <title>수궁한정식 — 전남 영암군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mwqy3g5.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mwqy3g5.html</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
-      <category>레포츠</category>
-      <description>강원 정선군에 있는 반려동물 동반 레포츠. 강원특별자치도 정선군 고한읍 하이원길 265-1</description>
-      <enclosure url="https://tong.visitkorea.or.kr/cms/resource/24/2674824_image2_1.JPG" type="image/jpeg" length="0" />
+      <category>식당</category>
+      <description>전남 영암군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 영암군 삼호읍 용당로 80-1</description>
     </item>
     <item>
       <title>파파스테이크 — 충남 태안군 애견동반 식당</title>
@@ -402,12 +369,45 @@
       <description>경기 파주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 파주시 탑삭골1길 31-29(1층 전체 상지석동)</description>
     </item>
     <item>
-      <title>P.E.I 커피 — 강원 양양군 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mjv4wpy.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mjv4wpy.html</guid>
-      <pubDate>Sun, 13 Dec 2026 21:00:00 GMT</pubDate>
+      <title>더마리나(The Marina) — 충남 태안군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mhqah8n.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mhqah8n.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>충남 태안군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 태안군 남면 한바위길 54-10</description>
+    </item>
+    <item>
+      <title>갈릭하우스 — 경북 의성군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mmjf8cg.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mmjf8cg.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>경북 의성군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경상북도 의성군 단촌면 경북대로 6256</description>
+    </item>
+    <item>
+      <title>하이원 하늘길 트레킹 — 강원 정선군 반려견 동반 레포츠</title>
+      <link>https://pettriphub.kr/place/2674762.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/2674762.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <category>레포츠</category>
+      <description>강원 정선군에 있는 반려동물 동반 레포츠. 강원특별자치도 정선군 고한읍 하이원길 265-1</description>
+      <enclosure url="https://tong.visitkorea.or.kr/cms/resource/24/2674824_image2_1.JPG" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>자유(JAYU) — 전남 순천시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/moryo9h.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/moryo9h.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>전남 순천시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 순천시 시민로 24(1층 장천동)</description>
+    </item>
+    <item>
+      <title>코딩하루라운지 양우연베이커리카페 — 경남 진주시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mewb4y1.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mewb4y1.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>강원 양양군에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 양양군 강현면 동해대로 3539(1-4층)</description>
+      <description>경남 진주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 진주시 진성면 진의로257번길 25(1층 일부)</description>
     </item>
   </channel>
 </rss>
