@@ -28711,6 +28711,23 @@
     "addedAt": "20261119"
   },
   {
+    "id": "maqd94v",
+    "name": "PONZ(폰즈)",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "서울",
+    "sigungu": "송파구",
+    "address": "서울특별시 송파구 거마로 31(거송빌딩 1층 1호 거여동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
     "id": "m5kj1ma",
     "name": "POPO archive(포포 아카이브)",
     "category": "카페",
@@ -41252,83 +41269,6 @@
     }
   },
   {
-    "id": "mag7mv8",
-    "name": "송경솥밥",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "광주",
-    "sigungu": "동구",
-    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.150317591447546,
-    "lng": 126.92549246757514,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261218",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "문화전당(구도청)",
-        "lines": [
-          "광주도시철도 1호선"
-        ],
-        "dist": 644,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "농장다리",
-          "dist": 160,
-          "walkMin": 2
-        },
-        {
-          "name": "동구노인종합복지관",
-          "dist": 189,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "월드주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 10,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 103,
-          "walkMin": 2
-        },
-        {
-          "name": "장동주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 17,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 138,
-          "walkMin": 2
-        },
-        {
-          "name": "엑스포주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 18,
-          "fee": "기본 30분 800원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "062-608-2914",
-          "dist": 173,
-          "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
     "id": "m4jjnjw",
     "name": "송경솥밥",
     "category": "식당",
@@ -41401,6 +41341,83 @@
           "tel": "062-360-7810",
           "dist": 857,
           "walkMin": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "mag7mv8",
+    "name": "송경솥밥",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "광주",
+    "sigungu": "동구",
+    "address": "전남광주통합특별시 동구 동명로14번길 19-8(2층 동명동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.150317591447546,
+    "lng": 126.92549246757514,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261218",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "문화전당(구도청)",
+        "lines": [
+          "광주도시철도 1호선"
+        ],
+        "dist": 644,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "농장다리",
+          "dist": 160,
+          "walkMin": 2
+        },
+        {
+          "name": "동구노인종합복지관",
+          "dist": 189,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "월드주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 103,
+          "walkMin": 2
+        },
+        {
+          "name": "장동주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 17,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "엑스포주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "기본 30분 800원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-608-2914",
+          "dist": 173,
+          "walkMin": 3
         }
       ]
     }
@@ -44098,7 +44115,7 @@
     "lng": 126.85925881612098,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930",
     "transit": {
       "station": {
@@ -46111,23 +46128,6 @@
         }
       ]
     }
-  },
-  {
-    "id": "mwzyqsp",
-    "name": "ONIS(오니스)",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "부산",
-    "sigungu": "부산진구",
-    "address": "부산광역시 부산진구 동성로 43(1층 일부호 전포동)",
-    "official": true,
-    "source": "mfds",
-    "lat": null,
-    "lng": null,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261031",
-    "addedAt": "20261031"
   },
   {
     "id": "md5p71",
@@ -50684,83 +50684,6 @@
     }
   },
   {
-    "id": "m4h7d5j",
-    "name": "스트럿",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "부산",
-    "sigungu": "해운대구",
-    "address": "부산광역시 해운대구 달맞이길62번길 6-8(1층 중동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.160939598620025,
-    "lng": 129.17098601038973,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261219",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "중동",
-        "lines": [
-          "부산 도시철도 2호선"
-        ],
-        "dist": 668,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "미포.문탠로드입구",
-          "dist": 154,
-          "walkMin": 2
-        },
-        {
-          "name": "해운대로데오거리",
-          "dist": 246,
-          "walkMin": 4
-        }
-      ],
-      "parking": [
-        {
-          "name": "문탠로드관광 공영",
-          "se": "공영",
-          "type": "노외",
-          "cap": 98,
-          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
-          "hours": "00:01~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4885",
-          "dist": 50,
-          "walkMin": 1
-        },
-        {
-          "name": "달맞이주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 11,
-          "fee": "유료 (요금 현장 확인)",
-          "hours": "10:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4887",
-          "dist": 24,
-          "walkMin": 1
-        },
-        {
-          "name": "미포주차장",
-          "se": "민영",
-          "type": "노외",
-          "cap": 15,
-          "fee": "유료 (요금 현장 확인)",
-          "hours": "10:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-749-4887",
-          "dist": 82,
-          "walkMin": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "mn5ebtr",
     "name": "스트럿",
     "category": "식당",
@@ -50833,6 +50756,83 @@
           "tel": "051-607-6922",
           "dist": 1038,
           "walkMin": 15
+        }
+      ]
+    }
+  },
+  {
+    "id": "m4h7d5j",
+    "name": "스트럿",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "부산",
+    "sigungu": "해운대구",
+    "address": "부산광역시 해운대구 달맞이길62번길 6-8(1층 중동)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.160939598620025,
+    "lng": 129.17098601038973,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261219",
+    "addedAt": "20260915",
+    "transit": {
+      "station": {
+        "name": "중동",
+        "lines": [
+          "부산 도시철도 2호선"
+        ],
+        "dist": 668,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "미포.문탠로드입구",
+          "dist": 154,
+          "walkMin": 2
+        },
+        {
+          "name": "해운대로데오거리",
+          "dist": 246,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "문탠로드관광 공영",
+          "se": "공영",
+          "type": "노외",
+          "cap": 98,
+          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
+          "hours": "00:01~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4885",
+          "dist": 50,
+          "walkMin": 1
+        },
+        {
+          "name": "달맞이주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 11,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 24,
+          "walkMin": 1
+        },
+        {
+          "name": "미포주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 15,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 82,
+          "walkMin": 1
         }
       ]
     }
@@ -54803,6 +54803,23 @@
     }
   },
   {
+    "id": "myhmd1y",
+    "name": "힙포 전포점",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "부산",
+    "sigungu": "부산진구",
+    "address": "부산광역시 부산진구 동성로 43(1층 일부호 전포동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
     "id": "myxytpb",
     "name": "그랜드파더케이크하우스",
     "category": "카페",
@@ -55133,7 +55150,7 @@
     "lng": 129.0675738847666,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930",
     "transit": {
       "station": {
@@ -55545,83 +55562,6 @@
           "tel": "051-665-5032",
           "dist": 735,
           "walkMin": 11
-        }
-      ]
-    }
-  },
-  {
-    "id": "mp7jq98",
-    "name": "뭉클",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "부산",
-    "sigungu": "연제구",
-    "address": "부산광역시 연제구 중앙천로4번길 5(1층 연산동)",
-    "official": true,
-    "source": "mfds",
-    "lat": 35.17552789672877,
-    "lng": 129.0844676868606,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261219",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "물만골",
-        "lines": [
-          "부산 도시철도 3호선"
-        ],
-        "dist": 184,
-        "walkMin": 3
-      },
-      "stops": [
-        {
-          "name": "화성가스",
-          "dist": 65,
-          "walkMin": 1
-        },
-        {
-          "name": "연제도서관입구.연산더샵",
-          "dist": 88,
-          "walkMin": 1
-        }
-      ],
-      "parking": [
-        {
-          "name": "연삼행복공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 44,
-          "fee": "기본 10분 200원 · 1일 4,700원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-665-5032",
-          "dist": 820,
-          "walkMin": 12
-        },
-        {
-          "name": "연일 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 22,
-          "fee": "기본 10분 100원 · 1일 2,400원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-665-5032",
-          "dist": 982,
-          "walkMin": 15
-        },
-        {
-          "name": "연미 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 22,
-          "fee": "기본 10분 300원 · 1일 8,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-665-5032",
-          "dist": 986,
-          "walkMin": 15
         }
       ]
     }
@@ -57709,6 +57649,83 @@
           "tel": "051-665-5032",
           "dist": 1124,
           "walkMin": 17
+        }
+      ]
+    }
+  },
+  {
+    "id": "msrilfi",
+    "name": "항아리 수제면가",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "부산",
+    "sigungu": "기장군",
+    "address": "부산광역시 기장군 기장읍 기장해안로 147(롯데몰 동부산점 3층)",
+    "official": true,
+    "source": "mfds",
+    "lat": 35.19228471983105,
+    "lng": 129.2125692289126,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229",
+    "transit": {
+      "station": {
+        "name": "오시리아역",
+        "lines": [
+          "동해선"
+        ],
+        "dist": 588,
+        "walkMin": 9
+      },
+      "stops": [
+        {
+          "name": "이케아앞",
+          "dist": 177,
+          "walkMin": 3
+        },
+        {
+          "name": "동부산아울렛",
+          "dist": 197,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "롯데주차장",
+          "se": "민영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 617,
+          "walkMin": 9
+        },
+        {
+          "name": "송정",
+          "se": "민영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4887",
+          "dist": 982,
+          "walkMin": 15
+        },
+        {
+          "name": "죽도공원",
+          "se": "공영",
+          "type": "노외",
+          "cap": 46,
+          "fee": "기본 10분 300원 · 추가 10분 300원 · 1일 8,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-749-4882",
+          "dist": 1409,
+          "walkMin": 21
         }
       ]
     }
@@ -60157,7 +60174,7 @@
     "lng": 128.52925185765866,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930",
     "transit": {
       "station": {
@@ -63705,7 +63722,7 @@
     "lng": 128.56649895627453,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930",
     "transit": {
       "station": {
@@ -65021,6 +65038,23 @@
     }
   },
   {
+    "id": "mjsc1qt",
+    "name": "유리네분식",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "대구",
+    "sigungu": "달서구",
+    "address": "대구광역시 달서구 호산동로35북길 42(1층 호산동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
     "id": "m3q8odu",
     "name": "이지지 커피(egg coffee)",
     "category": "카페",
@@ -65993,6 +66027,57 @@
     }
   },
   {
+    "id": "mvkf193",
+    "name": "까사블루",
+    "category": "베이커리",
+    "biz": "제과점영업",
+    "sido": "대구",
+    "sigungu": "달서구",
+    "address": "대구광역시 달서구 한실로6길 158(1층 대곡동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
+    "id": "mhvvbzy",
+    "name": "까사블루",
+    "category": "베이커리",
+    "biz": "제과점영업",
+    "sido": "대구",
+    "sigungu": "달서구",
+    "address": "대구광역시 달서구 한실로6길 158-4(주건축물제2동 1층 대곡동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
+    "id": "mgax3sf",
+    "name": "까사블루",
+    "category": "베이커리",
+    "biz": "제과점영업",
+    "sido": "대구",
+    "sigungu": "달서구",
+    "address": "대구광역시 달서구 한실로6길 156-8(주건축물제1~4동 1층 대곡동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
+  },
+  {
     "id": "mqouuq7",
     "name": "리시트",
     "category": "베이커리",
@@ -66809,6 +66894,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mekl3c2",
+    "name": "교동89",
+    "category": "식당",
+    "biz": "일반음식점",
+    "sido": "인천",
+    "sigungu": "강화군",
+    "address": "인천광역시 강화군 교동면 교동남로 229-16",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
   },
   {
     "id": "mwyg3fq",
@@ -71241,13 +71343,13 @@
     }
   },
   {
-    "id": "mky6sl0",
+    "id": "mvwvo56",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -71318,13 +71420,13 @@
     }
   },
   {
-    "id": "mvwvo56",
+    "id": "mky6sl0",
     "name": "조선백호",
     "category": "식당",
     "biz": "일반음식점",
     "sido": "인천",
     "sigungu": "제물포구",
-    "address": "인천광역시 제물포구 개항로96번길 11(1층 경동)",
+    "address": "인천광역시 제물포구 개항로96번길 11(1,2층 경동)",
     "official": true,
     "source": "mfds",
     "lat": 37.47163445123357,
@@ -87674,23 +87776,6 @@
     }
   },
   {
-    "id": "mrqqfcs",
-    "name": "구공수산",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "경기",
-    "sigungu": "성남시",
-    "address": "경기도 성남시 수정구 위례광장로 21-12(위례드림시티 1층 117호 창곡동)",
-    "official": true,
-    "source": "mfds",
-    "lat": null,
-    "lng": null,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261022",
-    "addedAt": "20261022"
-  },
-  {
     "id": "m55acrn",
     "name": "구래옥",
     "category": "식당",
@@ -103042,45 +103127,6 @@
           "name": "덕촌2리입구",
           "dist": 194,
           "walkMin": 3
-        }
-      ]
-    }
-  },
-  {
-    "id": "mj3789f",
-    "name": "아루스",
-    "category": "식당",
-    "biz": "일반음식점",
-    "sido": "경기",
-    "sigungu": "화성시",
-    "address": "경기도 화성시 효행구 매송면 화성로 2298-8(2층)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.25128991410632,
-    "lng": 126.91605012831367,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261223",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "어천역",
-        "lines": [
-          "수인선"
-        ],
-        "dist": 655,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "어천저수지",
-          "dist": 113,
-          "walkMin": 2
-        },
-        {
-          "name": "어천2리마을회관앞",
-          "dist": 294,
-          "walkMin": 4
         }
       ]
     }
@@ -119904,83 +119950,6 @@
     }
   },
   {
-    "id": "m41naqj",
-    "name": "(주)커피빈코리아 일산원마운트점",
-    "category": "카페",
-    "biz": "휴게음식점",
-    "sido": "경기",
-    "sigungu": "고양시",
-    "address": "경기도 고양시 일산서구 한류월드로 300(1058일부호 대화동, 고양원마운트)",
-    "official": true,
-    "source": "mfds",
-    "lat": 37.66454494777528,
-    "lng": 126.75452297445435,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20261225",
-    "addedAt": "20260915",
-    "transit": {
-      "station": {
-        "name": "주엽역",
-        "lines": [
-          "일산선"
-        ],
-        "dist": 858,
-        "walkMin": 13
-      },
-      "stops": [
-        {
-          "name": "원마운트",
-          "dist": 88,
-          "walkMin": 1
-        },
-        {
-          "name": "아쿠아리움",
-          "dist": 222,
-          "walkMin": 3
-        }
-      ],
-      "parking": [
-        {
-          "name": "한류월드 제1",
-          "se": "공영",
-          "type": "노외",
-          "cap": 107,
-          "fee": "기본 30분 500원 · 추가 5분 100원 · 1일 6,000원",
-          "hours": "09:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-929-4858",
-          "dist": 239,
-          "walkMin": 4
-        },
-        {
-          "name": "한류월드 제2",
-          "se": "공영",
-          "type": "노외",
-          "cap": 87,
-          "fee": "기본 30분 600원 · 추가 5분 100원 · 1일 8,000원",
-          "hours": "09:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-929-4858",
-          "dist": 534,
-          "walkMin": 8
-        },
-        {
-          "name": "전시장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 255,
-          "fee": "기본 30분 500원 · 추가 5분 100원 · 1일 6,000원",
-          "hours": "08:00~22:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "031-929-4850",
-          "dist": 705,
-          "walkMin": 11
-        }
-      ]
-    }
-  },
-  {
     "id": "mf5exni",
     "name": "BLEND(블렌드)",
     "category": "카페",
@@ -122386,6 +122355,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "m7qlaww",
+    "name": "딩동당동",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "경기",
+    "sigungu": "군포시",
+    "address": "경기도 군포시 당동로 22(1층 103호 당동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
   },
   {
     "id": "mp4ewva",
@@ -130063,6 +130049,83 @@
     "tourId": "",
     "photoTried": "20261127",
     "addedAt": "20261127"
+  },
+  {
+    "id": "mjshmyq",
+    "name": "커피서울 일산원마운트점",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "경기",
+    "sigungu": "고양시",
+    "address": "경기도 고양시 일산서구 한류월드로 300(1058일부호 대화동, 고양원마운트)",
+    "official": true,
+    "source": "mfds",
+    "lat": 37.66454494777528,
+    "lng": 126.75452297445435,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229",
+    "transit": {
+      "station": {
+        "name": "주엽역",
+        "lines": [
+          "일산선"
+        ],
+        "dist": 858,
+        "walkMin": 13
+      },
+      "stops": [
+        {
+          "name": "원마운트",
+          "dist": 88,
+          "walkMin": 1
+        },
+        {
+          "name": "아쿠아리움",
+          "dist": 222,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "한류월드 제1",
+          "se": "공영",
+          "type": "노외",
+          "cap": 107,
+          "fee": "기본 30분 500원 · 추가 5분 100원 · 1일 6,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-929-4858",
+          "dist": 239,
+          "walkMin": 4
+        },
+        {
+          "name": "한류월드 제2",
+          "se": "공영",
+          "type": "노외",
+          "cap": 87,
+          "fee": "기본 30분 600원 · 추가 5분 100원 · 1일 8,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-929-4858",
+          "dist": 534,
+          "walkMin": 8
+        },
+        {
+          "name": "전시장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 255,
+          "fee": "기본 30분 500원 · 추가 5분 100원 · 1일 6,000원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-929-4850",
+          "dist": 705,
+          "walkMin": 11
+        }
+      ]
+    }
   },
   {
     "id": "mz1wgwl",
@@ -141328,6 +141391,23 @@
         }
       ]
     }
+  },
+  {
+    "id": "mhcu5hk",
+    "name": "카페로로",
+    "category": "카페",
+    "biz": "휴게음식점",
+    "sido": "충남",
+    "sigungu": "천안시",
+    "address": "충청남도 천안시 동남구 통정5로 108(1층 신방동)",
+    "official": true,
+    "source": "mfds",
+    "lat": null,
+    "lng": null,
+    "image": "",
+    "tourId": "",
+    "photoTried": "20261229",
+    "addedAt": "20261229"
   },
   {
     "id": "m2ngbgv",
@@ -163671,7 +163751,7 @@
     "lng": 126.76337924079675,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163697,7 +163777,7 @@
     "lng": 126.36360358276195,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163742,7 +163822,7 @@
     "lng": 126.27390845464987,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163773,7 +163853,7 @@
     "lng": 126.25905987088362,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163859,7 +163939,7 @@
     "lng": 126.50717349297462,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163928,7 +164008,7 @@
     "lng": 126.71499979149436,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -163973,7 +164053,7 @@
     "lng": 126.22355054781613,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164004,7 +164084,7 @@
     "lng": 126.5307326815282,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164073,7 +164153,7 @@
     "lng": 126.52634958302508,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164130,7 +164210,7 @@
     "lng": 126.30205414673347,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164199,7 +164279,7 @@
     "lng": 126.4766528638151,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164268,7 +164348,7 @@
     "lng": 126.29639280413271,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164313,7 +164393,7 @@
     "lng": 126.54858981259996,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164382,7 +164462,7 @@
     "lng": 126.51445307996246,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164451,7 +164531,7 @@
     "lng": 126.53574260535459,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164537,7 +164617,7 @@
     "lng": 128.92018309460872,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -164594,7 +164674,7 @@
     "lng": 128.8316987426818,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164658,7 +164738,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164689,7 +164769,7 @@
     "lng": 128.6812183677161,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164729,7 +164809,7 @@
     "lng": 128.22512638861514,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164760,7 +164840,7 @@
     "lng": 127.78451283762344,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164791,7 +164871,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -164822,7 +164902,7 @@
     "lng": 128.92018309460872,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -164936,7 +165016,7 @@
     "lng": 128.91355350423532,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -164993,7 +165073,7 @@
     "lng": 128.9209361155228,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -165050,7 +165130,7 @@
     "lng": 128.89155525325253,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930",
     "transit": {
       "parking": [
@@ -165107,7 +165187,7 @@
     "lng": 128.91985214203157,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -165164,7 +165244,7 @@
     "lng": 128.92109307911358,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -165221,7 +165301,7 @@
     "lng": 128.2267132422422,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -165286,7 +165366,7 @@
     "lng": 128.92057406968357,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -165343,7 +165423,7 @@
     "lng": 129.1692669187673,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260917"
   },
   {
@@ -165360,7 +165440,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165391,7 +165471,7 @@
     "lng": 128.89342709478342,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260922",
     "transit": {
       "parking": [
@@ -165448,7 +165528,7 @@
     "lng": 127.73436192613298,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -165525,7 +165605,7 @@
     "lng": 127.66657414947795,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165556,7 +165636,7 @@
     "lng": 128.7079337941068,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165608,7 +165688,7 @@
     "lng": 128.91497673073692,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -165665,7 +165745,7 @@
     "lng": 127.78752236338889,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165767,7 +165847,7 @@
     "lng": 128.6326243761751,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165853,7 +165933,7 @@
     "lng": 127.98844297966872,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165910,7 +165990,7 @@
     "lng": 127.66456785947395,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -165936,7 +166016,7 @@
     "lng": 128.91519009594765,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -166010,7 +166090,7 @@
     "lng": 127.73387694907295,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -166104,7 +166184,7 @@
     "lng": 129.1692669187673,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -166138,7 +166218,7 @@
     "lng": 128.92737634257267,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260917",
     "transit": {
       "parking": [
@@ -166195,7 +166275,7 @@
     "lng": 127.73883548666234,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166226,7 +166306,7 @@
     "lng": 129.1084582010883,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -166243,7 +166323,7 @@
     "lng": 128.46120097997516,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166312,7 +166392,7 @@
     "lng": 127.87575335266783,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166357,7 +166437,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166388,7 +166468,7 @@
     "lng": 127.92587221606692,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166457,7 +166537,7 @@
     "lng": 128.6326243761751,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166526,7 +166606,7 @@
     "lng": 127.92935203069226,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166595,7 +166675,7 @@
     "lng": 127.89748002697853,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166664,7 +166744,7 @@
     "lng": 127.98981297459503,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -166721,7 +166801,7 @@
     "lng": 127.7837522567932,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166752,7 +166832,7 @@
     "lng": 129.05417158591726,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166792,7 +166872,7 @@
     "lng": 128.00720847651206,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166823,7 +166903,7 @@
     "lng": 127.93593284411055,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166892,7 +166972,7 @@
     "lng": 127.52530310610305,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -166940,7 +167020,7 @@
     "lng": 129.18729429971285,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -166973,7 +167053,7 @@
     "lng": 127.99760575411025,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167107,7 +167187,7 @@
     "lng": 128.90087173077274,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167164,7 +167244,7 @@
     "lng": 127.77875747478322,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -167181,7 +167261,7 @@
     "lng": 127.92824349321046,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167267,7 +167347,7 @@
     "lng": 128.89658112108071,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167324,7 +167404,7 @@
     "lng": 128.594674502709,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167393,7 +167473,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167424,7 +167504,7 @@
     "lng": 128.51098937782308,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167481,7 +167561,7 @@
     "lng": 128.49344026225043,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -167498,7 +167578,7 @@
     "lng": 127.7370880475198,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167529,7 +167609,7 @@
     "lng": 128.37705344345633,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167620,7 +167700,7 @@
     "lng": 129.16750980884956,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167741,7 +167821,7 @@
     "lng": 128.8905907400557,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167798,7 +167878,7 @@
     "lng": 128.92018309460872,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -167855,7 +167935,7 @@
     "lng": 128.6694946558191,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -167872,7 +167952,7 @@
     "lng": 128.00652528735247,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -167903,7 +167983,7 @@
     "lng": 127.69136403743128,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -167968,7 +168048,7 @@
     "lng": 129.18748728952735,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -168001,7 +168081,7 @@
     "lng": 129.1692669187673,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -168018,7 +168098,7 @@
     "lng": 127.96399131192896,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168087,7 +168167,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168118,7 +168198,7 @@
     "lng": 128.64276086531646,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168175,7 +168255,7 @@
     "lng": 128.6657320773719,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168244,7 +168324,7 @@
     "lng": 128.5570391998577,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -168301,7 +168381,7 @@
     "lng": 128.82607141494793,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168365,7 +168445,7 @@
     "lng": 127.69828449669691,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -168382,7 +168462,7 @@
     "lng": 128.37414377674563,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -168439,7 +168519,7 @@
     "lng": 129.10649124433806,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -168456,7 +168536,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168487,7 +168567,7 @@
     "lng": 128.83252686246772,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168551,7 +168631,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168582,7 +168662,7 @@
     "lng": 128.7226484952709,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168651,7 +168731,7 @@
     "lng": 128.92109307911358,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -168708,7 +168788,7 @@
     "lng": 128.6321641868372,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168772,7 +168852,7 @@
     "lng": 128.50971742974718,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -168829,7 +168909,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -168860,7 +168940,7 @@
     "lng": 129.165566452677,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -168877,7 +168957,7 @@
     "lng": 127.73318928532825,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -168954,7 +169034,7 @@
     "lng": 128.92109307911358,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169011,7 +169091,7 @@
     "lng": 127.98135539890436,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169068,7 +169148,7 @@
     "lng": 128.01687890548027,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -169085,7 +169165,7 @@
     "lng": 127.5453758545871,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -169124,7 +169204,7 @@
     "lng": 127.30199986015316,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -169150,7 +169230,7 @@
     "lng": 127.87917837963309,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -169207,7 +169287,7 @@
     "lng": 128.90067692161344,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169264,7 +169344,7 @@
     "lng": 127.73795542242942,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -169358,7 +169438,7 @@
     "lng": 127.61997501970069,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -169384,7 +169464,7 @@
     "lng": 129.12077379157864,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260930"
   },
   {
@@ -169401,7 +169481,7 @@
     "lng": 129.1628684435766,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169458,7 +169538,7 @@
     "lng": 127.7335840819215,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -169535,7 +169615,7 @@
     "lng": 127.72742887262362,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -169612,7 +169692,7 @@
     "lng": 128.92109307911358,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169763,7 +169843,7 @@
     "lng": 128.7844415267055,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169820,7 +169900,7 @@
     "lng": 128.6820045163986,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -169860,7 +169940,7 @@
     "lng": 127.75696487535305,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -169929,7 +170009,7 @@
     "lng": 127.51250788431005,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -169986,7 +170066,7 @@
     "lng": 127.98740968527174,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170031,7 +170111,7 @@
     "lng": 127.73656125657105,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -170108,7 +170188,7 @@
     "lng": 127.73096382443796,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170139,7 +170219,7 @@
     "lng": 128.90329309598786,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -170196,7 +170276,7 @@
     "lng": 128.60657593878864,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170272,7 +170352,7 @@
     "lng": 128.83449363487955,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170398,7 +170478,7 @@
     "lng": 128.92018309460872,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -170455,7 +170535,7 @@
     "lng": 129.15878961286148,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -170472,7 +170552,7 @@
     "lng": 127.72444141198615,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -170549,7 +170629,7 @@
     "lng": 127.78482927770716,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170575,7 +170655,7 @@
     "lng": 127.87732357819192,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170644,7 +170724,7 @@
     "lng": 127.73519419156233,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -170721,7 +170801,7 @@
     "lng": 127.63018752287425,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170752,7 +170832,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170783,7 +170863,7 @@
     "lng": 128.9123606957268,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -170840,7 +170920,7 @@
     "lng": 127.95896687288936,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -170909,7 +170989,7 @@
     "lng": 127.73402292641431,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -170986,7 +171066,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171017,7 +171097,7 @@
     "lng": 127.95701112644693,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171086,7 +171166,7 @@
     "lng": 128.8944278064593,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -171143,7 +171223,7 @@
     "lng": 129.11677168328066,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -171200,7 +171280,7 @@
     "lng": 129.19528347005576,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -171217,7 +171297,7 @@
     "lng": 128.86762154601377,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171314,7 +171394,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171345,7 +171425,7 @@
     "lng": 127.75308326129667,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -171422,7 +171502,7 @@
     "lng": 129.29902895879331,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -171439,7 +171519,7 @@
     "lng": 128.49344026225043,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -171456,7 +171536,7 @@
     "lng": 127.75338978546064,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -171533,7 +171613,7 @@
     "lng": 127.77807390240744,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -171607,7 +171687,7 @@
     "lng": 127.81764753246972,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171633,7 +171713,7 @@
     "lng": 127.85388596318462,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171664,7 +171744,7 @@
     "lng": 128.89057469666957,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -171738,7 +171818,7 @@
     "lng": 128.5586566379055,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171821,7 +171901,7 @@
     "lng": 127.55058394485076,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -171860,7 +171940,7 @@
     "lng": 128.78192725632846,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171929,7 +172009,7 @@
     "lng": 127.75748709451278,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -171998,7 +172078,7 @@
     "lng": 127.76515964798185,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172067,7 +172147,7 @@
     "lng": 127.93109667326979,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172136,7 +172216,7 @@
     "lng": 129.10635855257482,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -172170,7 +172250,7 @@
     "lng": 127.92225813318774,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172256,7 +172336,7 @@
     "lng": 127.73104009861599,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -172333,7 +172413,7 @@
     "lng": 127.73984356689422,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172364,7 +172444,7 @@
     "lng": 127.44424340338145,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -172381,7 +172461,7 @@
     "lng": 127.88128132522623,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172450,7 +172530,7 @@
     "lng": 127.98395496021428,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172507,7 +172587,7 @@
     "lng": 127.7502523152501,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172538,7 +172618,7 @@
     "lng": 127.95346135165428,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172607,7 +172687,7 @@
     "lng": 127.72888305045292,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -172684,7 +172764,7 @@
     "lng": 129.17568237588023,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -172701,7 +172781,7 @@
     "lng": 127.7214417999588,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "station": {
@@ -172778,7 +172858,7 @@
     "lng": 129.17143899427305,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -172812,7 +172892,7 @@
     "lng": 127.47093855492352,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172838,7 +172918,7 @@
     "lng": 127.9584465252629,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -172907,7 +172987,7 @@
     "lng": 128.7197644520846,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -172940,7 +173020,7 @@
     "lng": 129.10302640382187,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -172957,7 +173037,7 @@
     "lng": 127.68577911675465,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -173005,7 +173085,7 @@
     "lng": 128.02335054468114,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -173022,7 +173102,7 @@
     "lng": 127.77160670653913,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "stops": [
@@ -173046,9 +173126,9 @@
     "source": "mfds",
     "lat": 38.30930621986356,
     "lng": 128.5402463820863,
-    "image": "",
-    "tourId": "",
-    "photoTried": "20260930",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/32/4142532_image2_1.jpg",
+    "tourId": "2816167",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -173093,7 +173173,7 @@
     "lng": 128.89171376537283,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915",
     "transit": {
       "parking": [
@@ -173150,7 +173230,7 @@
     "lng": 129.1129445767918,
     "image": "",
     "tourId": "",
-    "photoTried": "20260930",
+    "photoTried": "20261229",
     "addedAt": "20260915"
   },
   {
@@ -185480,7 +185560,7 @@
     "address": "전북특별자치도 고창군 고창읍 노동로 252",
     "lat": 35.4201485225,
     "lng": 126.7080656647,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/17/3033717_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4290407_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -188583,9 +188663,9 @@
     "sido": "강원",
     "sigungu": "화천군",
     "address": "강원특별자치도 화천군 하남면 호수길 329",
-    "lat": 38.0410504502,
-    "lng": 127.6640391463,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/31/2566331_image2_1.jpg",
+    "lat": 38.0409939707,
+    "lng": 127.6640202392,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4290048_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -193978,7 +194058,7 @@
     "address": "부산광역시 동구 이순신대로 164 (초량동)",
     "lat": 35.1144199073,
     "lng": 129.0466220797,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/25/3454125_image2_1.JPG",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4290569_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -194710,9 +194790,9 @@
     "sido": "강원",
     "sigungu": "화천군",
     "address": "강원특별자치도 화천군 화천읍 강변로 2-54",
-    "lat": 38.1007385507,
-    "lng": 127.697012129,
-    "image": "http://tong.visitkorea.or.kr/cms/resource/41/3484941_image2_1.JPG",
+    "lat": 38.1006810759,
+    "lng": 127.6969911244,
+    "image": "https://tong.visitkorea.or.kr/cms/resource/89/4289689_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -194738,7 +194818,7 @@
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
           "tel": "033-440-2365",
-          "dist": 538,
+          "dist": 543,
           "walkMin": 8
         },
         {
@@ -194750,7 +194830,7 @@
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
           "tel": "033-440-2365",
-          "dist": 595,
+          "dist": 599,
           "walkMin": 9
         },
         {
@@ -194762,7 +194842,7 @@
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
           "tel": "033-440-2365",
-          "dist": 764,
+          "dist": 769,
           "walkMin": 11
         }
       ]
@@ -216184,7 +216264,7 @@
     "address": "강원특별자치도 화천군 간동면 배터길 36-8",
     "lat": 38.0993077755,
     "lng": 127.7779054779,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/25/2711025_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4289577_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
@@ -218250,7 +218330,7 @@
     "address": "부산광역시 기장군 기장읍 용궁길 86",
     "lat": 35.1882428912,
     "lng": 129.2235301928,
-    "image": "https://tong.visitkorea.or.kr/cms/resource/35/3499335_image2_1.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/28/4289628_image2_1.jpg",
     "tel": "",
     "official": false,
     "source": "tour",
