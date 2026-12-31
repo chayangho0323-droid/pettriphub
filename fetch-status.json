@@ -1,11 +1,11 @@
 {
-  "ranAt": "2026-12-30T01:45:46.156Z",
+  "ranAt": "2026-12-31T01:30:13.523Z",
   "runner": "github-actions",
   "geocode": {
     "new": 0,
     "fail": 325,
     "reusedByAddress": 0,
-    "lastError": "HTTP 502 JSON 아님: 502 Bad Gateway"
+    "lastError": "네트워크: fetch failed"
   },
   "total": 3974,
   "noCoords": 325
