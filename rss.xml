@@ -5,14 +5,142 @@
     <link>https://pettriphub.kr/</link>
     <description>강아지·고양이와 함께 갈 수 있는 전국 카페, 식당, 관광지, 숙소. 식약처 등록 업소 + 한국관광공사 동반여행지, 매일 자동 갱신</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:14:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:31:31 GMT</lastBuildDate>
     <item>
-      <title>딩동당동 — 경기 군포시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/m7qlaww.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m7qlaww.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <title>아키타 — 인천 부평구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m2d3vh7.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m2d3vh7.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>인천 부평구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 부평구 부평대로17번길 17(1층 부평동)</description>
+    </item>
+    <item>
+      <title>도우대디(DOUGH DADDY) — 서울 성동구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m2gu33k.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m2gu33k.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 성동구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 성동구 성덕정15길 5-1(101호 성수동2가)</description>
+    </item>
+    <item>
+      <title>아트스타 카페 예공189갤러리 — 경기 안양시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mn4sw0n.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mn4sw0n.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>경기 군포시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 군포시 당동로 22(1층 103호 당동)</description>
+      <description>경기 안양시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 안양시 만안구 예술공원로 189(1층 일부호 안양동)</description>
+    </item>
+    <item>
+      <title>리파인 롯데아울렛 기흥점 — 경기 용인시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mkwu7iq.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mkwu7iq.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>경기 용인시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 용인시 기흥구 신고매로 124(2층 일부호 고매동)</description>
+    </item>
+    <item>
+      <title>커피서울 송파파크하비오점 — 서울 송파구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mgr5jbq.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mgr5jbq.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 송파구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 송파구 송파대로 111(205동 1층 문정동, 파크하비오)</description>
+    </item>
+    <item>
+      <title>우주 — 서울 서대문구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mckik2j.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mckik2j.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 서대문구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 서대문구 연희로11길 22(1층 연희동)</description>
+    </item>
+    <item>
+      <title>커피서울 송도트리플스트리트점 — 인천 연수구 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/ma8v1sz.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/ma8v1sz.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>인천 연수구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 연수구 송도과학로16번길 33-4(D동 지상1,2층 119,207호 송도동, 송도트리플스트리트)</description>
+    </item>
+    <item>
+      <title>커피서울 부천스타필드시티점 — 경기 부천시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/ma52m97.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/ma52m97.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>경기 부천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 부천시 소사구 옥길로 1(스타필드시티 부천 4층 일부호 옥길동)</description>
+    </item>
+    <item>
+      <title>꼬수와 — 강원 강릉시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mxka1jp.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mxka1jp.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>강원 강릉시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 강릉시 남부로 167(102호 노암동)</description>
+    </item>
+    <item>
+      <title>한림칼국수 표선점 — 제주 서귀포시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mu8dl88.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mu8dl88.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>제주 서귀포시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 제주특별자치도 서귀포시 표선면 표선당포로 16-4(1층)</description>
+    </item>
+    <item>
+      <title>리테이블(RE;TABLE) — 전북 군산시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mt28cps.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mt28cps.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>전북 군산시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전북특별자치도 군산시 경암로 58(경암동)</description>
+    </item>
+    <item>
+      <title>커피서울제주애월DT점 — 제주 제주시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mvnvt1m.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mvnvt1m.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>제주 제주시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 제주특별자치도 제주시 애월읍 애월해안로 560(1~2층)</description>
+    </item>
+    <item>
+      <title>제로진스 위례트램점 — 경기 성남시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mtv80wp.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mtv80wp.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>경기 성남시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 성남시 수정구 위례광장로 12(근린생활시설제2동 114호 창곡동, 위례역 푸르지오 6단지)</description>
+    </item>
+    <item>
+      <title>백오 — 인천 부평구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mpbe5m8.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mpbe5m8.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>인천 부평구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 부평구 부평대로17번길 15-1(1층 부평동)</description>
+    </item>
+    <item>
+      <title>커피서울 몽촌토성역점 — 서울 송파구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m5smrmd.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m5smrmd.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 송파구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 송파구 위례성대로 2(장은빌딩 1층 방이동)</description>
+    </item>
+    <item>
+      <title>노을과바다 — 인천 영종구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m57ch98.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m57ch98.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>인천 영종구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 영종구 을왕로 28(1~2층 을왕동)</description>
+    </item>
+    <item>
+      <title>미머(MIMER) — 경기 성남시 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m6uxqq8.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m6uxqq8.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>경기 성남시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 성남시 수정구 위례서일로3길 29(1층 일부101호 창곡동)</description>
     </item>
     <item>
       <title>유리네분식 — 대구 달서구 애견동반 카페</title>
@@ -31,14 +159,6 @@
       <description>경기 고양시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 고양시 일산서구 한류월드로 300(1058일부호 대화동, 고양원마운트)</description>
     </item>
     <item>
-      <title>까사블루 — 대구 달서구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mgax3sf.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mgax3sf.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>대구 달서구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 달서구 한실로6길 156-8(주건축물제1~4동 1층 대곡동)</description>
-    </item>
-    <item>
       <title>카페로로 — 충남 천안시 애견동반 카페</title>
       <link>https://pettriphub.kr/place/mhcu5hk.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/mhcu5hk.html</guid>
@@ -53,6 +173,14 @@
       <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
       <category>베이커리</category>
       <description>대구 달서구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 달서구 한실로6길 158-4(주건축물제2동 1층 대곡동)</description>
+    </item>
+    <item>
+      <title>까사블루 — 대구 달서구 애견동반 베이커리</title>
+      <link>https://pettriphub.kr/place/mgax3sf.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mgax3sf.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <category>베이커리</category>
+      <description>대구 달서구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 달서구 한실로6길 156-8(주건축물제1~4동 1층 대곡동)</description>
     </item>
     <item>
       <title>교동89 — 인천 강화군 애견동반 식당</title>
@@ -71,14 +199,6 @@
       <description>서울 송파구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 송파구 거마로 31(거송빌딩 1층 1호 거여동)</description>
     </item>
     <item>
-      <title>까사블루 — 대구 달서구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mvkf193.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mvkf193.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>대구 달서구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 달서구 한실로6길 158(1층 대곡동)</description>
-    </item>
-    <item>
       <title>힙포 전포점 — 부산 부산진구 애견동반 식당</title>
       <link>https://pettriphub.kr/place/myhmd1y.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/myhmd1y.html</guid>
@@ -87,12 +207,28 @@
       <description>부산 부산진구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 부산진구 동성로 43(1층 일부호 전포동)</description>
     </item>
     <item>
+      <title>까사블루 — 대구 달서구 애견동반 베이커리</title>
+      <link>https://pettriphub.kr/place/mvkf193.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mvkf193.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <category>베이커리</category>
+      <description>대구 달서구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 달서구 한실로6길 158(1층 대곡동)</description>
+    </item>
+    <item>
       <title>항아리 수제면가 — 부산 기장군 애견동반 카페</title>
       <link>https://pettriphub.kr/place/msrilfi.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/msrilfi.html</guid>
       <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
       <description>부산 기장군에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 기장군 기장읍 기장해안로 147(롯데몰 동부산점 3층)</description>
+    </item>
+    <item>
+      <title>딩동당동 — 경기 군포시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/m7qlaww.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m7qlaww.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>경기 군포시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 군포시 당동로 22(1층 103호 당동)</description>
     </item>
     <item>
       <title>틈 — 서울 송파구 애견동반 식당</title>
@@ -111,20 +247,20 @@
       <description>서울 도봉구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 도봉구 덕릉로57길 19(지상1층 창동)</description>
     </item>
     <item>
-      <title>초당본점(고성점) — 강원 고성군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mft7cdd.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mft7cdd.html</guid>
-      <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>강원 고성군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 고성군 토성면 아야진옛길 3</description>
-    </item>
-    <item>
       <title>헬레파베 — 서울 마포구 애견동반 카페</title>
       <link>https://pettriphub.kr/place/miswljt.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/miswljt.html</guid>
       <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
       <description>서울 마포구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 마포구 동교로38길 33-11(2층 연남동)</description>
+    </item>
+    <item>
+      <title>초당본점(고성점) — 강원 고성군 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/mft7cdd.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mft7cdd.html</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>강원 고성군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 고성군 토성면 아야진옛길 3</description>
     </item>
     <item>
       <title>오빠피씨에서만나요 — 인천 부평구 애견동반 카페</title>
@@ -141,38 +277,6 @@
       <pubDate>Wed, 23 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
       <description>광주 북구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 북구 서암대로159번길 4(2층 신안동)</description>
-    </item>
-    <item>
-      <title>카페 키리야(KIRIYA) — 부산 금정구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/m8anzju.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m8anzju.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>부산 금정구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 금정구 금정로60번길 27-3(1층 장전동)</description>
-    </item>
-    <item>
-      <title>이로온 — 경기 수원시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/m6junca.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m6junca.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>경기 수원시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 금당로10번길 35(1층 일부호 조원동)</description>
-    </item>
-    <item>
-      <title>안타라 — 서울 양천구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/m13phaa.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m13phaa.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>서울 양천구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 양천구 중앙로 245-2(2층 301호 신정동)</description>
-    </item>
-    <item>
-      <title>테그(TAG) — 서울 성북구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mac0wu.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mac0wu.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>서울 성북구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 성북구 정릉로52길 12(1층 돈암동)</description>
     </item>
     <item>
       <title>일리있는 — 대구 동구 애견동반 카페</title>
@@ -199,20 +303,20 @@
       <description>제주 제주시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 제주특별자치도 제주시 서사로 62-2(1층 삼도일동)</description>
     </item>
     <item>
-      <title>소사베이커리 — 부산 금정구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mffemrp.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mffemrp.html</guid>
-      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>부산 금정구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 금정구 금정로119번길 14(1층 장전동)</description>
-    </item>
-    <item>
       <title>일루 — 충남 서천군 애견동반 식당</title>
       <link>https://pettriphub.kr/place/mfdux7u.html</link>
       <guid isPermaLink="true">https://pettriphub.kr/place/mfdux7u.html</guid>
       <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
       <description>충남 서천군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 서천군 마서면 장천로706번길 53</description>
+    </item>
+    <item>
+      <title>소사베이커리 — 부산 금정구 애견동반 베이커리</title>
+      <link>https://pettriphub.kr/place/mffemrp.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mffemrp.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>베이커리</category>
+      <description>부산 금정구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 금정구 금정로119번길 14(1층 장전동)</description>
     </item>
     <item>
       <title>전주꽃집프롬케이크앤플라워 — 전북 전주시 애견동반 카페</title>
@@ -263,20 +367,36 @@
       <description>서울 강남구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 강남구 선릉로161길 16(지하1층 신사동)</description>
     </item>
     <item>
-      <title>모먼테일 — 대구 동구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mmsxzd.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mmsxzd.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <title>테그(TAG) — 서울 성북구 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/mac0wu.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/mac0wu.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>대구 동구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 동구 안심로50길 22-1(2층 서호동)</description>
+      <description>서울 성북구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 성북구 정릉로52길 12(1층 돈암동)</description>
     </item>
     <item>
-      <title>디아루 — 부산 강서구 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mghc5d.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mghc5d.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <title>카페 키리야(KIRIYA) — 부산 금정구 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/m8anzju.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m8anzju.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
       <category>카페</category>
-      <description>부산 강서구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 강서구 명지국제1로 60-1(SR 빌딩 121호 일부호 명지동)</description>
+      <description>부산 금정구에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 부산광역시 금정구 금정로60번길 27-3(1층 장전동)</description>
+    </item>
+    <item>
+      <title>안타라 — 서울 양천구 애견동반 식당</title>
+      <link>https://pettriphub.kr/place/m13phaa.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m13phaa.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>식당</category>
+      <description>서울 양천구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 양천구 중앙로 245-2(2층 301호 신정동)</description>
+    </item>
+    <item>
+      <title>이로온 — 경기 수원시 애견동반 카페</title>
+      <link>https://pettriphub.kr/place/m6junca.html</link>
+      <guid isPermaLink="true">https://pettriphub.kr/place/m6junca.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <category>카페</category>
+      <description>경기 수원시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 금당로10번길 35(1층 일부호 조원동)</description>
     </item>
     <item>
       <title>리위크 — 경기 수원시 애견동반 식당</title>
@@ -285,127 +405,6 @@
       <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
       <category>식당</category>
       <description>경기 수원시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 수원시 장안구 수성로290번길 63-23(2층 영화동)</description>
-    </item>
-    <item>
-      <title>번드시수성못 — 대구 수성구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mn39ne3.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mn39ne3.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>대구 수성구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 대구광역시 수성구 동대구로 10(301동 1층 101,102호 지산동, 더파크 수성못)</description>
-    </item>
-    <item>
-      <title>87타운(87town) — 서울 서대문구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mimnxeu.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mimnxeu.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>서울 서대문구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 서대문구 증가로 83(1층 연희동)</description>
-    </item>
-    <item>
-      <title>에브리커피김천중앙점 — 경북 김천시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mvm56hh.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mvm56hh.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>경북 김천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경상북도 김천시 자산로 113(1층 성내동)</description>
-    </item>
-    <item>
-      <title>베리공주 — 충남 공주시 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/my3sav3.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/my3sav3.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>충남 공주시에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청남도 공주시 웅진로 162(중동)</description>
-    </item>
-    <item>
-      <title>소소데일리 — 서울 광진구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/m61an7k.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m61an7k.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>서울 광진구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 광진구 영화사로 52(1층 중곡동)</description>
-    </item>
-    <item>
-      <title>화계절 — 충북 진천군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/m5pndr5.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/m5pndr5.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>충북 진천군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 충청북도 진천군 진천읍 건송안길 37</description>
-      <enclosure url="https://tong.visitkorea.or.kr/cms/resource/86/3563186_image2_1.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>틈(teum) — 광주 북구 애견동반 베이커리</title>
-      <link>https://pettriphub.kr/place/mpo6hs.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mpo6hs.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>베이커리</category>
-      <description>광주 북구에 있는 반려동물 동반 베이커리 (식약처 반려동물 동반출입 음식점 등록 업소). 전남광주통합특별시 북구 첨단과기로208번길 43-10(1층 115호 오룡동)</description>
-    </item>
-    <item>
-      <title>남해라운지 32 — 경남 남해군 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mls0pkl.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mls0pkl.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>경남 남해군에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 남해군 남면 남서대로 539(4동2층)</description>
-    </item>
-    <item>
-      <title>코히정원 — 경기 부천시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mk0tyi3.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mk0tyi3.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>경기 부천시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경기도 부천시 원미구 부천로66번길 67(심곡동, 1층, 2층)</description>
-    </item>
-    <item>
-      <title>이디야커피 대전궁동점 — 대전 유성구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mi6b8rv.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mi6b8rv.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>대전 유성구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 대전광역시 유성구 농대로15번길 3(지상1층 궁동)</description>
-    </item>
-    <item>
-      <title>히든 에이스 — 울산 울주군 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mgr3bhn.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mgr3bhn.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>울산 울주군에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 울산광역시 울주군 서생면 나사해안길 33(2층)</description>
-    </item>
-    <item>
-      <title>봄날은간다 — 강원 동해시 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/met1fch.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/met1fch.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>강원 동해시에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 강원특별자치도 동해시 일출로 101(2층 묵호진동)</description>
-    </item>
-    <item>
-      <title>띰 카페 바이 원플레이 잠실점 — 서울 송파구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mt76gco.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mt76gco.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>서울 송파구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 서울특별시 송파구 백제고분로7길 20(3층 잠실동)</description>
-    </item>
-    <item>
-      <title>고향집 보쌈칼국수 — 인천 검단구 애견동반 식당</title>
-      <link>https://pettriphub.kr/place/mtq9b0y.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mtq9b0y.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>식당</category>
-      <description>인천 검단구에 있는 반려동물 동반 식당 (식약처 반려동물 동반출입 음식점 등록 업소). 인천광역시 검단구 목지로 64(1층 불로동)</description>
-    </item>
-    <item>
-      <title>지금, 여기 — 경남 남해군 애견동반 카페</title>
-      <link>https://pettriphub.kr/place/mtm9jmy.html</link>
-      <guid isPermaLink="true">https://pettriphub.kr/place/mtm9jmy.html</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <category>카페</category>
-      <description>경남 남해군에 있는 반려동물 동반 카페 (식약처 반려동물 동반출입 음식점 등록 업소). 경상남도 남해군 남면 남면로 680</description>
     </item>
   </channel>
 </rss>
